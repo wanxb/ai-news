@@ -115,6 +115,7 @@ https://blog.google/innovation-and-ai/technology/developers-tools/expanding-mana
 https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api-3-6-flash-hooks
 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval
 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api
+https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan
 https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash
 https://blog.google/innovation-and-ai/technology/google-ai-updates-august-2026
 https://blog.google/innovation-and-ai/technology/health/ai-health-research
@@ -146,6 +147,7 @@ https://blog.google/products-and-platforms/products/search/google-images-25th-an
 https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps
 https://blog.google/products-and-platforms/products/search/home-decor-tips
 https://blog.google/products-and-platforms/products/search/running-race-training-tips
+https://blog.google/products-and-platforms/products/search/search-services-history-controls
 https://blog.google/products-and-platforms/products/workspace/gemini-omni-personal-avatars
 https://blog.google/products-and-platforms/products/workspace/google-pics
 https://blog.google/products-and-platforms/products/workspace/sheets-canvas-for-google-sheets-spreadsheets
@@ -163,7 +165,9 @@ https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26
 https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit
 https://blogs.nvidia.com/blog/european-cities-agents-urban-operations
 https://blogs.nvidia.com/blog/france-ecosystem-agentic-computing
+https://blogs.nvidia.com/blog/geonemo-open-toolkit
 https://blogs.nvidia.com/blog/gpus-openai-gpt-6-astra-ultrafast
+https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research
 https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics
 https://blogs.nvidia.com/blog/jensen-huang-dreamforce
 https://blogs.nvidia.com/blog/korea-secure-agentic-ai
@@ -171,6 +175,7 @@ https://blogs.nvidia.com/blog/korean-startup-investments-msit
 https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync
 https://blogs.nvidia.com/blog/local-ai-ifa-next-gen-agents-nv-pair-rtx-spark
 https://blogs.nvidia.com/blog/local-ai-open-source-models-agents-nemotron
+https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc
 https://blogs.nvidia.com/blog/local-ai-perplexity-windows-pcs
 https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-software-updates
 https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event
@@ -181,6 +186,7 @@ https://blogs.nvidia.com/blog/nemotron-open-models-ai-trust-control-customize
 https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk
 https://blogs.nvidia.com/blog/nvidia-vera-max-single-threaded-cpu-at-scale
 https://blogs.nvidia.com/blog/nvidia-vera-rubin-post-training-intelligence-per-dollar
+https://blogs.nvidia.com/blog/open-model-risk-management-framework
 https://blogs.nvidia.com/blog/open-models-europe-industry
 https://blogs.nvidia.com/blog/open-secure-ai-alliance
 https://blogs.nvidia.com/blog/open-source-ai-tools-cbrain-dementia
@@ -296,6 +302,7 @@ https://github.com/deepseek-ai/awesome-deepseek-integration/tree/main
 https://hailuoai.video
 https://hub.minimax.io
 https://huggingface.co/blog/3d-lora-finetuning
+https://huggingface.co/blog/Arm/edge-ai-in-wonderland
 https://huggingface.co/blog/Dharma-AI/dharma-field-extractor
 https://huggingface.co/blog/Dharma-AI/gpu-management
 https://huggingface.co/blog/Dharma-AI/gpu-management-pt2
@@ -329,6 +336,7 @@ https://huggingface.co/blog/allenai/hiro-acev2
 https://huggingface.co/blog/allenai/impactful-scheduling
 https://huggingface.co/blog/allenai/litpivot
 https://huggingface.co/blog/allenai/novelty-bench
+https://huggingface.co/blog/allenai/olmicro
 https://huggingface.co/blog/allenai/olmocore3
 https://huggingface.co/blog/allenai/olmoearth-embeddings
 https://huggingface.co/blog/allenai/olmoearth-infrastructure
@@ -365,7 +373,9 @@ https://huggingface.co/blog/harness-adapters-at-scale
 https://huggingface.co/blog/hf-torchneuron
 https://huggingface.co/blog/hf-torchtpu
 https://huggingface.co/blog/hub-gcp-marketplace
+https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
 https://huggingface.co/blog/ibm-granite/granite-4-2
+https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
 https://huggingface.co/blog/ibm-granite/granite-speech-5
 https://huggingface.co/blog/ibm-granite/granite-switch-4-1
 https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1
@@ -397,6 +407,7 @@ https://huggingface.co/blog/multi-vector-encoder
 https://huggingface.co/blog/muse-glimmer
 https://huggingface.co/blog/native-speed-vllm-transformers-backend
 https://huggingface.co/blog/nunchaku-diffusers
+https://huggingface.co/blog/nvidia/autofa
 https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin
 https://huggingface.co/blog/nvidia/cosmos-h-dreams
 https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation
@@ -505,6 +516,7 @@ https://kimi-k2.org/zh/blog/how-to-deploy-website-from-kimi-link
 https://mistral.ai/news/build-with-studio
 https://mistral.ai/news/mistral-large-4
 https://mistral.ai/news/mistral-large-4-oss
+https://mistral.ai/news/mistral-multimodal-embed
 https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering
 https://mistral.ai/news/timestral
 https://mistral.ai/news/voxtral-3
@@ -520,8 +532,10 @@ https://openai.com/business/customer-stories/holiday-extras-dots
 https://openai.com/business/customer-stories/holidays-extras-codex
 https://openai.com/business/customer-stories/ifood
 https://openai.com/business/customer-stories/intentful-dots
+https://openai.com/business/customer-stories/netomi-2026
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
 https://openai.com/business/customer-stories/shield
+https://openai.com/business/customer-stories/smart-biz-it-dots
 https://openai.com/business/customer-stories/sumitomo-life
 https://openai.com/business/learn/codex-security-plugin-demo
 https://openai.com/business/learn/connected-intelligence-for-in-house-legal
@@ -751,6 +765,7 @@ https://openai.com/index/partnering-with-codeai
 https://openai.com/index/partnering-with-hacktron
 https://openai.com/index/path-to-astra
 https://openai.com/index/paul-christiano-joins-openai-foundation-board
+https://openai.com/index/people-must-remain-in-control-of-the-future
 https://openai.com/index/perplexity-and-intelligence
 https://openai.com/index/perplexity-improving-accuracy-with-astra
 https://openai.com/index/playco-game-prototyping-with-astra
@@ -920,6 +935,7 @@ https://www.minimax.io/blog/minimax-h3-image
 https://www.minimax.io/blog/minimax-m31f
 https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model
 https://www.minimax.io/careers
+https://www.minimax.io/h3-family
 https://www.minimax.io/m-plan
 https://www.minimax.io/models/text
 https://www.minimax.io/models/text/m27
