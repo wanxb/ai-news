@@ -156,6 +156,7 @@ https://blogs.nvidia.com/blog/ai-day-seoul-wrapup
 https://blogs.nvidia.com/blog/ai-security-agent-stack
 https://blogs.nvidia.com/blog/ai-semiconductor-fabs
 https://blogs.nvidia.com/blog/ai-storage-fms
+https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai
 https://blogs.nvidia.com/blog/bristol-myers-squibb-building-life-science-industrys-most-advanced-ai-factory-on-nvidia-vera-rubin
 https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications
 https://blogs.nvidia.com/blog/claude-science-bionemo-agent-toolkit
@@ -167,7 +168,10 @@ https://blogs.nvidia.com/blog/european-cities-agents-urban-operations
 https://blogs.nvidia.com/blog/france-ecosystem-agentic-computing
 https://blogs.nvidia.com/blog/geonemo-open-toolkit
 https://blogs.nvidia.com/blog/gpus-openai-gpt-6-astra-ultrafast
+https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security
+https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models
 https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research
+https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26
 https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics
 https://blogs.nvidia.com/blog/jensen-huang-dreamforce
 https://blogs.nvidia.com/blog/korea-secure-agentic-ai
@@ -206,6 +210,7 @@ https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity
 https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease
 https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome
 https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types
+https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research
 https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely
 https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model
 https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi
@@ -241,6 +246,7 @@ https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluatio
 https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises
 https://deepmind.google/blog/putting-sign-language-ai-into-users-hands
 https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech
+https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity
 https://deepmind.google/blog/securing-the-future-of-ai-agents/
 https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash
 https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones
@@ -328,6 +334,7 @@ https://huggingface.co/blog/MultiverseComputingCAI/safety-for-whom
 https://huggingface.co/blog/Photoroom/prx-part4-data
 https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin
 https://huggingface.co/blog/ServiceNow-AI/autosynthdata
+https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
 https://huggingface.co/blog/agentic-evals
 https://huggingface.co/blog/allenai/astabrief
 https://huggingface.co/blog/allenai/benchmirt
@@ -335,6 +342,7 @@ https://huggingface.co/blog/allenai/fairstress
 https://huggingface.co/blog/allenai/hiro-acev2
 https://huggingface.co/blog/allenai/impactful-scheduling
 https://huggingface.co/blog/allenai/litpivot
+https://huggingface.co/blog/allenai/molmoweb2
 https://huggingface.co/blog/allenai/novelty-bench
 https://huggingface.co/blog/allenai/olmicro
 https://huggingface.co/blog/allenai/olmocore3
@@ -514,6 +522,9 @@ https://kimi-k2.org/zh/blog/59-kimi-k3-1-release
 https://kimi-k2.org/zh/blog/60-kimi-k3-1-pro
 https://kimi-k2.org/zh/blog/how-to-deploy-website-from-kimi-link
 https://mistral.ai/news/build-with-studio
+https://mistral.ai/news/content-authenticity
+https://mistral.ai/news/glm-5-4
+https://mistral.ai/news/keyrings-textorca-watermark
 https://mistral.ai/news/mistral-large-4
 https://mistral.ai/news/mistral-large-4-oss
 https://mistral.ai/news/mistral-multimodal-embed
@@ -579,6 +590,7 @@ https://openai.com/index/better-prompt-caching-for-gpt-6
 https://openai.com/index/bio-bug-bounty
 https://openai.com/index/block-ai-powered-security
 https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts
+https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
 https://openai.com/index/broad-access-through-consistent-standards
 https://openai.com/index/builders-guide-to-gpt-5-6
 https://openai.com/index/building-abundant-intelligence
@@ -743,6 +755,7 @@ https://openai.com/index/ntt-data
 https://openai.com/index/nvidia/chatgpt-work
 https://openai.com/index/offering-zero-data-retention-for-frontier-models
 https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai
+https://openai.com/index/openai-aws-reinvent-2026
 https://openai.com/index/openai-broadcom-jalapeno-inference-chip/
 https://openai.com/index/openai-cut-incident-investigation
 https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense
