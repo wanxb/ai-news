@@ -92,6 +92,7 @@ https://blog.google/innovation-and-ai/models-and-research/google-research/wildfi
 https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing
 https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices
 https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/
+https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026
 https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features
 https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people
 https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026
@@ -113,6 +114,7 @@ https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026
 https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/
 https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api
 https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api-3-6-flash-hooks
+https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates
 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval
 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api
 https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan
@@ -163,16 +165,19 @@ https://blogs.nvidia.com/blog/claude-science-bionemo-agent-toolkit
 https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin
 https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents
 https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26
+https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26
 https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit
 https://blogs.nvidia.com/blog/european-cities-agents-urban-operations
 https://blogs.nvidia.com/blog/france-ecosystem-agentic-computing
 https://blogs.nvidia.com/blog/geonemo-open-toolkit
 https://blogs.nvidia.com/blog/gpus-openai-gpt-6-astra-ultrafast
+https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare
 https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security
 https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models
 https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research
 https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26
 https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics
+https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc
 https://blogs.nvidia.com/blog/jensen-huang-dreamforce
 https://blogs.nvidia.com/blog/korea-secure-agentic-ai
 https://blogs.nvidia.com/blog/korean-startup-investments-msit
@@ -342,6 +347,7 @@ https://huggingface.co/blog/allenai/fairstress
 https://huggingface.co/blog/allenai/hiro-acev2
 https://huggingface.co/blog/allenai/impactful-scheduling
 https://huggingface.co/blog/allenai/litpivot
+https://huggingface.co/blog/allenai/molmo3
 https://huggingface.co/blog/allenai/molmoweb2
 https://huggingface.co/blog/allenai/novelty-bench
 https://huggingface.co/blog/allenai/olmicro
@@ -443,6 +449,7 @@ https://huggingface.co/blog/open-tts-leaderboard
 https://huggingface.co/blog/openrouter
 https://huggingface.co/blog/phonon-tts
 https://huggingface.co/blog/qvac/botpsy
+https://huggingface.co/blog/qvac/visionpsy2-blog
 https://huggingface.co/blog/real-world-voiceeq
 https://huggingface.co/blog/reflection-beam
 https://huggingface.co/blog/revamped-kernels
@@ -525,6 +532,7 @@ https://mistral.ai/news/build-with-studio
 https://mistral.ai/news/content-authenticity
 https://mistral.ai/news/glm-5-4
 https://mistral.ai/news/keyrings-textorca-watermark
+https://mistral.ai/news/mistral-crash-dynamics
 https://mistral.ai/news/mistral-large-4
 https://mistral.ai/news/mistral-large-4-oss
 https://mistral.ai/news/mistral-multimodal-embed
@@ -543,7 +551,10 @@ https://openai.com/business/customer-stories/holiday-extras-dots
 https://openai.com/business/customer-stories/holidays-extras-codex
 https://openai.com/business/customer-stories/ifood
 https://openai.com/business/customer-stories/intentful-dots
+https://openai.com/business/customer-stories/intuit
+https://openai.com/business/customer-stories/leave-a-nest
 https://openai.com/business/customer-stories/netomi-2026
+https://openai.com/business/customer-stories/pillsbury
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
 https://openai.com/business/customer-stories/shield
 https://openai.com/business/customer-stories/smart-biz-it-dots
@@ -690,6 +701,7 @@ https://openai.com/index/how-the-world-is-putting-chatgpt-to-work
 https://openai.com/index/how-to-connect-ai-usage-to-business-value
 https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores
 https://openai.com/index/how-we-detect-frontier-model-misalignment
+https://openai.com/index/how-we-measure-alignment
 https://openai.com/index/how-we-will-do-better-for-australia
 https://openai.com/index/hp-frontier-partnership/
 https://openai.com/index/hsp-gruppe
@@ -840,6 +852,7 @@ https://openai.com/index/ten-advances-in-mathematics
 https://openai.com/index/terminal-x
 https://openai.com/index/testing-ads-in-chatgpt
 https://openai.com/index/the-defenders-window
+https://openai.com/index/the-demand-for-frontier-intelligence
 https://openai.com/index/the-den-family-social
 https://openai.com/index/the-eternal-complement
 https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic
@@ -918,6 +931,7 @@ https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards
 https://www.anthropic.com/news/introducing-claude-tag
 https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals
 https://www.anthropic.com/news/ipo-close
+https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 https://www.anthropic.com/news/life-sciences-verification-program
 https://www.anthropic.com/news/model-hardware-standard-research-preview
 https://www.anthropic.com/news/open-call-guest-investigators-life-sciences
@@ -943,6 +957,7 @@ https://www.bigmodel.cn/pricing
 https://www.minimax.io/about
 https://www.minimax.io/audio
 https://www.minimax.io/blog
+https://www.minimax.io/blog/m4
 https://www.minimax.io/blog/minimax-h3
 https://www.minimax.io/blog/minimax-h3-image
 https://www.minimax.io/blog/minimax-m31f
