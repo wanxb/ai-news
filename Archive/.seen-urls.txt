@@ -103,6 +103,7 @@ https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson
 https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026
+https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026
 https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week
@@ -450,6 +451,7 @@ https://huggingface.co/blog/openrouter
 https://huggingface.co/blog/phonon-tts
 https://huggingface.co/blog/qvac/botpsy
 https://huggingface.co/blog/qvac/visionpsy2-blog
+https://huggingface.co/blog/qwen4
 https://huggingface.co/blog/real-world-voiceeq
 https://huggingface.co/blog/reflection-beam
 https://huggingface.co/blog/revamped-kernels
