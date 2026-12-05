@@ -332,6 +332,7 @@ https://huggingface.co/blog/LiquidAI/lfm25-dspark
 https://huggingface.co/blog/LiquidAI/lfm3
 https://huggingface.co/blog/LiquidAI/open-d1
 https://huggingface.co/blog/LiquidAI/qad
+https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
 https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation
 https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source
 https://huggingface.co/blog/MultiverseComputingCAI/pruning-llms-like-a-physicist-block-removal-as-an
@@ -559,6 +560,7 @@ https://openai.com/business/customer-stories/netomi-2026
 https://openai.com/business/customer-stories/pillsbury
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
 https://openai.com/business/customer-stories/shield
+https://openai.com/business/customer-stories/sierra-internal-ai-codex
 https://openai.com/business/customer-stories/smart-biz-it-dots
 https://openai.com/business/customer-stories/sumitomo-life
 https://openai.com/business/learn/codex-security-plugin-demo
@@ -659,6 +661,7 @@ https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russ
 https://openai.com/index/empowering-cyber-defenders
 https://openai.com/index/eu-text-provenance
 https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads
+https://openai.com/index/expanding-ai-access-california-government
 https://openai.com/index/expanding-ai-access-us-government
 https://openai.com/index/expanding-chatgpt-for-academic-researchers
 https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows
