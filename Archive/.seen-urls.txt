@@ -120,6 +120,7 @@ https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-too
 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api
 https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan
 https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash
+https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027
 https://blog.google/innovation-and-ai/technology/google-ai-updates-august-2026
 https://blog.google/innovation-and-ai/technology/health/ai-health-research
 https://blog.google/innovation-and-ai/technology/research/flood-prediction-ai
@@ -295,8 +296,10 @@ https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo
 https://docs.bigmodel.cn/cn/guide/models/vlm/glm-ocr
 https://docs.bigmodel.cn/cn/guide/start/introduction
 https://docs.bigmodel.cn/cn/guide/tools/web-search
+https://docs.bigmodel.cn/cn/managed-agents/events#%E5%9C%A8%E6%89%A7%E8%A1%8C%E4%B8%AD%E8%A1%A5%E5%85%85%E6%8C%87%E4%BB%A4
 https://docs.bigmodel.cn/cn/managed-agents/overview
 https://docs.bigmodel.cn/cn/terms/account-service
+https://docs.bigmodel.cn/cn/terms/credits-pack
 https://docs.bigmodel.cn/cn/terms/entity-change-agreement
 https://docs.bigmodel.cn/cn/terms/model-commercial-use
 https://docs.bigmodel.cn/cn/terms/principle
@@ -386,6 +389,7 @@ https://huggingface.co/blog/grabette
 https://huggingface.co/blog/gradio-workflow-1111
 https://huggingface.co/blog/gradio-workflow-guide
 https://huggingface.co/blog/harness-adapters-at-scale
+https://huggingface.co/blog/harness-adapters-for-all
 https://huggingface.co/blog/hf-torchneuron
 https://huggingface.co/blog/hf-torchtpu
 https://huggingface.co/blog/hub-gcp-marketplace
@@ -459,6 +463,7 @@ https://huggingface.co/blog/revamped-kernels
 https://huggingface.co/blog/rumble-2-flash
 https://huggingface.co/blog/security-incident-july-2026
 https://huggingface.co/blog/skypilot-hf-storage
+https://huggingface.co/blog/ssh-post-quantum
 https://huggingface.co/blog/state-of-open-models-summer-2026
 https://huggingface.co/blog/thinkingmachines-inkling
 https://huggingface.co/blog/tiiuae/falcon-emirati
