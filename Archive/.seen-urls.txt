@@ -150,12 +150,14 @@ https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-sea
 https://blog.google/products-and-platforms/products/search/google-images-25th-anniversary
 https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps
 https://blog.google/products-and-platforms/products/search/home-decor-tips
+https://blog.google/products-and-platforms/products/search/nano-banana-3-search
 https://blog.google/products-and-platforms/products/search/running-race-training-tips
 https://blog.google/products-and-platforms/products/search/search-services-history-controls
 https://blog.google/products-and-platforms/products/workspace/gemini-omni-personal-avatars
 https://blog.google/products-and-platforms/products/workspace/google-pics
 https://blog.google/products-and-platforms/products/workspace/sheets-canvas-for-google-sheets-spreadsheets
 https://blog.google/products/ads-commerce/google-ads-analytics-ai-updates
+https://blog.google/products/marketingplatform/analytics/end-of-year-analytics
 https://blogs.nvidia.com/blog/ai-day-seoul-wrapup
 https://blogs.nvidia.com/blog/ai-security-agent-stack
 https://blogs.nvidia.com/blog/ai-semiconductor-fabs
@@ -194,6 +196,7 @@ https://blogs.nvidia.com/blog/memory-full-stack-codesign
 https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin
 https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx
 https://blogs.nvidia.com/blog/nemotron-open-models-ai-trust-control-customize
+https://blogs.nvidia.com/blog/neurips-open-models-research
 https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk
 https://blogs.nvidia.com/blog/nvidia-vera-max-single-threaded-cpu-at-scale
 https://blogs.nvidia.com/blog/nvidia-vera-rubin-post-training-intelligence-per-dollar
@@ -201,6 +204,7 @@ https://blogs.nvidia.com/blog/open-model-risk-management-framework
 https://blogs.nvidia.com/blog/open-models-europe-industry
 https://blogs.nvidia.com/blog/open-secure-ai-alliance
 https://blogs.nvidia.com/blog/open-source-ai-tools-cbrain-dementia
+https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity
 https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl
 https://blogs.nvidia.com/blog/rubin-hpc
 https://blogs.nvidia.com/blog/telecom-operators-open-models
@@ -247,6 +251,7 @@ https://deepmind.google/blog/introducing-gemini-4-hydrogen
 https://deepmind.google/blog/introducing-gemini-4-neon
 https://deepmind.google/blog/introducing-synthid-bio
 https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model
+https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images
 https://deepmind.google/blog/on-device-ai-scam-detection-mddi
 https://deepmind.google/blog/our-approach-to-bioresilience
 https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations
@@ -362,6 +367,7 @@ https://huggingface.co/blog/allenai/olmoearth-infrastructure
 https://huggingface.co/blog/allenai/olmoearth-v1-3
 https://huggingface.co/blog/allenai/robotrack
 https://huggingface.co/blog/allenai/shippy-tech-blog
+https://huggingface.co/blog/allenai/specter3
 https://huggingface.co/blog/allenai/statebench
 https://huggingface.co/blog/allenai/toyblocks
 https://huggingface.co/blog/allenai/tutormoments
@@ -562,6 +568,7 @@ https://openai.com/business/customer-stories/intentful-dots
 https://openai.com/business/customer-stories/intuit
 https://openai.com/business/customer-stories/leave-a-nest
 https://openai.com/business/customer-stories/netomi-2026
+https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 https://openai.com/business/customer-stories/pillsbury
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
 https://openai.com/business/customer-stories/shield
@@ -768,6 +775,7 @@ https://openai.com/index/managing-ai-investments-in-agentic-era
 https://openai.com/index/managing-frontier-ai-risk
 https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science
 https://openai.com/index/merge-builds-with-openai
+https://openai.com/index/millennium-expands-openai-access
 https://openai.com/index/model-misalignment-reporting-framework
 https://openai.com/index/model-ml
 https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare
@@ -884,6 +892,7 @@ https://openai.com/index/updated-model-spec
 https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials
 https://openai.com/index/v7
 https://openai.com/index/virgin-atlantic/chatgpt-work
+https://openai.com/index/vulnerability-response-with-ai
 https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training
 https://openai.com/index/why-teens-deserve-access-safe-ai
 https://openai.com/index/zapier
