@@ -72,6 +72,7 @@ https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-l
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research
+https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2-cyclones
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-extreme-weather-cyclone-predictions
 https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop
@@ -86,9 +87,11 @@ https://blog.google/innovation-and-ai/models-and-research/google-research/firesa
 https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts
 https://blog.google/innovation-and-ai/models-and-research/google-research/google-science-ai-flu-forecasts
 https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space
+https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research
 https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype
 https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response
 https://blog.google/innovation-and-ai/models-and-research/google-research/wildfire-tracking-ai
+https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit
 https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing
 https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices
 https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/
@@ -118,6 +121,7 @@ https://blog.google/innovation-and-ai/technology/developers-tools/expanding-mana
 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates
 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval
 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api
+https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents
 https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan
 https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash
 https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027
@@ -326,6 +330,7 @@ https://huggingface.co/blog/Arm/edge-ai-in-wonderland
 https://huggingface.co/blog/Dharma-AI/dharma-field-extractor
 https://huggingface.co/blog/Dharma-AI/gpu-management
 https://huggingface.co/blog/Dharma-AI/gpu-management-pt2
+https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
 https://huggingface.co/blog/Dharma-AI/newer-models-same-advantages
 https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time
 https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization
@@ -411,6 +416,7 @@ https://huggingface.co/blog/ibm-research/altk-evolve-consistency
 https://huggingface.co/blog/ibm-research/altk-evolve-hmm
 https://huggingface.co/blog/ibm-research/altk-evolve-sldd
 https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga
+https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
 https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1
 https://huggingface.co/blog/ibm-research/ibm-releases-sota-granite-time-series
 https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt
@@ -461,9 +467,11 @@ https://huggingface.co/blog/open-tts-leaderboard
 https://huggingface.co/blog/openrouter
 https://huggingface.co/blog/phonon-tts
 https://huggingface.co/blog/qvac/botpsy
+https://huggingface.co/blog/qvac/transcribepsy2
 https://huggingface.co/blog/qvac/visionpsy2-blog
 https://huggingface.co/blog/qwen4
 https://huggingface.co/blog/real-world-voiceeq
+https://huggingface.co/blog/recall-eval
 https://huggingface.co/blog/reflection-beam
 https://huggingface.co/blog/revamped-kernels
 https://huggingface.co/blog/rumble-2-flash
@@ -712,6 +720,7 @@ https://openai.com/index/how-agents-are-transforming-work/
 https://openai.com/index/how-ai-is-expanding-what-people-do-at-work
 https://openai.com/index/how-chatgpt-adoption-has-expanded
 https://openai.com/index/how-enterprises-put-ai-to-work
+https://openai.com/index/how-much-water-and-electricity-does-ai-use
 https://openai.com/index/how-news-organizations-are-using-ai
 https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast
 https://openai.com/index/how-the-world-is-putting-chatgpt-to-work
@@ -773,6 +782,7 @@ https://openai.com/index/low-resource-programming-languages
 https://openai.com/index/lvmh-media-division-partnership
 https://openai.com/index/managing-ai-investments-in-agentic-era
 https://openai.com/index/managing-frontier-ai-risk
+https://openai.com/index/mazda-openai-automotive-design-astra
 https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science
 https://openai.com/index/merge-builds-with-openai
 https://openai.com/index/millennium-expands-openai-access
@@ -891,6 +901,7 @@ https://openai.com/index/unlocking-self-improvement-gpt-red
 https://openai.com/index/updated-model-spec
 https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials
 https://openai.com/index/v7
+https://openai.com/index/violence-interventions-in-chatgpt
 https://openai.com/index/virgin-atlantic/chatgpt-work
 https://openai.com/index/vulnerability-response-with-ai
 https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training
