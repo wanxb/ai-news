@@ -67,6 +67,7 @@ https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-ma
 https://blog.google/company-news/outreach-and-initiatives/google-org/phd-fellows-2026
 https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool
 https://blog.google/company-news/outreach-and-initiatives/sustainability/saving-giant-kelp-australia
+https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership
 https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/
@@ -112,6 +113,8 @@ https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-
 https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week
 https://blog.google/innovation-and-ai/technology/ai/google-un-data-commons-platform
 https://blog.google/innovation-and-ai/technology/ai/love-rendered-film
+https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector
+https://blog.google/innovation-and-ai/technology/ai/playground-expansion
 https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform
 https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize
 https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026
@@ -156,6 +159,7 @@ https://blog.google/products-and-platforms/products/search/google-search-persona
 https://blog.google/products-and-platforms/products/search/home-decor-tips
 https://blog.google/products-and-platforms/products/search/nano-banana-3-search
 https://blog.google/products-and-platforms/products/search/running-race-training-tips
+https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live
 https://blog.google/products-and-platforms/products/search/search-services-history-controls
 https://blog.google/products-and-platforms/products/workspace/gemini-omni-personal-avatars
 https://blog.google/products-and-platforms/products/workspace/google-pics
@@ -220,8 +224,10 @@ https://code.minimax.io
 https://console.volcengine.com/ark/region:cn-beijing/managed-agents/quickstart?quickstartSessionProjectName=default
 https://deepmind.google/blog/accelerating-antimicrobial-discovery
 https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission
+https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio
 https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory
 https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity
+https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell
 https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease
 https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome
 https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types
@@ -359,6 +365,7 @@ https://huggingface.co/blog/agentic-evals
 https://huggingface.co/blog/allenai/astabrief
 https://huggingface.co/blog/allenai/benchmirt
 https://huggingface.co/blog/allenai/fairstress
+https://huggingface.co/blog/allenai/google-cloud-neurips
 https://huggingface.co/blog/allenai/hiro-acev2
 https://huggingface.co/blog/allenai/impactful-scheduling
 https://huggingface.co/blog/allenai/litpivot
@@ -389,10 +396,12 @@ https://huggingface.co/blog/asr-benchmark-optimization
 https://huggingface.co/blog/baseten
 https://huggingface.co/blog/building-with-ml-intern
 https://huggingface.co/blog/cerebras-gemma4-voice-ai
+https://huggingface.co/blog/color-speech
 https://huggingface.co/blog/cwe-bench
 https://huggingface.co/blog/decision
 https://huggingface.co/blog/eee-community-evals
 https://huggingface.co/blog/evaleval-aisi
+https://huggingface.co/blog/evaleval-eu-ai-office
 https://huggingface.co/blog/flux-3
 https://huggingface.co/blog/ggml-org/llama-cpp-v1
 https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
@@ -401,6 +410,7 @@ https://huggingface.co/blog/gradio-workflow-1111
 https://huggingface.co/blog/gradio-workflow-guide
 https://huggingface.co/blog/harness-adapters-at-scale
 https://huggingface.co/blog/harness-adapters-for-all
+https://huggingface.co/blog/hf-s3ream
 https://huggingface.co/blog/hf-torchneuron
 https://huggingface.co/blog/hf-torchtpu
 https://huggingface.co/blog/hub-gcp-marketplace
@@ -455,6 +465,7 @@ https://huggingface.co/blog/nvidia/nemotron-halloween
 https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026
 https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan
 https://huggingface.co/blog/nvidia/nemotron-transcribe-granary
+https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
 https://huggingface.co/blog/nvidia/open-data-for-agents
 https://huggingface.co/blog/nvidia/scale-diffusers-finetuning-nemo-automodel
 https://huggingface.co/blog/nvidia/scaling-indic-pretraining
@@ -465,6 +476,7 @@ https://huggingface.co/blog/open-asr-leaderboard-global-south
 https://huggingface.co/blog/open-asr-leaderboard-liva
 https://huggingface.co/blog/open-tts-leaderboard
 https://huggingface.co/blog/openrouter
+https://huggingface.co/blog/phonon-15-languages
 https://huggingface.co/blog/phonon-tts
 https://huggingface.co/blog/qvac/botpsy
 https://huggingface.co/blog/qvac/transcribepsy2
@@ -716,6 +728,7 @@ https://openai.com/index/helping-small-businesses-put-ai-to-work
 https://openai.com/index/helping-websites-express-ai-training-preferences
 https://openai.com/index/higgsfield-from-prompt-to-production-with-astra
 https://openai.com/index/higgsfield-longer-videos-voice
+https://openai.com/index/honoring-human-rights-defenders
 https://openai.com/index/how-agents-are-transforming-work/
 https://openai.com/index/how-ai-is-expanding-what-people-do-at-work
 https://openai.com/index/how-chatgpt-adoption-has-expanded
@@ -760,6 +773,7 @@ https://openai.com/index/introducing-openai-presence
 https://openai.com/index/introducing-shirudo
 https://openai.com/index/introducing-the-agents-api
 https://openai.com/index/introducing-the-rosalind-academic-plan
+https://openai.com/index/investing-in-san-francisco-housing
 https://openai.com/index/invideo-builds-with-gpt-6-astra
 https://openai.com/index/itau-generative-ai
 https://openai.com/index/jalapeno-first-results
@@ -836,6 +850,7 @@ https://openai.com/index/put-data-to-work
 https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands
 https://openai.com/index/qodo-codex-plugin
 https://openai.com/index/radisson
+https://openai.com/index/reconstructing-molecular-structures-with-ai
 https://openai.com/index/reimagining-advertising-with-ai
 https://openai.com/index/replit
 https://openai.com/index/research-acceleration-jagged-frontier
@@ -907,6 +922,7 @@ https://openai.com/index/vulnerability-response-with-ai
 https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training
 https://openai.com/index/why-teens-deserve-access-safe-ai
 https://openai.com/index/zapier
+https://openai.com/policies/au-privacy-information
 https://platform.deepseek.com
 https://platform.deepseek.com/api_keys
 https://platform.minimax.io/activity/contact-us-en
@@ -975,6 +991,7 @@ https://www.anthropic.com/news/public-benefit-fund
 https://www.anthropic.com/news/rare-disease-research-grants
 https://www.anthropic.com/news/redeploying-fable-5
 https://www.anthropic.com/news/reflect-with-claude
+https://www.anthropic.com/news/risk-report-updates
 https://www.anthropic.com/news/roadshow-launch
 https://www.anthropic.com/news/s1-sec
 https://www.anthropic.com/news/safeguards
