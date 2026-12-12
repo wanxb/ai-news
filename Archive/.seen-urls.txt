@@ -231,6 +231,7 @@ https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the
 https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease
 https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome
 https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types
+https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion
 https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research
 https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely
 https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model
@@ -499,6 +500,7 @@ https://huggingface.co/blog/torch-attention-profile
 https://huggingface.co/blog/torch-neuronx-model-support
 https://huggingface.co/blog/train-multi-vector-encoder
 https://huggingface.co/blog/training-swarms
+https://huggingface.co/blog/training-swarms-part-2
 https://huggingface.co/blog/transformers-llama-cpp-quants
 https://huggingface.co/blog/transformers-mic
 https://huggingface.co/blog/video-trainium3
@@ -587,6 +589,7 @@ https://openai.com/business/customer-stories/ifood
 https://openai.com/business/customer-stories/intentful-dots
 https://openai.com/business/customer-stories/intuit
 https://openai.com/business/customer-stories/leave-a-nest
+https://openai.com/business/customer-stories/mozilla-firefox-security
 https://openai.com/business/customer-stories/netomi-2026
 https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 https://openai.com/business/customer-stories/pillsbury
@@ -761,6 +764,7 @@ https://openai.com/index/introducing-genebench-pro
 https://openai.com/index/introducing-gpt-6-1-sol
 https://openai.com/index/introducing-gpt-6-1-terra
 https://openai.com/index/introducing-gpt-6-2-astra-sol
+https://openai.com/index/introducing-gpt-6-3-astra
 https://openai.com/index/introducing-gpt-6-cyber
 https://openai.com/index/introducing-gpt-6-sol-and-luna
 https://openai.com/index/introducing-gpt-live
