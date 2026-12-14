@@ -121,14 +121,10 @@ button:not(:disabled), select, summary { cursor: pointer; }
 .layout[data-view="overview"] {
   display: grid;
   grid-template-columns: minmax(0, 1.62fr) minmax(320px, 1fr);
-  grid-template-areas: "lead rank" "feed rank";
   align-items: start;
-  row-gap: 32px;
-  column-gap: clamp(24px, 4vw, 52px);
+  gap: 24px clamp(24px, 4vw, 52px);
 }
-.lead { grid-area: lead; min-width: 0; }
-.feed { grid-area: feed; min-width: 0; }
-.leaderboard { grid-area: rank; min-width: 0; }
+.lead, .leaderboard { min-width: 0; }
 .section-heading {
   display: flex;
   justify-content: space-between;
@@ -142,23 +138,25 @@ button:not(:disabled), select, summary { cursor: pointer; }
   font-weight: 710;
   letter-spacing: -.035em;
 }
-.section-date, .text-link {
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
   font-size: 13px;
   font-weight: 600;
   color: var(--accent);
   white-space: nowrap;
 }
-.section-date { font-variant-numeric: tabular-nums; }
-.text-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; }
 .loading { color: var(--muted); font-size: 14px; }
-.lead .loading { min-height: 230px; padding-block: 24px; }
+.lead .loading { padding-block: 8px 14px; }
 
+/* Let the lead grow with its title while keeping the next headlines close. */
 .feature-story {
   display: grid;
-  align-content: space-between;
-  gap: 19px;
-  min-height: 302px;
-  padding: clamp(23px, 4.2vw, 42px);
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  padding: clamp(16px, 2.6vw, 28px);
   border: 1px solid var(--feature-line);
   border-radius: 14px;
   background: var(--feature);
@@ -166,27 +164,24 @@ button:not(:disabled), select, summary { cursor: pointer; }
 .feature-story:focus-visible { border-color: var(--accent); }
 .feature-story:hover { background: var(--feature-hover); }
 .feature-story h3 {
-  max-width: 19ch;
-  margin-top: 10px;
-  font-size: clamp(29px, 4.25vw, 55px);
+  max-width: 28ch;
+  margin-top: 8px;
+  font-size: clamp(25px, 3vw, 40px);
   font-weight: 710;
-  line-height: 1.03;
+  line-height: 1.12;
   letter-spacing: -.057em;
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
-.feature-story:hover .feature-link { text-decoration: underline; }
-.feature-story .story-description { max-width: 54ch; margin-top: 14px; font-size: 15px; }
-.feature-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  min-height: 44px;
-  justify-self: start;
-  justify-content: start;
-  color: var(--accent);
-  font-size: 13px;
-  font-weight: 680;
+.feature-story .out-arrow { color: var(--accent); font-size: 16px; }
+.feature-story .story-description {
+  /* This excerpt previews the linked article without pushing the other headlines away. */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  max-width: 60ch;
+  margin-top: 8px;
 }
 .story-meta {
   display: flex;
@@ -202,7 +197,10 @@ button:not(:disabled), select, summary { cursor: pointer; }
 .story-meta time { font-family: var(--mono); font-variant-numeric: tabular-nums; }
 .story-description { margin-top: 6px; color: var(--muted); font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
 .story-list { list-style: none; padding: 0; margin: 0; }
-.feed .story-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
+.lead .story-list { margin-top: 6px; }
+.lead .story-list:empty { display: none; }
+.lead .story { padding-block: 12px; }
+.lead .story:first-child { border-top: 0; }
 .story {
   position: relative;
   min-width: 0;
@@ -229,6 +227,11 @@ button:not(:disabled), select, summary { cursor: pointer; }
   flex-wrap: wrap;
   gap: 4px 8px;
   margin-bottom: 12px;
+}
+/* Match the archive link's target height so the lead and ranking board start together. */
+.layout[data-view="overview"] .rank-header {
+  align-items: center;
+  min-height: 44px;
 }
 .rank-status { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .rank-board {
@@ -387,19 +390,14 @@ button:not(:disabled), select, summary { cursor: pointer; }
 }
 
 @media (max-width: 810px) {
-  .layout[data-view="overview"] {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "lead" "rank" "feed";
-    row-gap: 25px;
-  }
-  .feature-story { min-height: auto; }
+  /* One column follows the section order, with the full digest above the ranking. */
+  .layout[data-view="overview"] { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 649px) {
   .masthead { padding-top: 5px; }
   .views { order: 1; width: 100%; }
   [data-embedded] .masthead { padding-top: 0; }
-  .layout[data-view="overview"] { row-gap: 22px; }
   .archive { display: block; }
   .archive-sidebar { margin-bottom: 23px; }
   .archive-controls { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
@@ -408,6 +406,5 @@ button:not(:disabled), select, summary { cursor: pointer; }
   .archive-group h4 { padding-top: 11px; }
 }
 @media (max-width: 475px) {
-  .feed .story-list { grid-template-columns: minmax(0, 1fr); }
   .rank-description { padding-left: 0; }
 }

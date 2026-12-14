@@ -1,9 +1,7 @@
 const layout = document.querySelector(".layout");
 const lead = document.querySelector(".lead");
-const leadDate = document.querySelector("#lead-date");
 const leadStatus = document.querySelector("#lead-status");
 const leadStory = document.querySelector("#lead-story");
-const feed = document.querySelector("#recent-feed");
 const feedStories = document.querySelector("#feed-stories");
 const rankingPanel = document.querySelector(".leaderboard");
 const rankStatus = document.querySelector("#rank-status");
@@ -202,21 +200,19 @@ function storyItem(story, headingTag, inArchive) {
 }
 
 function renderLead(story) {
-  leadDate.hidden = !story;
   leadStory.replaceChildren();
   if (!story) return;
 
-  leadDate.dateTime = story.date;
-  leadDate.textContent = dateLabel(story.date);
-  const link = outgoingLink(null, story.url, false);
+  const link = outgoingLink(null, story.url);
   link.className = "feature-story";
   link.setAttribute("aria-labelledby", "feature-title");
   const content = element("div");
   const title = element("h3", story.title);
   title.id = "feature-title";
-  content.append(storyMeta(story, false), title);
+  // This date belongs to the article because the section can span multiple editions.
+  content.append(storyMeta(story, true), title);
   if (story.summary) content.append(element("p", story.summary, "story-description"));
-  link.append(content, element("span", "阅读原文 ↗", "feature-link"));
+  link.prepend(content);
   leadStory.append(link);
 }
 
@@ -276,13 +272,13 @@ async function renderNews(view, date) {
   // An older response may populate the cache, but it must not replace the current view.
   if (view === "overview") {
     setStatus(leadStatus, "正在加载资讯…");
+    // Reset both parts of the digest before loading or retrying an overview request.
     renderLead(null);
-    feed.hidden = true;
+    feedStories.replaceChildren();
     const { stories, failed } = await overviewEditions();
     if (request !== newsRequest) return;
     renderLead(stories[0]);
     feedStories.replaceChildren(...stories.slice(1, 7).map((item) => storyItem(item, "h3", false)));
-    feed.hidden = stories.length < 2;
     setStatus(leadStatus, failed ? "部分资讯暂时无法载入。" : stories.length ? "" : "近期暂无资讯。");
     if (failed) requestedNews = undefined;
     return;
@@ -320,7 +316,6 @@ function renderRoute() {
   const period = periodButtons.some((button) => button.dataset.period === requestedPeriod) ? requestedPeriod : "week";
   layout.dataset.view = view;
   lead.hidden = view !== "overview";
-  feed.hidden = view !== "overview" || feedStories.children.length === 0;
   rankingPanel.hidden = view === "archive";
   archive.hidden = view !== "archive";
 
