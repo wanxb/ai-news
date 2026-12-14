@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-04",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "title": "The latest AI news we announced in November 2026"
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "date": "2026-12-04",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+    }
+  ]
+}

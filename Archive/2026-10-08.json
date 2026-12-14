@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-08",
+  "items": [
+    {
+      "url": "https://openai.com/index/teens-learn-and-plan",
+      "source": "OpenAI",
+      "date": "2026-10-07",
+      "summary": "College Planner is coming to ChatGPT for Teens to help students manage college applications, alongside new flashcards, quizzes, and a teen AI council.",
+      "title": "Helping teens learn, plan, and shape the future of AI"
+    },
+    {
+      "url": "https://openai.com/index/radisson",
+      "source": "OpenAI",
+      "date": "2026-10-07",
+      "summary": "Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.",
+      "title": "Radisson Hotel Group brings hotel discovery into ChatGPT"
+    },
+    {
+      "url": "https://openai.com/index/gpt-6-for-everyone",
+      "source": "OpenAI",
+      "date": "2026-10-07",
+      "summary": "GPT‑6 is rolling out globally in ChatGPT with Intelligent UI, delivering faster responses with visuals and interactive experiences you can explore and use directly.",
+      "title": "GPT-6 and Intelligent UI for everyone"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-07",
+      "summary": "Overview of Playground",
+      "title": "Introducing Playground: Create and play custom games"
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/open-d1",
+      "source": "Hugging Face",
+      "date": "2026-10-08",
+      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "title": "Multimodal open d1 decision models for the edge"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026",
+      "source": "Hugging Face",
+      "date": "2026-10-07",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "One Model Family, Two Gold-Level Results: Fine-Tuning Nemotron for IOI and IMO"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-microsoft-windows-event/",
+      "source": "NVIDIA",
+      "date": "2026-10-08",
+      "summary": "At a Microsoft event in San Francisco on Wednesday, Jensen Huang and Satya Nadella outlined how NVIDIA and Microsoft are co-engineering hardware and software for AI agents to run on Windows PCs.…",
+      "title": "NVIDIA, Microsoft Kick Off a New Beginning for Windows PCs With RTX Spark and AI Agents"
+    }
+  ]
+}

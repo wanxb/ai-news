@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-17",
+  "items": [
+    {
+      "url": "https://openai.com/index/itau-generative-ai",
+      "source": "OpenAI",
+      "date": "2026-10-17",
+      "summary": "With ia.i, a conversational interface, and the IARA governance platform, Itaú is applying its AI First strategy to customers and employees — in one of Brazil’s most regulated sectors.",
+      "title": "How Itaú is building generative AI for its entire customer base"
+    },
+    {
+      "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
+      "source": "OpenAI",
+      "date": "2026-10-16",
+      "summary": "Two engineers shipped Stack Overflow for Agents in a few weeks with Codex, and its ChatGPT plugin helped drive up to 10× growth in agent creation.",
+      "title": "Stack Overflow for Agents triples signups with ChatGPT plugin"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/scaling-indic-pretraining",
+      "source": "Hugging Face",
+      "date": "2026-10-16",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline"
+    },
+    {
+      "url": "https://huggingface.co/blog/reflection-beam",
+      "source": "Hugging Face",
+      "date": "2026-10-16",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Welcome Beam: a 501B open model you can own, customize, and scale"
+    }
+  ]
+}

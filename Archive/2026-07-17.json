@@ -1,0 +1,40 @@
+{
+  "date": "2026-07-17",
+  "items": [
+    {
+      "url": "https://openai.com/index/a-scorecard-for-the-ai-age",
+      "source": "OpenAI",
+      "date": "2026-07-17",
+      "summary": "Sarah Friar, CFO of OpenAI, introduces a practical AI scorecard to measure ROI through useful work, cost per successful task, dependability, and return on compute.",
+      "title": "A scorecard for the AI age"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/scale-diffusers-finetuning-nemo-automodel",
+      "source": "Hugging Face",
+      "date": "2026-07-17",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "Fine-tune video and image models at scale with NVIDIA NeMo Automodel and 🤗 Diffusers"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/nvidia-vera-rubin-post-training-intelligence-per-dollar/",
+      "source": "NVIDIA",
+      "date": "2026-07-17",
+      "summary": "Lowest cost per token from extreme codesign maximizes intelligence per dollar for post-training in the agentic era.",
+      "title": "NVIDIA Vera Rubin Maximizes Intelligence per Dollar for Post-Training Workloads — a Key Metric for Agentic AI"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/31-kimi-k3-open-weights-july-27",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-17",
+      "summary": "时间线在刷「3T 级开源模型」，Hugging Face 上却还是空的。Moonshot 对 7 月 27 日到底承诺了什么，以及这周该跑 API 而不是幻想本机 24GB 显卡。",
+      "title": "Kimi K3 开源权重 7 月 27 日：今天能用什么"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/31-kimi-k3-open-weights-july-27",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-17",
+      "summary": "时间线在刷「3T 级开源模型」，Hugging Face 上却还是空的。Moonshot 对 7 月 27 日到底承诺了什么，以及这周该跑 API 而不是幻想本机 24GB 显卡。",
+      "title": "阅读全文:Kimi K3 开源权重 7 月 27 日：今天能用什么"
+    }
+  ]
+}

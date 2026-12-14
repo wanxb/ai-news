@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-03",
+  "items": [
+    {
+      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+      "source": "OpenAI",
+      "date": "2026-11-03",
+      "summary": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
+      "title": "Rewarding defenders with bigger bug bounties"
+    },
+    {
+      "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+      "source": "OpenAI",
+      "date": "2026-11-03",
+      "summary": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
+      "title": "Preparing our next security sprint to harden OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/scaling-git-at-openai",
+      "source": "OpenAI",
+      "date": "2026-11-02",
+      "summary": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
+      "title": "Scaling Git at OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/grid-protectors-program",
+      "source": "OpenAI",
+      "date": "2026-11-02",
+      "summary": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
+      "title": "Introducing the Grid Protectors Program"
+    },
+    {
+      "url": "https://openai.com/index/lifeval",
+      "source": "OpenAI",
+      "date": "2026-11-02",
+      "summary": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
+      "title": "LifeVal"
+    },
+    {
+      "url": "https://openai.com/index/qodo-codex-plugin",
+      "source": "OpenAI",
+      "date": "2026-11-02",
+      "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
+      "title": "Qodo builds context into AI code review with Codex"
+    },
+    {
+      "url": "https://openai.com/index/dan-driscoll-joins-openai",
+      "source": "OpenAI",
+      "date": "2026-11-02",
+      "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
+      "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-03",
+      "summary": "Animated carousel of images from AI posts in October",
+      "title": "The latest AI news we announced in October 2026"
+    },
+    {
+      "url": "https://x.ai/news/data-bot",
+      "source": "xAI (Grok)",
+      "date": "2026-11-02",
+      "summary": "Data Bot is a Team Bot in Grok Bot that the data science team teaches, so every team can query the warehouse, run analyses, and get answers the way a data scientist would.",
+      "title": "Product·Nov 2, 2026Giving every team a data scientist with Grok Bot"
+    }
+  ]
+}

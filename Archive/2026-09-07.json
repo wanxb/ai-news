@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-07",
+  "items": [
+    {
+      "url": "https://openai.com/index/an-alien-mind",
+      "source": "OpenAI",
+      "date": "2026-09-06",
+      "summary": "Jakub Pachocki reflects on increasingly capable AI and the challenge of keeping it aligned. He calls for stronger safeguards and international coordination.",
+      "title": "An Alien Mind"
+    },
+    {
+      "url": "https://openai.com/index/research-acceleration-view-inside-openai",
+      "source": "OpenAI",
+      "date": "2026-09-06",
+      "summary": "Inside OpenAI, coding agents are reshaping AI research. Explore early data on agent usage, experiment velocity, task complexity, and research acceleration.",
+      "title": "Research acceleration: The view inside OpenAI"
+    }
+  ]
+}

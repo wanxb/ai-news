@@ -1,0 +1,54 @@
+{
+  "date": "2026-09-16",
+  "items": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-16",
+      "summary": "Explore this collection to see how experts and local leaders are using AI breakthroughs to ensure everyone can share the opportunity of AI.",
+      "title": "AI for Societal Impact"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-16",
+      "summary": "B-roll showing diverse environments and people, including a teacher and students in a classroom and a patient with a doctor",
+      "title": "Building AI to accelerate science and improve lives"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-for-every-language/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-16",
+      "summary": "Animation of several words in different languages slowly zooming past",
+      "title": "AI for everyone in every language"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/wildfire-tracking-ai/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-16",
+      "summary": "Ask a scientist about wildfire detection",
+      "title": "Ask a Scientist: How can researchers use AI to spot a wildfire?"
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-16",
+      "summary": "Gemini 3.8 Live and Gemini 3.8 Live Extended Thinking are our most advanced live dialogue models yet, built for natural conversation.",
+      "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-15",
+      "summary": "Text \"AI & Economy Atlas v1.0 2026\" with the Google G and a spinning globe illustration",
+      "title": "New insights from Google’s AI & Economy ATLAS"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
+      "source": "Hugging Face",
+      "date": "2026-09-16",
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "title": "Your Agent Aced the Task. Will It Do It Again?"
+    }
+  ]
+}

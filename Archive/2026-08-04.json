@@ -1,0 +1,64 @@
+{
+  "date": "2026-08-04",
+  "items": [
+    {
+      "url": "https://x.com/OpenAI/status/2084378415818579975",
+      "source": "OpenAI",
+      "date": "2026-08-04",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "GPT-Live can listen while it speaks. To make that feel natural at ChatGPT scale, we rebuilt the voice stack from client to model. This new architecture keeps audio flowing continuously, so deeper reasoning and tool use don't interrupt the conversation. https://t.co/53VTTsqXg0"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2084352161404920316",
+      "source": "OpenAI",
+      "date": "2026-08-04",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "An internal version of our next major model produced 10 new results on long-standing open problems in mathematics and theoretical computer science, using roughly $2,000 worth of tokens at GPT-5.6 Sol API rates. https://t.co/4cgowmPOpY"
+    },
+    {
+      "url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
+      "source": "OpenAI",
+      "date": "2026-08-03",
+      "summary": "GPT-Live enables continuous voice interaction with AI, using a turnless speech model and low-latency architecture for faster, more natural conversations.",
+      "title": "How we built a realtime system for responsive voice AI in six months"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2084373337380356177",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-04",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "What are you cooking up with Gemini Omni? Drop your creations in the replies. 👇 Reminder: Free users can create up to 10 videos *at no cost* with Gemini Omni until August 4th, 2026 at 11:59pm PT."
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2084374298530107465",
+      "source": "NVIDIA",
+      "date": "2026-08-04",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "A long-context model's serving speed is largely decided before training starts. Attention used to be a small part of a model's inference cost, but its share grows sharply as context windows expand. Once attention is the majority of the work, faster kernels stop being enough, and https://t.co/UItzb49e16"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2084310189239579130",
+      "source": "NVIDIA",
+      "date": "2026-08-04",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Hermes Agent 🤝 NeMo Relay"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/44-kimi-k3-vision-multimodal-guide",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-08-03",
+      "summary": "K3 不只聊文字，还能看截图和视频。本文讲清视觉真正有用的场景、API 怎么传图，以及哪些用法只会白白烧 token。",
+      "title": "Kimi K3 视觉多模态指南：截图、视频，以及什么时候值得上"
+    }
+  ]
+}

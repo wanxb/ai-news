@@ -7,6 +7,9 @@ on:
       - .github/workflows/pages.yml
       - index.html
       - favicon.*
+      - reader.css
+      - reader.js
+      - github-ranking.json
       - Archive/**
   # The daily workflow commits with GITHUB_TOKEN, so its push cannot trigger another workflow.
   workflow_run:
@@ -34,9 +37,10 @@ jobs:
           ref: main
       - name: Stage the public timeline and archive
         run: |
-          mkdir _site
-          cp index.html favicon.* _site/
-          cp -r Archive _site/Archive
+          # Match the reader's relative URLs and publish only its public data.
+          mkdir -p _site/Archive
+          cp index.html favicon.* reader.css reader.js github-ranking.json _site/
+          cp Archive/*.json _site/Archive/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

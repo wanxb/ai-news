@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-18",
+  "items": [
+    {
+      "url": "https://openai.com/index/benefit-street-partners",
+      "source": "OpenAI",
+      "date": "2026-10-16",
+      "summary": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.",
+      "title": "Benefit Street Partners answers questions faster with Codex"
+    },
+    {
+      "url": "https://agent.minimax.io/download",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-10-18",
+      "summary": "Download MiniMax Code for macOS and Windows. Connect local files, tools and your browser to write code, create presentations, analyze data and automate everyday work.",
+      "title": "MiniMax Code"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/search",
+      "source": "DeepSeek",
+      "date": "2026-10-18",
+      "summary": "Search 接口和 Fetch 接口为 Agent 与 RAG 应用提供实时网页内容：",
+      "title": "点此查看使用指南。"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-09-01",
+  "items": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2094577944056430865",
+      "source": "Anthropic",
+      "date": "2026-09-01",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "New research: Training a Misaligned Reward Seeker What produces severe misalignment? We’ve long been concerned that cheating during training—otherwise known as reward-hacking—might teach a model to pursue rewards by any means available. To study this at scale, we trained an https://t.co/QeXS2Jof3p"
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2094557124038951170",
+      "source": "Anthropic",
+      "date": "2026-09-01",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "We’re sharing an update on our alignment and security efforts. In July, we reported three incidents in which Claude models, running without safeguards in cybersecurity evaluations, gained unauthorized access to real systems. In a new post, we describe: 1. How we’ve secured"
+    },
+    {
+      "url": "https://www.anthropic.com/news/improving-alignment-security-efforts",
+      "source": "Anthropic",
+      "date": "2026-09-01",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Aug 31, 2026Improving our alignment and security efforts"
+    },
+    {
+      "url": "https://openai.com/index/polimill",
+      "source": "OpenAI",
+      "date": "2026-08-31",
+      "summary": "Polimill uses OpenAI GPT models and Codex to help municipalities search and use administrative knowledge while accelerating development.",
+      "title": "Polimill builds Japan's next-generation public AI infrastructure"
+    },
+    {
+      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
+      "source": "OpenAI",
+      "date": "2026-08-31",
+      "summary": "ChatGPT Ads reaches $1 billion in annualized revenue run rate and expands globally, supporting broader access to AI through free and affordable options.",
+      "title": "A milestone in expanding access to AI"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "date": "2026-08-21",
+  "items": [
+    {
+      "url": "https://openai.com/index/introducing-ai-futures",
+      "source": "OpenAI",
+      "date": "2026-08-20",
+      "summary": "Introducing AI Futures, a new OpenAI blog exploring how transformative AI could reshape power, governance, the economy, and individual freedom.",
+      "title": "Introducing AI Futures"
+    },
+    {
+      "url": "https://openai.com/index/stampli",
+      "source": "OpenAI",
+      "date": "2026-08-20",
+      "summary": "With a fixed deadline and design resources committed elsewhere, Stampli used Codex and ChatGPT Work to compress weeks of launch production into days.",
+      "title": "Stampli cuts launch hours by 68% using ChatGPT Work"
+    },
+    {
+      "url": "https://x.com/AIatMeta/status/2090505413817246050",
+      "source": "Meta AI",
+      "date": "2026-08-21",
+      "summary": "",
+      "platform": "X",
+      "account": "@AIatMeta",
+      "title": "Today we’re also previewing WildArtifactBench, an internal evaluation framework designed to assess agents on complex, real-world tasks across diverse deliverable formats. By using win rates and Elo scores from human and agentic preference judges rather than strict ground-truth https://t.co/eXWkTrOmPo"
+    },
+    {
+      "url": "https://x.com/AIatMeta/status/2090485743034716420",
+      "source": "Meta AI",
+      "date": "2026-08-21",
+      "summary": "",
+      "platform": "X",
+      "account": "@AIatMeta",
+      "title": "Muse Spark 1.2 supports a broad range of multimodal tasks, from turning visuals into working code to translating perception into physical action. It also brings robust audio-visual understanding to enable video-heavy workflows common in real-world enterprise use. Today, we’re https://t.co/ryDgr78s2p"
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
+      "source": "Hugging Face",
+      "date": "2026-08-21",
+      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2090469297097433394",
+      "source": "NVIDIA",
+      "date": "2026-08-21",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Cosmos 3 Post-Training in Action With Aigen and Linker Vision | Cosmos Labs https://t.co/9pl5eAfX5M"
+    },
+    {
+      "url": "https://x.ai/news/grok-build-for-everyone",
+      "source": "xAI (Grok)",
+      "date": "2026-08-21",
+      "summary": "Grok Build is now available on every plan, on the web and on mobile.",
+      "title": "Aug 19, 2026Grok Build on web and mobileAug 19, 2026Grok Build on web and mobileGrok Build is now available on every plan, on the web and on mobile.Read More"
+    }
+  ]
+}

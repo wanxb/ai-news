@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "date": "2026-12-09",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "title": "Scaling a coordinated response to critical vulnerabilities"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "date": "2026-12-08",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak"
+    },
+    {
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "date": "2026-12-08",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "title": "Millennium expands access to OpenAI models and expertise"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-09",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet."
+    },
+    {
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-09",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+    },
+    {
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-08",
+      "summary": "Google introduces Nano Banana 3, enabling precise image edits with transparent backgrounds and multi-turn consistency. See what’s new.",
+      "title": "Nano Banana 3 brings precise creative control to your images"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "date": "2026-12-09",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "source": "NVIDIA",
+      "date": "2026-12-09",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s…",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA",
+      "date": "2026-12-08",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open…",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields"
+    }
+  ]
+}

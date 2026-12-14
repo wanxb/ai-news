@@ -1,0 +1,137 @@
+{
+  "date": "2026-09-03",
+  "items": [
+    {
+      "url": "https://openai.com/index/atv-big-air-tour",
+      "source": "OpenAI",
+      "date": "2026-09-02",
+      "summary": "ATV Big Air Tour uses ChatGPT Work to speed up marketing, merchandising, and more. It even turned merchandise photos into an inventory website in 15 minutes.",
+      "title": "ATV Big Air Tour turned 3 days of work into 3 hours with ChatGPT"
+    },
+    {
+      "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-03",
+      "summary": "The Fairwind Program is a limited access program for governments and trusted partners to use our cyber defense tools.",
+      "title": "Proactive cyber defense for governments and enterprises"
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-03",
+      "summary": "Gemini 3.8 Flash and 3.8 Flash Cyber deliver next-generation intelligence for agentic workflows and cybersecurity.",
+      "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2095196704769237137",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-03",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "Gemini 3.8 Flash Cyber gives defenders a decisive advantage with expert vulnerability detection and autonomous patching. Here’s how it helps teams stay ahead of emerging threats 🧵 https://t.co/1RXF9bRWws"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2095197704406065635",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-03",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "Identifying security flaws is only half the battle; generating automated, reliable fixes in real time is where defense gets real. Enter Gemini 3.8 Flash Cyber ⚡️🛡 The new release is a major improvement from our 3.5 generation and among our most capable defensive models to https://t.co/lnprw6z9Dv"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/fairwind-program/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-02",
+      "summary": "Introducing Fairwind Program",
+      "title": "Proactive cyber defense for governments and enterprises"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2095175498967949359",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-02",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "Two new Gemini models are here to help scale your AI agents and secure code: 🔘 3.8 Flash: our most intelligent model yet with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning. 🔘 3.8 Flash Cyber: our most capable https://t.co/EEJDIMhRwp"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2095175759606231439",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-02",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "We’re introducing Gemini 3.8 Flash ⚡️ built to tackle complex agentic and multi-step tasks with even greater diligence. Our most intelligent workhorse model yet delivers significant improvements in reasoning, evolving to an AI partner that doesn’t just write code, but can also https://t.co/4pmziqW5BY"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2095176192307691835",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-02",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Our newest Gemini 3.8 Flash model is available starting today for Pro and Ultra users. Designed to work harder, Gemini 3.8 Flash delivers more reliable, comprehensive responses for actionable advice on everyday topics and in-depth tasks like text analysis and complex coding."
+    },
+    {
+      "url": "https://x.com/AIatMeta/status/2095234385129963666",
+      "source": "Meta AI",
+      "date": "2026-09-03",
+      "summary": "",
+      "platform": "X",
+      "account": "@AIatMeta",
+      "title": "We’re excited to release Muse Spark 1.3 with improved performance on agentic and coding tasks, and a focus on real-world usability. Key capabilities: → Sustains longer-horizon work across multiple workflows in a single thread → More actively collaborates with users: it asks https://t.co/1GJUaFqrTZ"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/real-time-intelligence",
+      "source": "Hugging Face",
+      "date": "2026-09-02",
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "title": "Real-Time Intelligence with IBM Time Series Models on Confluent"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2095232821912912328",
+      "source": "NVIDIA",
+      "date": "2026-09-03",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "DGX Spark Live: Perplexity Portable Computer Goes Local https://t.co/jYwLOCtKly"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2095217259610550730",
+      "source": "NVIDIA",
+      "date": "2026-09-03",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "The Open Secure AI Alliance is beginning its next chapter with the Linux Foundation. We helped form the alliance to bring organizations together around open, practical ways to secure AI systems. Great to see that work continue with the Linux Foundation."
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2095210177687654880",
+      "source": "NVIDIA",
+      "date": "2026-09-03",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "AITX Austin Hackathon Winners Spotlight https://t.co/JHdIq4f7GV"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2094842432475304374",
+      "source": "NVIDIA",
+      "date": "2026-09-02",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Can a security defense catch an attack it hasn’t seen before? We teamed with @CrowdStrike to evaluate an offensive-defensive system built on its SafeMind agentic system, where AI agents simulate controlled attacks, turn telemetry into detection rules, then test them against new https://t.co/C6uiNr5Tzt"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/51-kimi-k3-h3-max-video-prompts",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-09-02",
+      "summary": "Kimi K3 不是 MiniMax H3 Max。用 K3 写带时间轴的分镜、挑静帧，再到 H3 Max 渲 5–15 秒、480P/768P、带原生音频的短片。别等聊天框出片。",
+      "title": "Kimi K3 + MiniMax H3 Max：先写分镜再出片"
+    }
+  ]
+}

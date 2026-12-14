@@ -1,0 +1,124 @@
+{
+  "date": "2026-08-28",
+  "items": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2093038426140651791",
+      "source": "Anthropic",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "Today, we're kicking off the first phase of the research preview for Model Hardware Standard (MHS): a new standard for AI agents to safely operate physical equipment in scientific research and advanced manufacturing. Read more: https://t.co/XQ2y9EW7Af https://t.co/kgyCvZ6iYc"
+    },
+    {
+      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+      "source": "Anthropic",
+      "date": "2026-08-28",
+      "summary": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and…",
+      "title": "Previewing the Model Hardware StandardAnnouncementsAug 27, 2026We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers."
+    },
+    {
+      "url": "https://www.anthropic.com/news/expanding-support-for-scientists",
+      "source": "Anthropic",
+      "date": "2026-08-28",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Aug 27, 2026AnnouncementsExpanding our support for scientists"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2093074192636018977",
+      "source": "OpenAI",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We have a limited window to strengthen cyber defenses, and together with organizations including @AnthropicAI, @awscloud, @Google, @Microsoft, and @Oracle, we're calling for a global effort to give defenders the tools, resources, and support to protect the infrastructure we all https://t.co/XiKitsf5wb"
+    },
+    {
+      "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
+      "source": "OpenAI",
+      "date": "2026-08-27",
+      "summary": "A randomized study of more than 1,000 students examines ChatGPT, critical thinking, originality, and student performance on a real-world university assignment.",
+      "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training"
+    },
+    {
+      "url": "https://openai.com/index/expanding-our-presence-in-brazil",
+      "source": "OpenAI",
+      "date": "2026-08-27",
+      "summary": "OpenAI is expanding its presence in Brazil, deepening engagement with developers, businesses, and communities to support AI adoption across the country.",
+      "title": "Expanding OpenAI’s presence in Brazil"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-28",
+      "summary": "Graphic depicting new travel features for AI Mode in Search",
+      "title": "3 new ways to plan and book travel in Search"
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-28",
+      "summary": "Gemini Omni 1.1 Flash brings a new suite of creative controls and generative video capabilities to developers.",
+      "title": "Gemini Omni 1.1 Flash lets you build with more control"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2093019627437662680",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "From weather forecasting to robotics, intelligent decision-making relies on understanding the unknown. Our VP Research @ZoubinGhahrama1 explores with @fryrsquared why teaching systems self-doubt and probability can lead to safer, more reliable real-world decision-making. 🧠 https://t.co/dg5qx77j94"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2093008998987403303",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "Meet Gemini Omni 1.1 Flash ⚡️ Our newest multimodal model for video generation and editing. It now features your favorite creative controls from Veo, plus brand new capabilities. Enjoy features like 4K upscaling, first / last frame control, and fast 360p drafting. But, the https://t.co/eJiWsqFwxt"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2093107727363092677",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Rev up your story by extending the scene with Gemini Omni 1.1 Flash. 🏎️ Now you can build longer stories or branch into new creative directions by creating or uploading a video and then asking Gemini to extend the scene from right where it left off."
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2093036268288610520",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "New productivity upgrades to Gemini Live bring in agentic capabilities, so you can do more with your voice. Now you can listen to your Daily Brief, triage your email, or get help from Spark, all by talking with Gemini."
+    },
+    {
+      "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-27",
+      "summary": "Piloting the world's first double-blind AI evaluations",
+      "title": "Piloting the world's first double-blind AI evaluations"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2092961763553677387",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-27",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "In an industry first, we’re piloting double-blind evaluations for frontier AI. By creating a secure environment where neither test prompts nor model weights are revealed, we can ensure external safety and performance evaluations of our models remain private, robust, and https://t.co/puvIVxDjq7"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/vera-cpu-delivery/",
+      "source": "NVIDIA",
+      "date": "2026-08-27",
+      "summary": "NVIDIA Vice President of Hyperscale and HPC Ian Buck hand-delivers Vera CPU systems across the AI ecosystem as Vera begins shipping at scale.",
+      "title": "Delivering Vera: NVIDIA’s First CPU Built for Agents Is Shipping Now"
+    }
+  ]
+}

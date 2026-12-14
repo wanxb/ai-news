@@ -1,0 +1,12 @@
+{
+  "date": "2026-08-10",
+  "items": [
+    {
+      "url": "https://kimi-k2.org/zh/blog/49-kimi-k3-8gb-ram-c-engine-reality",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-08-09",
+      "summary": "信息流说 2.78T 模型不用 GPU、8GB 就能跑。真相要拆开看：峰值内存 vs 1.56TB 磁盘、每 token 几十秒，以及这周该走哪条 K3 路径。",
+      "title": "8GB 内存真能跑 Kimi K3？C99 演示到底说明了什么"
+    }
+  ]
+}

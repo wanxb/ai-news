@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic",
+      "date": "2026-12-05",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "date": "2026-12-05",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+    }
+  ]
+}

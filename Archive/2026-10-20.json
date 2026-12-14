@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-20",
+  "items": [
+    {
+      "url": "https://openai.com/index/low-resource-programming-languages",
+      "source": "OpenAI",
+      "date": "2026-10-19",
+      "summary": "Learn how OpenAI is improving ChatGPT across low-resource programming languages, with new evaluations for software engineering, SQLite, and COBOL migration.",
+      "title": "Advancing coding in low‑resource programming languages"
+    },
+    {
+      "url": "https://huggingface.co/blog/hf-torchneuron",
+      "source": "Hugging Face",
+      "date": "2026-10-19",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever"
+    },
+    {
+      "url": "https://www.minimax.io/blog/minimax-m31f",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-10-19",
+      "summary": "Today, we officially roll out MiniMax M3.1 Flash. As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making…",
+      "title": "MiniMax M3.1 Flash"
+    }
+  ]
+}

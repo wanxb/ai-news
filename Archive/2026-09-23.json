@@ -1,0 +1,68 @@
+{
+  "date": "2026-09-23",
+  "items": [
+    {
+      "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
+      "source": "OpenAI",
+      "date": "2026-09-23",
+      "summary": "Learn how GPT-6 improves prompt caching with higher cache hit rates, new diagnostics, explicit breakpoints, and controls that reduce latency and costs.",
+      "title": "Better prompt caching for GPT-6"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+      "source": "OpenAI",
+      "date": "2026-09-23",
+      "summary": "Meet GPT-6 Sol and Luna, two models that bring frontier intelligence to everyday work with different balances of capability and cost.",
+      "title": "Introducing GPT-6 Sol and Luna"
+    },
+    {
+      "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
+      "source": "OpenAI",
+      "date": "2026-09-22",
+      "summary": "GPT‑6 Astra allowed Parallel’s agents to research and synthesize labor-market data in half the time and at half the cost vs. prior models.",
+      "title": "Parallel cut research time and cost in half with GPT‑6 Astra"
+    },
+    {
+      "url": "https://openai.com/index/priorities-principles-third-party-assessments",
+      "source": "OpenAI",
+      "date": "2026-09-22",
+      "summary": "OpenAI outlines priorities and principles for rigorous, secure, and independent third-party AI safety assessments of frontier models and safeguards.",
+      "title": "Priorities and principles for effective third party assessments"
+    },
+    {
+      "url": "https://huggingface.co/blog/evaleval-aisi",
+      "source": "Hugging Face",
+      "date": "2026-09-22",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible"
+    },
+    {
+      "url": "https://huggingface.co/blog/transformers-llama-cpp-quants",
+      "source": "Hugging Face",
+      "date": "2026-09-22",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Transformers now runs llama.cpp quants"
+    },
+    {
+      "url": "https://huggingface.co/blog/omlx",
+      "source": "Hugging Face",
+      "date": "2026-09-22",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Jun Kim, oMLX creator and maintainer, joins Hugging Face to support the MLX community"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/",
+      "source": "NVIDIA",
+      "date": "2026-09-22",
+      "summary": "To build and deploy sophisticated robotics applications that can perceive, reason and act in dynamic environments, developers need new physical AI models and tools. The ROS open framework is a…",
+      "title": "NVIDIA Isaac ROS 5.0 Advances Agentic, Open Source Robotics Development"
+    },
+    {
+      "url": "https://x.ai/news/grok-bot-customer-support",
+      "source": "xAI (Grok)",
+      "date": "2026-09-22",
+      "summary": "We rebuilt the combined SpaceXAI and Cursor support operation around Grok Bot, expanding to a much broader product portfolio without adding headcount.",
+      "title": "Product·Sep 22, 2026How SpaceXAI is using Grok Bot to scale customer support"
+    }
+  ]
+}

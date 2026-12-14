@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-08",
+  "items": [
+    {
+      "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
+      "source": "OpenAI",
+      "date": "2026-09-07",
+      "summary": "OpenAI, AIRPPU and WAN-IFRA launch an AI program to help Ukrainian news organizations strengthen innovation, resilience, and independent journalism.",
+      "title": "Supporting independent journalism in Ukraine"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-07",
+      "summary": "Contrails",
+      "title": "Our new contrail avoidance trial in Asia-Pacific"
+    }
+  ]
+}

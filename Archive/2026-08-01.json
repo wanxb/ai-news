@@ -1,0 +1,122 @@
+{
+  "date": "2026-08-01",
+  "items": [
+    {
+      "url": "https://openai.com/index/advancing-responsible-ai-across-europe",
+      "source": "OpenAI",
+      "date": "2026-07-31",
+      "summary": "OpenAI shares how its safety, security, transparency, and provenance practices support responsible AI governance in Europe. The work will continue as the EU AI Act advances.",
+      "title": "Advancing responsible AI across Europe"
+    },
+    {
+      "url": "https://openai.com/index/building-abundant-intelligence",
+      "source": "OpenAI",
+      "date": "2026-07-31",
+      "summary": "A full-stack approach to making advanced AI more capable, more affordable, and more widely useful.",
+      "title": "Building abundant intelligence"
+    },
+    {
+      "url": "https://openai.com/index/unive",
+      "source": "OpenAI",
+      "date": "2026-07-31",
+      "summary": "See how Univé built an AI-ready workforce with ChatGPT Enterprise by combining leadership, responsible governance, and employee-led innovation to transform work at scale.",
+      "title": "Univé builds an AI-ready workforce"
+    },
+    {
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
+      "source": "OpenAI",
+      "date": "2026-07-31",
+      "summary": "OpenAI disrupted a Cambodia-based scam operation using ChatGPT to support investment, romance, gambling, and impersonation schemes.",
+      "title": "Disrupting a Criminal Scam Operation"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2083221445375668654",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-01",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "It’s been a busy couple of weeks! ICYMI, here’s the recap ⬇️ — Gemini Robotics 2 from @GoogleDeepmind brings whole-body intelligence to robots — Gemini 3.5 Flash-Lite is our fastest, most cost-effective model optimized for high-speed agentic workflows — Gemini 3.6 Flash"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2083302569796059271",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-01",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Gemini Spark is rolling out to Google AI Pro users outside the U.S. Spark is your personal AI agent that works in the background 24/7 to get things done under your direction, handling the heavy lifting so you can focus on what matters."
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2083232971197456452",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-01",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "This month’s Gemini Drops brings even more intelligence and agentic power to your desktop and mobile experience. Let's dive into what's new in this 🧵"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2083258269875798275",
+      "source": "NVIDIA",
+      "date": "2026-08-01",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Humans count the boxes in this image, hidden ones included, with 82.1% accuracy. The best off-the-shelf multimodal model manages 17.7%. Spatial-IQ is a diagnostic benchmark from NVIDIA Research that breaks 3D object counting into nine perceptual and cognitive sub-tasks, from https://t.co/yj5QCJ87s0"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2083191024264819044",
+      "source": "NVIDIA",
+      "date": "2026-07-31",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Code with Me: Run Your Polars Code on the GPU https://t.co/gY0yQQS3ww"
+    },
+    {
+      "url": "https://x.com/xai/status/2083312089620222378",
+      "source": "xAI (Grok)",
+      "date": "2026-08-01",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "Connect Superwhisper to Grok Build with your SuperGrok or X Premium subscription"
+    },
+    {
+      "url": "https://www.minimax.io/blog/minimax-h3",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-07-31",
+      "summary": "Today, we're officially launching MiniMax H3, a general-purpose omni-modal generation model. H3 can jointly understand multimodal contexts spanning text, images, video, and audio. It generates video…",
+      "title": "MiniMax H3"
+    },
+    {
+      "url": "https://hub.minimax.io/",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-08-01",
+      "summary": "A new-generation multimodal AI agent that understands your creative intent and orchestrates image, video, voice and editing models — from idea to finished cut. Local files stay on your machine. Save…",
+      "title": "MiniMax Hub"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/responses_api",
+      "source": "DeepSeek",
+      "date": "2026-08-01",
+      "summary": "Responses API 目前仅支持 deepseek-v4-flash 模型，暂不支持 deepseek-v4-pro 模型。我们将于 2026 年 8 月初增加对 deepseek-v4-pro 模型的支持。",
+      "title": "使用 Responses API"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/api/create-chat-completion",
+      "source": "DeepSeek",
+      "date": "2026-08-01",
+      "summary": "根据输入的上下文，来让模型补全对话内容。",
+      "title": "API 文档"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/41-kimi-k3-hardware-reality-1-56tb",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-31",
+      "summary": "开源权重落地了，账单也跟着来了。~1.56TB 对显存意味着什么、哪些 GPU 节点装得下 Kimi K3、什么时候该继续用托管 API。",
+      "title": "Kimi K3 硬件现实：1.56TB 权重，不是笔记本玩具"
+    }
+  ]
+}

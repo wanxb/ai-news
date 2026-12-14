@@ -1,0 +1,54 @@
+{
+  "date": "2026-07-15",
+  "items": [
+    {
+      "url": "https://openai.com/index/advancing-ai-safety-through-state-and-federal-action",
+      "source": "OpenAI",
+      "date": "2026-07-15",
+      "summary": "OpenAI outlines a “reverse federalism” approach to AI governance, where state laws help build a national framework for safe, democratic AI.",
+      "title": "The US is advancing AI safety through state and federal action"
+    },
+    {
+      "url": "https://openai.com/index/unlocking-self-improvement-gpt-red",
+      "source": "OpenAI",
+      "date": "2026-07-15",
+      "summary": "Explore GPT-Red, OpenAI’s automated red teaming system that uses self-play to improve AI safety, alignment, and prompt injection robustness.",
+      "title": "GPT-Red: Unlocking Self-Improvement for Robustness"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/shippy-tech-blog",
+      "source": "Hugging Face",
+      "date": "2026-07-15",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "What building Shippy taught us about building agents"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt",
+      "source": "Hugging Face",
+      "date": "2026-07-15",
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "title": "Model Routing Is Simple. Until It Isn’t."
+    },
+    {
+      "url": "https://huggingface.co/blog/thinkingmachines-inkling",
+      "source": "Hugging Face",
+      "date": "2026-07-15",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Welcome Inkling by Thinking Machines"
+    },
+    {
+      "url": "https://huggingface.co/blog/real-world-voiceeq",
+      "source": "Hugging Face",
+      "date": "2026-07-15",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Introducing Real World VoiceEQ: Measuring the human quality of voice AI"
+    },
+    {
+      "url": "https://x.ai/news/grok-build-open-source",
+      "source": "xAI (Grok)",
+      "date": "2026-07-15",
+      "summary": "Explore the harness behind our coding agent and TUI.",
+      "title": "Jul 15, 2026Grok Build is Now Open Source"
+    }
+  ]
+}

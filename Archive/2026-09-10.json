@@ -1,0 +1,54 @@
+{
+  "date": "2026-09-10",
+  "items": [
+    {
+      "url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
+      "source": "OpenAI",
+      "date": "2026-09-10",
+      "summary": "Paul Christiano joins the OpenAI Foundation Board and its Safety and Security Committee, bringing experience in AI alignment, safety, and standards.",
+      "title": "Paul Christiano joins OpenAI Foundation Board"
+    },
+    {
+      "url": "https://openai.com/index/ai-policy-window",
+      "source": "OpenAI",
+      "date": "2026-09-09",
+      "summary": "Chris Lehane argues that stronger AI capabilities require stronger safety evidence, shared standards, and durable policy action while the policy window remains open.",
+      "title": "The AI policy window is open. We need to act."
+    },
+    {
+      "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
+      "source": "OpenAI",
+      "date": "2026-09-09",
+      "summary": "Meet GPT-6 Astra, OpenAI’s most capable model for business, with advanced reasoning, computer use, and stronger writing and design judgment.",
+      "title": "GPT-6 Astra: The next generation in intelligence for work"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/football-features-google-search/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-10",
+      "summary": "An illustrated graphic set against a vibrant green background featuring American football elements, including a gold trophy, a blue helmet, a silver whistle, a football, a mini scoreboard, and play…",
+      "title": "Get ready for the game with new football features in Search"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-10",
+      "summary": "An elderly couple sitting in a movie theater. Overlayed are \"Teulluride Film Festival\" and \"Love, Rendered\"",
+      "title": "Recreating a 70-year love story frame by frame"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-10",
+      "summary": "Google and NASA JPL developed an AI model to map and quantify global methane emissions from space using EMIT.",
+      "title": "A new deep learning model maps global methane emissions from space."
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/ibm-releases-sota-granite-time-series",
+      "source": "Hugging Face",
+      "date": "2026-09-09",
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "title": "IBM releases SOTA Granite Time Series PatchTST-FM-r2 model with commercial-friendly license"
+    }
+  ]
+}

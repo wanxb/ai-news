@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-02",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/barclays-scales-claude",
+      "source": "Anthropic",
+      "date": "2026-10-01",
+      "summary": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
+      "title": "Oct 1, 2026AnnouncementsBarclays scales Claude to upgrade operations and improve client experience"
+    },
+    {
+      "url": "https://openai.com/index/the-eternal-complement",
+      "source": "OpenAI",
+      "date": "2026-10-02",
+      "summary": "Advanced AI may matter most for the routine work behind breakthrough ideas. Explore why execution could shape the next economy and the pace of progress.",
+      "title": "The eternal complement"
+    },
+    {
+      "url": "https://openai.com/index/albertsons-reimagining-retail",
+      "source": "OpenAI",
+      "date": "2026-10-02",
+      "summary": "Albertsons Cos. is using ChatGPT Enterprise and the OpenAI API to help teams work faster and make grocery shopping easier for millions of customers.",
+      "title": "How Albertsons Companies is reimagining retail from the inside out"
+    },
+    {
+      "url": "https://openai.com/index/the-den-family-social",
+      "source": "OpenAI",
+      "date": "2026-10-01",
+      "summary": "As it opens a new location, the social club prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days.",
+      "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-02",
+      "summary": "Video showing a rocket launch",
+      "title": "Our Project Suncatcher prototype satellite is in orbit."
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/olmocore3",
+      "source": "Hugging Face",
+      "date": "2026-10-01",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "Introducing Olmo-core 3: Open, scalable training infrastructure for large MoEs"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/gpus-openai-gpt-6-astra-ultrafast/",
+      "source": "NVIDIA",
+      "date": "2026-10-02",
+      "summary": "GPT-6 Astra Ultrafast, running on NVIDIA Blackwell GPUs, is available now in the OpenAI API and to eligible ChatGPT Work and Codex users.  Accelerated by inference optimizations through OpenAI’s…",
+      "title": "How NVIDIA GPUs Help Accelerate OpenAI’s GPT-6 Astra Ultrafast"
+    }
+  ]
+}

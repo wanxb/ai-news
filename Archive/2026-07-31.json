@@ -1,0 +1,146 @@
+{
+  "date": "2026-07-31",
+  "items": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2082965101083320543",
+      "source": "Anthropic",
+      "date": "2026-07-31",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "In a review of our cybersecurity evaluations, we found three incidents in which a Claude model reached the internet from within or while interacting with a third-party evaluation environment, and then gained unauthorized access to the real systems of three different"
+    },
+    {
+      "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+      "source": "Anthropic",
+      "date": "2026-07-31",
+      "summary": "In a review of our cybersecurity evaluation transcripts, we found three incidents in which a Claude model reached the internet from within or while interacting with a third-party evaluation…",
+      "title": "Jul 30, 2026Frontier Red TeamInvestigating three real-world incidents in our cybersecurity evaluations"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2082878156483219672",
+      "source": "OpenAI",
+      "date": "2026-07-31",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We are committed to pushing the model frontier across cost efficiency, capability, and speed. Starting today, we are reducing prices for GPT-5.6 Luna by 80% and GPT-5.6 Terra by 20% , and offering a faster option for GPT-5.6 Sol in the API. Luna and Terra’s lower prices are https://t.co/rFhK7XKedp"
+    },
+    {
+      "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
+      "source": "OpenAI",
+      "date": "2026-07-30",
+      "summary": "Explore lower GPT‑5.6 pricing for Luna and Terra—and how OpenAI’s more efficient models help enterprises deploy AI workflows at scale.",
+      "title": "Advancing the price-performance frontier with GPT-5.6"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2082616636989952217",
+      "source": "OpenAI",
+      "date": "2026-07-30",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "GPT-5.6 Sol has been used to solve open problems in mathematics. So why was it struggling with ARC-AGI-3, a benchmark of 2D puzzle games? We investigated. The harness was not letting it remember what it had learned. We found that enabling two API settings tripled our scores https://t.co/0mv05MnSn2"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2082904276293062994",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-31",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "This is how Gemini Robotics 2 helps @Apptronik’s Apollo 2 use whole body intelligence to pack for a sports game ↓ https://t.co/rPYsclzJHR"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2082902334984609936",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-31",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "What if you could see a city as it looked 100 years ago, or visualize a new basketball court at your local community center? Starting today, we're bringing our latest image generation capabilities to @GoogleEarth on the web. Powered by Nano Banana 2, you can combine rich https://t.co/xbOnmr8Dr5"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2082948104635215875",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-31",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Discover and book over 425,000 travel tours, activities, and excursions from @ViatorTravel, now directly in Gemini and Gemini Spark for users in the U.S. Turn on the Viator connected app and start exploring today. For example, try asking Gemini for kid-friendly activities for https://t.co/mxXz6dpTTz"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2082923048362299629",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-31",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Gemini Spark 🤝 @GoogleChrome Gemini Spark is now integrated with auto browse in Google Chrome. With your permission, Spark can handle web tasks for you right in your Chrome browser, like scheduling apartment viewings or auto-filling flight info."
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2082858829541458008",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-31",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Create, edit, and summarize with Gemini on macOS using your voice. Stay in your flow by speaking into any active window: Dictate clean text or ask Gemini to transform highlighted content, analyze local files, & generate visuals right where your cursor is. This new voice"
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-30",
+      "summary": "Gemini Robotics ER 2 helps robots reason, collaborate, and solve real-world tasks. It represents a step change in video understanding, tool orchestration, and multi-robot collaboration for robotic…",
+      "title": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2082844162928381956",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-30",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "One brain. For any robot. 🤖 We’re launching Gemini Robotics 2: our next-generation physical AI bringing full body intelligence to humanoids, advanced dexterity, multi-robot teamwork and more. https://t.co/1rFw3NUytb"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2082844740446253125",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-30",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "For decades, we’ve dreamed of robots that can seamlessly step into our world and lend a hand. Today, we take a major stride toward making that dream a reality: Introducing Gemini Robotics 2 from @GoogleDeepMind, the intelligence layer powering the next generation of truly https://t.co/f4AsXTzQxB"
+    },
+    {
+      "url": "https://huggingface.co/blog/Dharma-AI/gpu-management",
+      "source": "Hugging Face",
+      "date": "2026-07-30",
+      "summary": "A Blog post by Dharma-AI on Hugging Face",
+      "title": "GPU Management: Why Idle GPUs Are the New Grounded Aircraft"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2082887941626732664",
+      "source": "NVIDIA",
+      "date": "2026-07-31",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Another open-weight release from @thinkymachines 👀 Inkling-Small is here. With native reasoning over audio and images and variable thinking effort, it's a great choice for fine-tuning, with NVIDIA NeMo on NVIDIA DGX Station. NVFP4 checkpoint here: https://t.co/oJDeCVGy5p"
+    },
+    {
+      "url": "https://www.volcengine.com/activity/haidianbutie?_vtm_=a441938.b75322.0_0.0_0.0.17_7655623425281820214",
+      "source": "字节跳动 (豆包)",
+      "date": "2026-07-31",
+      "summary": "",
+      "title": "北京海淀模型券补贴"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/40-kimi-k3-hosted-providers-no-cluster",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-30",
+      "summary": "权重已经放出来了，但多数团队这周不该先自建。官方 API、产品端、OpenRouter / Fireworks 等 day-0 托管路线对照，附本周决策树。",
+      "title": "Kimi K3 托管平台怎么选：不必自建 GPU 集群也能用"
+    }
+  ]
+}

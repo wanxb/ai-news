@@ -1,0 +1,39 @@
+{
+  "date": "2026-08-06",
+  "items": [
+    {
+      "url": "https://x.com/AIatMeta/status/2085084709277565213",
+      "source": "Meta AI",
+      "date": "2026-08-06",
+      "summary": "",
+      "platform": "X",
+      "account": "@AIatMeta",
+      "title": "Introducing Muse Code (beta), a terminal coding agent built for long-horizon software engineering, powered by our new Muse Spark 1.2 model. Muse Code plans, implements, and validates complex, multi-file changes across large repositories with persistent sub-agents that solve https://t.co/uEMb1XL9Y0"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2085087229567995912",
+      "source": "NVIDIA",
+      "date": "2026-08-06",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "The time for local AI is here. So many great models have been released recently, here's a guide from @MiaAI_lab on chaining DGX Sparks together to run them. Drop a pic of your setup and let us know what you're running 👇"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2085034354376646892",
+      "source": "NVIDIA",
+      "date": "2026-08-06",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Dassault Systèmes Accelerates Simulation with NVIDIA AI & GPUs https://t.co/2uRhCslgJ5"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/42-kimi-k3-license-commercial-use",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-08-05",
+      "summary": "信息流说 Kimi K3「开源」了。这篇用人话讲清许可证：谁能商用、约 2000 万美元 MaaS 门槛、品牌展示规则，以及开放权重仍然给不了你什么。",
+      "title": "Kimi K3 许可证解读：开放权重 ≠ 开源随便商用"
+    }
+  ]
+}

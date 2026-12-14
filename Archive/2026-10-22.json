@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-22",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/features",
+      "source": "Anthropic",
+      "date": "2026-09-21",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Features"
+    },
+    {
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "source": "Anthropic",
+      "date": "2026-10-21",
+      "summary": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific…",
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust"
+    },
+    {
+      "url": "https://openai.com/index/att-legal",
+      "source": "OpenAI",
+      "date": "2026-10-22",
+      "summary": "AT&T is working with OpenAI to make legal knowledge easier to access. Learn how its LegalEdge team is rethinking intake and scaling legal judgment.",
+      "title": "How AT&T is rethinking in-house legal work with OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/broad-access-through-consistent-standards",
+      "source": "OpenAI",
+      "date": "2026-10-22",
+      "summary": "How OpenAI works with distribution partners to uphold consistent safeguards, support responsible access, and clarify expectations in our Usage Policies.",
+      "title": "Broad access through consistent standards"
+    },
+    {
+      "url": "https://openai.com/index/openai-models-google-cloud",
+      "source": "OpenAI",
+      "date": "2026-10-21",
+      "summary": "OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google Cloud Marketplace.",
+      "title": "OpenAI models are coming to Google Cloud"
+    },
+    {
+      "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
+      "source": "OpenAI",
+      "date": "2026-10-21",
+      "summary": "Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source.",
+      "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+      "source": "OpenAI",
+      "date": "2026-10-21",
+      "summary": "From local businesses to global brands, more advertisers can now reach people as they explore, compare and decide what to buy in ChatGPT.",
+      "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform"
+    },
+    {
+      "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+      "source": "OpenAI",
+      "date": "2026-10-21",
+      "summary": "See how OpenAI, PerturbAI, and Scripps Research used distributed AI agents to uncover promising research leads in data from millions of brain cells.",
+      "title": "Using thousands of AI agents to uncover new leads in biological data"
+    },
+    {
+      "url": "https://openai.com/index/cloudflare-cyber",
+      "source": "OpenAI",
+      "date": "2026-10-21",
+      "summary": "Cloudflare uses OpenAI Daybreak to investigate vulnerabilities and propose fixes for review. Its developers use Codex to build faster and improve code quality.",
+      "title": "Cloudflare links vulnerability discovery to defense with OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/building-chatgpt-ad-stack",
+      "source": "OpenAI",
+      "date": "2026-10-21",
+      "summary": "Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale.",
+      "title": "How we built ChatGPT’s novel ad stack for user trust and relevance"
+    },
+    {
+      "url": "https://openai.com/index/empowering-cyber-defenders",
+      "source": "OpenAI",
+      "date": "2026-10-21",
+      "summary": "OpenAI outlines a blueprint for empowering cyber defenders with frontier AI, stronger safeguards, modernized cybersecurity, and more resilient public institutions.",
+      "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders"
+    },
+    {
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-21",
+      "summary": "Cover image for the e-Conomy SEA 2026 report titled Building the intelligent economy by Google, Temasek, and Bain and Company. A 3D illustration features a glowing yellow star surrounded by miniature…",
+      "title": "Southeast Asia’s digital economy to hit $368 billion"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering",
+      "source": "Mistral",
+      "date": "2026-10-21",
+      "summary": "Mistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powered by NVIDIA accelerated computing.",
+      "title": "Mistral Advances AI for Engineering with NVIDIA"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/kumo-relational",
+      "source": "Hugging Face",
+      "date": "2026-10-22",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "NVIDIA Kumo Relational Outperforms Supervised Machine Learning on Relational Data, No Training Required"
+    },
+    {
+      "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+      "source": "Hugging Face",
+      "date": "2026-10-22",
+      "summary": "A Blog post by Dharma-AI on Hugging Face",
+      "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications"
+    },
+    {
+      "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+      "source": "Hugging Face",
+      "date": "2026-10-22",
+      "summary": "A Blog post by Amazon on Hugging Face",
+      "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium."
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-speech-5",
+      "source": "Hugging Face",
+      "date": "2026-10-21",
+      "summary": "A Blog post by IBM Granite on Hugging Face",
+      "title": "Granite Speech 5.0: Transcribe, Translate, and Attribute more Accurately and Faster"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync/",
+      "source": "NVIDIA",
+      "date": "2026-10-21",
+      "summary": "At GTC Berlin, NVIDIA is showcasing its full lineup of local AI hardware. RTX Spark, which launched last week, powers personal agents on Windows PCs; DGX Spark supports developers building and…",
+      "title": "Bringing the Spark to Europe: Local Intelligence Powers Next Wave of Agents"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/enterprise-platforms-agent-toolkit/",
+      "source": "NVIDIA",
+      "date": "2026-10-21",
+      "summary": "Agents are only as useful as what they know, and only as trustworthy as the boundaries they run within.  Leading enterprises are using the open source NVIDIA Agent Toolkit — now expanded with new…",
+      "title": "NVIDIA Agent Toolkit Expands, Grounding Enterprise Agents in Company Data"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/open-models-europe-industry/",
+      "source": "NVIDIA",
+      "date": "2026-10-21",
+      "summary": "NVIDIA is expanding its family of open models across language, robotics, biology, and quantum computing, giving developers, researchers and enterprises what they need to build applications tailored…",
+      "title": "NVIDIA Open Models Advance Europe’s Sovereign Intelligence Across Industries"
+    }
+  ]
+}

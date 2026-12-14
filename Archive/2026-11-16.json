@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-16",
+  "items": [
+    {
+      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+      "source": "OpenAI",
+      "date": "2026-11-16",
+      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
+      "title": "A step toward defining the Standard Model on a lattice"
+    },
+    {
+      "url": "https://openai.com/index/our-new-blog-for-science",
+      "source": "OpenAI",
+      "date": "2026-11-16",
+      "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
+      "title": "Our new blog for science"
+    }
+  ]
+}

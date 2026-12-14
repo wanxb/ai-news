@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-25",
+  "items": [
+    {
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source": "OpenAI",
+      "date": "2026-11-24",
+      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities"
+    },
+    {
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "source": "OpenAI",
+      "date": "2026-11-24",
+      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "title": "Searching for distant planets with Astra"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "date": "2026-11-24",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "title": "How Intentful uses dots to make more time for growth"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "OpenAI",
+      "date": "2026-11-24",
+      "summary": "November 24, 2026",
+      "title": "How iFood scales coding agents across 15,000 repositories"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI",
+      "date": "2026-11-24",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "title": "Clay helps sales teams win with Codex and ChatGPT"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-25",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "title": "How Gemini is changing the game for Golden State's organization and fans."
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+      "source": "Hugging Face",
+      "date": "2026-11-25",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton"
+    }
+  ]
+}

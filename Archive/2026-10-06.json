@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-06",
+  "items": [
+    {
+      "url": "https://openai.com/index/eu-text-provenance",
+      "source": "OpenAI",
+      "date": "2026-10-05",
+      "summary": "How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.",
+      "title": "Our approach to EU text provenance rules"
+    },
+    {
+      "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+      "source": "OpenAI",
+      "date": "2026-10-05",
+      "summary": "OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.",
+      "title": "Building advertising for the way people use AI"
+    }
+  ]
+}

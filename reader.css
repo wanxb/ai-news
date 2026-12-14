@@ -1,0 +1,149 @@
+/* The standalone page and the embed share palette, content widths and reading order. */
+:root {
+  color-scheme: light;
+  --paper: #faf9f6;
+  --ink: #242824;
+  --muted: #5e665f;
+  --line: #dedfd7;
+  --accent: #285843;
+  --board: #182a25;
+  --board-line: #42524b;
+  --board-ink: #f5f6ed;
+  --board-muted: #c3cfc5;
+  --board-accent: #d5efac;
+  font-family: Inter, ui-sans-serif, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #121815;
+    --ink: #ecf1e9;
+    --muted: #aab9af;
+    --line: #34433c;
+    --accent: #acd3b9;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #121815;
+  --ink: #ecf1e9;
+  --muted: #aab9af;
+  --line: #34433c;
+  --accent: #acd3b9;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+h1, h2, h3, h4, p { margin: 0; }
+a { color: var(--accent); text-decoration: none; text-underline-offset: .22em; }
+a:hover { text-decoration: underline; }
+button, select { font: inherit; }
+:where(a, button, select, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.reader { width: min(1060px, calc(100% - 2 * clamp(20px, 5vw, 48px))); margin-inline: auto; padding-bottom: 54px; }
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 89px;
+  padding: 11px 0 0;
+  margin: 0 auto 46px;
+  max-width: 796px;
+  border-bottom: 1px solid var(--line);
+}
+.masthead nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.masthead nav a, .back-link { display: inline-flex; gap: 4px; align-items: center; min-height: 44px; font-size: 14px; }
+.brand { color: var(--ink); font-size: 25px; font-weight: 720; letter-spacing: -.04em; white-space: nowrap; }
+.brand span { color: var(--accent); }
+/* Bing Works supplies the outer gutters and footer. Intrinsic content height can shrink after a date switch. */
+[data-embedded] .reader { width: auto; padding-bottom: 8px; }
+[data-embedded] .masthead { display: none; }
+
+.leaderboard {
+  padding: clamp(20px, 4vw, 46px);
+  border: 1px solid var(--board-line);
+  border-radius: 8px;
+  background: var(--board);
+  color: var(--board-ink);
+}
+.leaderboard-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 15px 24px; margin-bottom: 23px; }
+.leaderboard h2 { margin-bottom: 5px; font-size: clamp(27px, 4vw, 39px); line-height: 1.15; letter-spacing: -.035em; }
+#rank-status { color: var(--board-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.range-control { display: flex; flex-wrap: wrap; gap: 4px; }
+.range-control button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--board-line);
+  border-radius: 4px;
+  color: inherit;
+  background: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+.range-control button:hover { border-color: var(--board-accent); }
+.range-control button[aria-pressed="true"] { color: var(--board); background: var(--board-accent); border-color: var(--board-accent); }
+.leaderboard :where(a, button, summary):focus-visible { outline-color: var(--board-accent); }
+.rank-list { margin: 0; padding: 0; list-style: none; }
+.rank-list li {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: baseline;
+  border-top: 1px solid var(--board-line);
+  padding: 15px 0;
+}
+.rank-list a { color: var(--board-ink); font-size: clamp(15px, 2.1vw, 22px); font-weight: 650; overflow-wrap: anywhere; }
+.rank-list a span { color: var(--board-muted); font-size: 12px; }
+.rank-list p { margin-top: 2px; color: var(--board-muted); font-size: 14px; overflow-wrap: anywhere; }
+.rank-position, .stars { font-variant-numeric: tabular-nums; }
+.rank-position { color: var(--board-muted); font-size: 14px; }
+.stars { color: var(--board-accent); font-size: clamp(15px, 2.6vw, 25px); }
+.leaderboard summary { min-height: 44px; padding: 12px 0; border-top: 1px solid var(--board-line); color: var(--board-accent); font-size: 14px; cursor: pointer; }
+.rank-method p { max-width: 650px; margin-bottom: 8px; color: var(--board-muted); font-size: 14px; }
+.rank-method a { display: inline-block; margin-inline-end: 14px; color: var(--board-accent); }
+
+.dispatch { max-width: 796px; margin: 50px auto 0; }
+.leaderboard[hidden] + .dispatch { margin-top: 0; }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.section-head h2 { font-size: 19px; font-weight: 690; letter-spacing: .015em; }
+.section-head a, #news-status { font-size: 14px; }
+#news-status { color: var(--muted); }
+.archive-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 15px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.archive-controls select { color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 4px; min-height: 44px; padding: 4px 10px; }
+.day-group { display: grid; grid-template-columns: minmax(84px, 1fr) minmax(0, 3fr); gap: 19px; padding: 21px 0 25px; border-top: 1px solid var(--line); }
+.day-group h3 { font-size: clamp(24px, 4.3vw, 43px); font-weight: 630; line-height: 1.1; letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+.day-group h3 small { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; letter-spacing: normal; }
+.day-group ul { list-style: none; padding: 0; margin: 0; }
+.day-group li + li { margin-top: 18px; }
+.day-group h4 { font-size: 16px; font-weight: 650; text-wrap: pretty; overflow-wrap: anywhere; margin: 3px 0; }
+.day-group h4 a { color: var(--ink); }
+.day-group h4 a span { color: var(--accent); font-size: 12px; white-space: nowrap; }
+.source-label, .story-description { color: var(--muted); overflow-wrap: anywhere; }
+.source-label { font-size: 13px; }
+.story-description { font-size: 14px; }
+.back-link { margin-top: 14px; }
+
+@media (max-width: 600px) {
+  .masthead { min-height: 69px; margin-bottom: 32px; }
+  .dispatch { margin-top: 36px; }
+  .rank-list li { grid-template-columns: 20px minmax(0, 1fr) auto; gap: 7px; }
+  .rank-list p { font-size: 13px; }
+  /* In the overview, long GitHub descriptions should leave the news visible on a phone. */
+  .leaderboard[data-view="overview"] #rank-top p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .range-control button { padding-inline: 9px; }
+  .day-group { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+}

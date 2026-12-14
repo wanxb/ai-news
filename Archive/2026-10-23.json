@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-23",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "source": "Anthropic",
+      "date": "2026-10-22",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Donating Agent Skills to the Agentic AI Foundation"
+    },
+    {
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "source": "Anthropic",
+      "date": "2026-10-22",
+      "summary": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+      "title": "Open call for guest investigators in the life sciences"
+    },
+    {
+      "url": "https://openai.com/index/decisions-api",
+      "source": "OpenAI",
+      "date": "2026-10-23",
+      "summary": "Fast, focused, low-cost decisions for any application.",
+      "title": "Build more responsive apps with the Decisions API"
+    },
+    {
+      "url": "https://openai.com/index/forward-deployed-engineering-means",
+      "source": "OpenAI",
+      "date": "2026-10-22",
+      "summary": "What forward deployed engineering means at OpenAI",
+      "title": "What FDE means at OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/uber-chatgpt-work-rollout",
+      "source": "OpenAI",
+      "date": "2026-10-22",
+      "summary": "Uber is rolling out ChatGPT Work to more than 30,000 employees, helping teams research, analyze data, create presentations, and complete complex workflows.",
+      "title": "Uber brings ChatGPT Work to all employees with OpenAI"
+    },
+    {
+      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-22",
+      "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+      "title": "Beyond tree cover: mapping the world’s forest types"
+    },
+    {
+      "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+      "source": "Hugging Face",
+      "date": "2026-10-23",
+      "summary": "A Blog post by Microsoft on Hugging Face",
+      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/olmoearth-v1-3",
+      "source": "Hugging Face",
+      "date": "2026-10-23",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
+      "source": "Hugging Face",
+      "date": "2026-10-22",
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "title": "Ensemble forecasting with IBM Granite time-series models"
+    },
+    {
+      "url": "https://x.ai/news/partnernetworkannouncement",
+      "source": "xAI (Grok)",
+      "date": "2026-10-22",
+      "summary": "Our official program for companies building products, solutions, and services with Grok for our joint prospects and customers.",
+      "title": "Company·Oct 22, 2026Introducing the SpaceX Super Intelligence Partner Network"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-07-23",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/economic-futures-research-fund-agenda",
+      "source": "Anthropic",
+      "date": "2026-07-23",
+      "summary": "We’re committing $200 million to the Anthropic Economic Futures Research Fund to support ambitious external research.",
+      "title": "Jul 22, 2026Economic ResearchA research agenda for the Economic Futures Research Fund"
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropic-economic-index-connector",
+      "source": "Anthropic",
+      "date": "2026-07-23",
+      "summary": "We're launching the Anthropic Economic Index connector for Claude, which lets anyone explore the data directly.",
+      "title": "Jul 22, 2026ProductAsk Claude about the Anthropic Economic Index"
+    },
+    {
+      "url": "https://www.anthropic.com/news/donation-public-first-action",
+      "source": "Anthropic",
+      "date": "2026-07-23",
+      "summary": "Anthropic is contributing an additional $20 million to Public First Action, bringing our total support to $40 million.",
+      "title": "Jul 21, 2026AnnouncementsAnthropic is donating another $20 million to Public First Action"
+    },
+    {
+      "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
+      "source": "OpenAI",
+      "date": "2026-07-22",
+      "summary": "OpenAI announces Project Camellia in Effingham County, Georgia, with commitments to responsible energy, community investment, jobs, and access to Codex.",
+      "title": "Building AI infrastructure with the Effingham County community"
+    },
+    {
+      "url": "https://openai.com/index/how-news-organizations-are-using-ai",
+      "source": "OpenAI",
+      "date": "2026-07-22",
+      "summary": "News organizations are using AI to strengthen reporting, grow audiences, and improve business operations, with OpenAI tools supporting journalists and publishers worldwide.",
+      "title": "How news organizations are using AI to advance their vital missions"
+    },
+    {
+      "url": "https://openai.com/index/advancing-the-next-era-of-national-science",
+      "source": "OpenAI",
+      "date": "2026-07-22",
+      "summary": "OpenAI outlines its commitment to advancing American science working with the U.S. Department of Energy and national labs to use frontier AI to accelerate discovery.",
+      "title": "Advancing the next era of national science"
+    },
+    {
+      "url": "https://openai.com/index/introducing-openai-presence",
+      "source": "OpenAI",
+      "date": "2026-07-22",
+      "summary": "Introducing OpenAI Presence, a proven enterprise AI agent platform that helps organizations deploy trusted voice and chat agents for customer and internal workflows.",
+      "title": "Introducing OpenAI Presence"
+    },
+    {
+      "url": "https://openai.com/index/ntt-data",
+      "source": "OpenAI",
+      "date": "2026-07-22",
+      "summary": "NTT DATA Group uses ChatGPT Enterprise and Codex to help 9,000 employees automate work, cut incident analysis to 30 minutes, and scale secure AI adoption.",
+      "title": "NTT DATA Group cuts incident analysis to 30 minutes with Codex"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/platforms/android/galaxy-unpacked-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-22",
+      "summary": "Gentle Monster glasses, Warby Parker glasses, a prompt asking for the history behind a pictured building, and a prompt asking to book a table at a pictured restaurant",
+      "title": "3 Google updates from Galaxy Unpacked 2026"
+    },
+    {
+      "url": "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-22",
+      "summary": "Google commits $40M in AI tokens and credits for the Genesis Mission",
+      "title": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/35-kimi-k3-subscription-paused-access",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-22",
+      "summary": "想付费上 Kimi K3 却卡住？谁受影响、免费试用/API/老会员还能不能用、7 月 27 日开源权重又怎么改计划——一篇说清。",
+      "title": "Kimi K3 新会员暂停开通：这周到底还能怎么用"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/35-kimi-k3-subscription-paused-access",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-22",
+      "summary": "想付费上 Kimi K3 却卡住？谁受影响、免费试用/API/老会员还能不能用、7 月 27 日开源权重又怎么改计划——一篇说清。",
+      "title": "阅读全文:Kimi K3 新会员暂停开通：这周到底还能怎么用"
+    }
+  ]
+}

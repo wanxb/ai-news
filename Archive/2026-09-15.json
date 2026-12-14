@@ -1,0 +1,40 @@
+{
+  "date": "2026-09-15",
+  "items": [
+    {
+      "url": "https://openai.com/index/fyxer",
+      "source": "OpenAI",
+      "date": "2026-09-14",
+      "summary": "Fyxer uses OpenAI models, fine-tuning, memory, and real user feedback to organize inboxes and draft emails in each user’s voice.",
+      "title": "How Fyxer built an AI executive assistant people trust"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-christina-koch/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-15",
+      "summary": "Christina Koch sits down with James Manyika, Google’s Senior Vice President of Research, Labs, Technology & Society.",
+      "title": "Watch astronaut Christina Koch and Google’s James Manyika discuss space, technology, and discovery."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-15",
+      "summary": "Animation of the text \"{DevFest} 2026 Join us! Google Developer Groups\" with a globe icon, asterisk icon, < icon, and > icon",
+      "title": "DevFest is back"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/local-ai-perplexity-windows-pcs/",
+      "source": "NVIDIA",
+      "date": "2026-09-14",
+      "summary": "As local models become more capable, AI agents can handle more work directly on a PC while keeping sensitive information on the device. Portable Computer is a local version of the agent Perplexity…",
+      "title": "Perplexity Portable Computer Is Now Available on Windows, Powered by NVIDIA RTX"
+    },
+    {
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/managed-agents/quickstart?quickstartSessionProjectName=default",
+      "source": "字节跳动 (豆包)",
+      "date": "2026-09-15",
+      "summary": "Doubao-Seed-Evolving 持续升级，周级别更新",
+      "title": "Managed Agents"
+    }
+  ]
+}

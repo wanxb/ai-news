@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-03",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "source": "Anthropic",
+      "date": "2026-10-03",
+      "summary": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027.",
+      "title": "Oct 2, 2026AnnouncementsAnthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap"
+    },
+    {
+      "url": "https://openai.com/index/practical-guide-building-gpt-6",
+      "source": "OpenAI",
+      "date": "2026-10-03",
+      "summary": "Learn how startups can choose GPT-6 models, tune reasoning effort, improve prompts and skills, coordinate tools, and prepare workflows for production.",
+      "title": "A model guide for the GPT-6 family"
+    },
+    {
+      "url": "https://openai.com/index/chatham-financial",
+      "source": "OpenAI",
+      "date": "2026-10-02",
+      "summary": "Chatham Financial uses Codex and GPT-5.6 to build technology and redesign workflows, cutting trade validation from 30 minutes to under 4.",
+      "title": "Chatham scales its capital markets expertise with OpenAI"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-02",
+      "summary": "A video showing the September AI updates",
+      "title": "The latest AI news we announced in September 2026"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/astabrief",
+      "source": "Hugging Face",
+      "date": "2026-10-02",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "Open-sourcing AstaBrief, the fast report-generation model in Asta"
+    },
+    {
+      "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+      "source": "Hugging Face",
+      "date": "2026-10-02",
+      "summary": "A Blog post by ServiceNow-AI on Hugging Face",
+      "title": "AutoSynthData: Generating Training Data for Enterprise Agents"
+    }
+  ]
+}

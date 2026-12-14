@@ -1,0 +1,216 @@
+{
+  "date": "2026-08-08",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
+      "source": "Anthropic",
+      "date": "2026-08-08",
+      "summary": "We’re making updates to Claude Fable 5’s biology safeguards in a way that substantially reduces fallbacks.",
+      "title": "Aug 7, 2026ProductImproving Fable 5's biology safeguards"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2085801349866729975",
+      "source": "OpenAI",
+      "date": "2026-08-08",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "After evaluating one of our upcoming models, Astra, we're treating it as our first \"critical\" model for cybersecurity under our Preparedness Framework. This is a scenario we've planned for, and we're putting additional controls in place to ensure Astra's further development"
+    },
+    {
+      "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities",
+      "source": "OpenAI",
+      "date": "2026-08-07",
+      "summary": "OpenAI is sharing preliminary cybersecurity evaluations for Astra and the steps we’re taking to strengthen safeguards and security controls.",
+      "title": "Responding to the next frontier of critical cyber capabilities"
+    },
+    {
+      "url": "https://openai.com/index/hsp-gruppe",
+      "source": "OpenAI",
+      "date": "2026-08-07",
+      "summary": "Discover how HSP GRUPPE uses ChatGPT Enterprise to boost productivity, improve work quality, and create more capacity for tax advisory and client service.",
+      "title": "How HSP GRUPPE builds AI capabilities for tax advisory"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2085737848318124083",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-07",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "We sat down with Apollo 2 to talk about what it's really like running on Gemini Robotics 2. 🤖 https://t.co/PhxXMkMfBY"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/tutormoments",
+      "source": "Hugging Face",
+      "date": "2026-08-08",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "TutorMoments: Do AI tutors know when to help and when to hold back?"
+    },
+    {
+      "url": "https://x.com/huggingface/status/2085758063471120848",
+      "source": "Hugging Face",
+      "date": "2026-08-08",
+      "summary": "",
+      "platform": "X",
+      "account": "@huggingface",
+      "title": "How AI agents reproduced ICML 2026 papers https://t.co/gReZNlWh7m"
+    },
+    {
+      "url": "https://x.com/xai/status/2085814657223209290",
+      "source": "xAI (Grok)",
+      "date": "2026-08-08",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "Use /connect-grok to use an X Premium or SuperGrok subscription with Warp"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "DeepSeek API Docs"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The prices listed below are in units of per 1M tokens. A token, the smallest unit of text that the model recognizes, can be a word, a number, or even a punctuation mark. We will bill based on the…",
+      "title": "Models & Pricing"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/quick_start/token_usage",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "Tokens are the basic units used by models to represent natural language text, and also the units we use for billing. They can be intuitively understood as 'characters' or 'words'. Typically, a…",
+      "title": "Token & Token Usage"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/quick_start/rate_limit",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "Rate Limit & Isolation"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/quick_start/error_codes",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "When calling DeepSeek API, you may encounter errors. Here list the causes and solutions.",
+      "title": "Error Codes"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "Claude Code is an AI coding assistant that runs in the terminal.",
+      "title": "Agent Integrations"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/thinking_mode",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "API Guides"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/multi_round_chat",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "This guide will introduce how to use the DeepSeek /chat/completions API for multi-turn conversations.",
+      "title": "Multi-round Conversation"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/chat_prefix_completion",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "Chat Prefix Completion (Beta)"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/fim_completion",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "FIM Completion (Beta)"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/json_mode",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "In many scenarios, users need the model to output in strict JSON format to achieve structured output, facilitating subsequent parsing.",
+      "title": "JSON Output"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/tool_calls",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "Tool Calls"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/kv_cache",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "Context Caching"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/responses_api",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "Using the Responses API"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/guides/anthropic_api",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "Using the Anthropic API"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/api/create-chat-completion",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "Creates a model response for the given chat conversation.",
+      "title": "API Reference"
+    },
+    {
+      "url": "https://github.com/deepseek-ai/awesome-deepseek-integration/tree/main",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "Integrate the DeepSeek API into popular software. Contribute to deepseek-ai/awesome-deepseek-integration development by creating an account on GitHub.",
+      "title": "Other Resources"
+    },
+    {
+      "url": "https://platform.deepseek.com/api_keys",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "",
+      "title": "API key"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/mailto:api-service@deepseek.com",
+      "source": "DeepSeek",
+      "date": "2026-08-08",
+      "summary": "The DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to…",
+      "title": "Email"
+    },
+    {
+      "url": "https://www.volcengine.com/activity/seedance25",
+      "source": "字节跳动 (豆包)",
+      "date": "2026-08-08",
+      "summary": "",
+      "title": "Seedance 2.5上新，30s超长叙事"
+    },
+    {
+      "url": "https://ark.volcengine.com/region:cn-beijing/promotion/model?modelName=doubao-seed-evolving",
+      "source": "字节跳动 (豆包)",
+      "date": "2026-08-08",
+      "summary": "Doubao-Seed-Evolving 持续升级，周级别更新",
+      "title": "Seed Evolving 模型上线，高频迭代"
+    }
+  ]
+}

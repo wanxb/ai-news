@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-17",
+  "items": [
+    {
+      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+      "source": "OpenAI",
+      "date": "2026-11-17",
+      "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
+      "title": "Broadening access to AI for scientists"
+    },
+    {
+      "url": "https://openai.com/index/strengthening-online-child-safety",
+      "source": "OpenAI",
+      "date": "2026-11-17",
+      "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
+      "title": "Strengthening the fight against online child sexual abuse with new tools and support"
+    },
+    {
+      "url": "https://openai.com/index/science-at-the-frontier",
+      "source": "OpenAI",
+      "date": "2026-11-16",
+      "summary": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
+      "title": "Science at the Frontier: How scientists use ChatGPT"
+    },
+    {
+      "url": "https://openai.com/index/lvmh-media-division-partnership",
+      "source": "OpenAI",
+      "date": "2026-11-16",
+      "summary": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
+      "title": "LVMH’s Media Division announces strategic partnership with OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+      "source": "OpenAI",
+      "date": "2026-11-16",
+      "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
+      "title": "Our first phase of embedded assessments"
+    },
+    {
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "source": "OpenAI",
+      "date": "2026-11-16",
+      "summary": "November 16, 2026",
+      "title": "Advancing computer-use agents for healthcare teams"
+    },
+    {
+      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "source": "OpenAI",
+      "date": "2026-11-16",
+      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+      "title": "More ways to move care forward with ChatGPT for Healthcare"
+    },
+    {
+      "url": "https://openai.com/index/the-kings-trust-and-openai",
+      "source": "OpenAI",
+      "date": "2026-11-16",
+      "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
+      "title": "The King’s Trust and OpenAI launch £1m partnership"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+      "source": "OpenAI",
+      "date": "2026-11-16",
+      "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
+      "title": "At Holiday Extras, dots get to work before anyone asks"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-16",
+      "summary": "tbd",
+      "title": "New Ask Maps features to help with holiday travel and prep"
+    },
+    {
+      "url": "https://huggingface.co/blog/openrouter",
+      "source": "Hugging Face",
+      "date": "2026-11-16",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
+      "source": "NVIDIA",
+      "date": "2026-11-17",
+      "summary": "At SC26, an annual supercomputing conference taking place this week in Chicago, NVIDIA is introducing the DGX Spark HPC Developer Kit for researchers, academics and developers. The kit is a four-node…",
+      "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
+      "source": "NVIDIA",
+      "date": "2026-11-17",
+      "summary": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference.  NVIDIA swept every…",
+      "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
+      "source": "NVIDIA",
+      "date": "2026-11-17",
+      "summary": "Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows.  As…",
+      "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/",
+      "source": "NVIDIA",
+      "date": "2026-11-16",
+      "summary": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the…",
+      "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities"
+    }
+  ]
+}

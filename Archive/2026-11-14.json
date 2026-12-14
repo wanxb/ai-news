@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-14",
+  "items": [
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "source": "OpenAI",
+      "date": "2026-11-13",
+      "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
+      "title": "Introducing ChatGPT Wallet"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/shield",
+      "source": "OpenAI",
+      "date": "2026-11-13",
+      "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
+      "title": "Shield helps technicians hand off legacy portal work with OpenAI"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
+      "source": "Hugging Face",
+      "date": "2026-11-14",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/xybench",
+      "source": "Hugging Face",
+      "date": "2026-11-14",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "XYBench: Helping with the problem behind the question"
+    },
+    {
+      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+      "source": "Hugging Face",
+      "date": "2026-11-13",
+      "summary": "A Blog post by ggml-org on Hugging Face",
+      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot",
+      "source": "DeepSeek",
+      "date": "2026-11-14",
+      "summary": "DeepSeek API 提供与 DeepSeek 网页端和 App 一致的对话能力：联网搜索、深度思考搜索、文件输入、阅读链接，以及基础的模型内容安全风控。你可以用它们构建自己的 Chatbot。",
+      "title": "点此查看使用指南"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools#search-while-thinking",
+      "source": "DeepSeek",
+      "date": "2026-11-14",
+      "summary": "DeepSeek 提供两个服务端工具，让模型具备与 DeepSeek 网页端一致的联网能力。是否联网由模型判断，搜索和抓取都在服务端完成，客户端不需要执行任何工具。",
+      "title": "深度思考搜索"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot#demo",
+      "source": "DeepSeek",
+      "date": "2026-11-14",
+      "summary": "DeepSeek API 提供与 DeepSeek 网页端和 App 一致的对话能力：联网搜索、深度思考搜索、文件输入、阅读链接，以及基础的模型内容安全风控。你可以用它们构建自己的 Chatbot。",
+      "title": "演示客户端"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-06-24",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/introducing-claude-tag",
+      "source": "Anthropic",
+      "date": "2026-06-23",
+      "summary": "A new tool that lets teams mention \"@Claude\" inside Slack channels to delegate work, with Claude acting as a context-aware teammate that handles tasks asynchronously and proactively.",
+      "title": "Introducing Claude Tag"
+    },
+    {
+      "url": "https://openai.com/index/daybreak-securing-the-world/",
+      "source": "OpenAI",
+      "date": "2026-06-22",
+      "summary": "OpenAI's cybersecurity program combining frontier model capabilities, Codex Security workflows, Trusted Access for Cyber governance, and partners (Akamai, Palo Alto Networks, SentinelOne and more) to help defenders find, validate and fix vulnerabilities at scale.",
+      "title": "Daybreak: Tools for securing every organization in the world"
+    },
+    {
+      "url": "https://openai.com/index/codex-maxxing-long-running-work/",
+      "source": "OpenAI",
+      "date": "2026-06-22",
+      "summary": "A whitepaper sharing practical strategies for using Codex as a persistent workspace that preserves context, breaks ambitious goals into verifiable steps, and sustains progress across long-horizon projects.",
+      "title": "Codex-maxxing for long-running work"
+    }
+  ]
+}

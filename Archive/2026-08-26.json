@@ -1,0 +1,131 @@
+{
+  "date": "2026-08-26",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/wellbeing-research-grants",
+      "source": "Anthropic",
+      "date": "2026-08-26",
+      "summary": "Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.",
+      "title": "Aug 25, 2026AnnouncementsFunding better evaluations of AI’s impact on wellbeing"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2092300846675505602",
+      "source": "OpenAI",
+      "date": "2026-08-26",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "Since announcing Jalapeño, our first custom inference chip, we’ve been testing it and the system around it. The results show a major advance: more intelligence from every watt and faster responses, delivering both higher throughput and lower latency in one architecture without https://t.co/vj7VOrA8pP"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2092335305366069305",
+      "source": "OpenAI",
+      "date": "2026-08-26",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "Introducing ChatGPT Business Premium Seats The new $100 Premium seat is a game changer for small businesses and startups—giving lean teams better tools, faster workflows, and capabilities once reserved for big companies. A flexible plan that scales with your team’s ambition. https://t.co/BsR2phYfc9"
+    },
+    {
+      "url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
+      "source": "OpenAI",
+      "date": "2026-08-25",
+      "summary": "OpenAI CFO Sarah Friar explains how advances across chips, compute, models, and products compound to deliver more useful intelligence at greater scale and lower cost.",
+      "title": "The full stack behind abundant intelligence"
+    },
+    {
+      "url": "https://openai.com/index/jalapeno-first-results",
+      "source": "OpenAI",
+      "date": "2026-08-25",
+      "summary": "Jalapeño is a custom inference chip from OpenAI that delivers faster, more power-efficient AI inference, with higher throughput and lower latency for modern models.",
+      "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference"
+    },
+    {
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
+      "source": "OpenAI",
+      "date": "2026-08-25",
+      "summary": "OpenAI banned Russia-origin accounts using AI to promote a fake Israel-based think tank and a “sovereignty” index praising Russia and criticizing the West.",
+      "title": "Disrupting a new covert influence campaign from Russia"
+    },
+    {
+      "url": "https://openai.com/index/introducing-admin-plugin",
+      "source": "OpenAI",
+      "date": "2026-08-25",
+      "summary": "Use the Admin plugin for ChatGPT Work and Codex to analyze workspace usage, manage members and permissions, adjust limits, and act on admin requests.",
+      "title": "Introducing the Admin plugin for ChatGPT Work and Codex"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/home-decor-tips/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-26",
+      "summary": "Illustration of ombre rainbow furniture items like a sofa, lamp, and chair against a purple background",
+      "title": "5 ways to upgrade your home decor with Google Search"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2092322045296255330",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-26",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Dictate, summarize files, and rewrite copy directly into any window with your voice in the Gemini app for macOS."
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2092283845458678147",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-26",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Make the most of the new student offer by studying up on Gemini’s learning tools. At our upcoming Gemini Discord event, you’ll get a crash course on study notebooks, interactive quizzes, our new student hub, and more. 👉Join the Discord to watch live: https://t.co/sgs47wjJic 📅"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2092275116503707733",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-25",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "https://t.co/LJGIbM3Ksy"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
+      "source": "Hugging Face",
+      "date": "2026-08-25",
+      "summary": "A Blog post by IBM Granite on Hugging Face",
+      "title": "Granite 4.2 LLMs: How They're Built"
+    },
+    {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
+      "source": "Hugging Face",
+      "date": "2026-08-25",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
+      "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original"
+    },
+    {
+      "url": "https://huggingface.co/blog/gradio-workflow-guide",
+      "source": "Hugging Face",
+      "date": "2026-08-25",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Wire It, Run It, Deploy It: AI Workflows in Gradio"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2092371238635307116",
+      "source": "NVIDIA",
+      "date": "2026-08-26",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "When an LLM engine crashes, a cold restart can mean minutes of lost capacity. Shadow engine recovery, a new preview feature in NVIDIA Dynamo, keeps a standby engine warmed up and ready to take over. In our GLM-5.2 test, it restored capacity in 7.3 seconds, nearly 39x faster https://t.co/BBfHSBlpMA"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2092310989249314872",
+      "source": "NVIDIA",
+      "date": "2026-08-26",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Get Started with Open Model Routing | Nemotron Labs https://t.co/9Escn0IiWu"
+    }
+  ]
+}

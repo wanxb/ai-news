@@ -1,0 +1,58 @@
+{
+  "date": "2026-08-18",
+  "items": [
+    {
+      "url": "https://openai.com/index/the-defenders-window",
+      "source": "OpenAI",
+      "date": "2026-08-17",
+      "summary": "AI is reshaping cybersecurity for attackers and defenders alike. Learn how OpenAI is strengthening its defenses and what security teams can do now.",
+      "title": "The Defender’s Window"
+    },
+    {
+      "url": "https://openai.com/index/openai-joins-ports-pike-project",
+      "source": "OpenAI",
+      "date": "2026-08-17",
+      "summary": "OpenAI joins PORTS-Pike project, expanding community investment and supporting thousands of Southern Ohio jobs",
+      "title": "OpenAI joins PORTS-Pike project"
+    },
+    {
+      "url": "https://openai.com/index/new-policy-ideas-for-the-intelligence-age",
+      "source": "OpenAI",
+      "date": "2026-08-17",
+      "summary": "OpenAI funds 14 independent projects exploring new AI policy ideas to expand economic opportunity and strengthen societal resilience in the Intelligence Age.",
+      "title": "New policy ideas for the Intelligence Age"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2089437060310434098",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-18",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "https://t.co/oypBnSCPTQ"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-pixel-football-club-partnerships/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-17",
+      "summary": "Low-angle view of a soccer player kicking a ball mid-air against a bright blue sky, with grass flying from their cleats.",
+      "title": "Get closer to the game with Gemini and Pixel"
+    },
+    {
+      "url": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
+      "source": "Hugging Face",
+      "date": "2026-08-18",
+      "summary": "A Blog post by Dharma-AI on Hugging Face",
+      "title": "Same Cluster, 33 Points More Utilization: What Changed Was the Order"
+    },
+    {
+      "url": "https://x.com/xai/status/2089449055651033207",
+      "source": "xAI (Grok)",
+      "date": "2026-08-18",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "Try the @whop connector, now released in Grok"
+    }
+  ]
+}

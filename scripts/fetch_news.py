@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-AI News Aggregator — daily news scraper & HTML report generator.
+AI News Aggregator — daily news scraper for the shared archive reader.
 
 Fetches the latest AI news from Anthropic, OpenAI, Google AI, and DeepMind,
-generates an Archive/YYYY-MM-DD.html report, deduplicates via .seen-urls.txt,
-and updates index.html with the latest timeline.
+writes Archive/YYYY-MM-DD.json, deduplicates via .seen-urls.txt,
+and refreshes the index of daily reports.
 
 Usage:
     python scripts/fetch_news.py                     # run for today in Beijing
@@ -15,7 +15,6 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import html as html_mod
 import json
 import os
 import re
@@ -24,6 +23,7 @@ from datetime import datetime, timedelta, date
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import List, Dict, Optional, Tuple
+from urllib.parse import urljoin, urlsplit
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
@@ -34,7 +34,7 @@ from social_sources import fetch_public_x_posts
 # ── Paths ──────────────────────────────────────────────────────────────────
 BASE_DIR = Path(__file__).resolve().parent.parent
 ARCHIVE_DIR = BASE_DIR / "Archive"
-INDEX_FILE = BASE_DIR / "index.html"
+ARCHIVE_INDEX = ARCHIVE_DIR / "index.json"
 SEEN_URLS_FILE = ARCHIVE_DIR / ".seen-urls.txt"
 SOURCES_FILE = BASE_DIR / "scripts" / "sources.json"
 
@@ -55,20 +55,6 @@ def load_sources() -> dict:
     except json.JSONDecodeError as e:
         log(f"  ✗ Invalid sources.json: {e}")
         sys.exit(1)
-
-
-def get_source_map(cfg: dict) -> dict:
-    """Build a {source_name -> source_config} lookup from the config."""
-    return {s["name"]: s for s in cfg["sources"] if s.get("enabled", True)}
-
-
-def generate_badge_css(cfg: dict) -> str:
-    """Generate CSS for all source badges (matched to 'badge {id}' class usage)."""
-    lines = []
-    for s in cfg["sources"]:
-        if s.get("enabled", True):
-            lines.append(f'  .{s["id"]} {{ background: {s["badge_color"]}; }}')
-    return "\n".join(lines)
 
 
 HEADERS = {
@@ -108,6 +94,7 @@ def parse_date(date_str: str) -> Optional[date]:
     fmts = [
         "%Y-%m-%d",
         "%Y/%m/%d",
+        "%Y.%m.%d",  # Seed uses dots on its publication cards.
         "%d %b %Y",
         "%d %B %Y",
         "%B %d, %Y",
@@ -176,7 +163,9 @@ def save_seen_urls(urls: set) -> None:
 
 # ── Feed Parsers ────────────────────────────────────────────────────────────
 
-def parse_rss_feed(url: str, source_name: str) -> List[Article]:
+def parse_rss_feed(
+    url: str, source_name: str, required_categories: frozenset[str] = frozenset(),
+) -> List[Article]:
     """Parse an RSS or Atom feed into articles.
 
     Handles both RSS 2.0 (<item>) and Atom (<entry>) formats.
@@ -196,19 +185,18 @@ def parse_rss_feed(url: str, source_name: str) -> List[Article]:
         root = soup.find("rss") or soup.find("feed")
         if root is None:
             return []
-        return _parse_feed_soup(root, source_name)
+        return _parse_feed_soup(root, source_name, required_categories)
 
-    # Strip namespace — ElementTree includes it in tag names
-    items = root.findall(".//item") or root.findall(".//entry")
-    if not items:
-        # Try with namespace wildcards
-        for elem in root.iter():
-            tag = elem.tag.split("}")[-1] if "}" in elem.tag else elem.tag
-            if tag in ("item", "entry"):
-                items.append(elem)
-                break
-
+    # Match all entries in namespaced feeds as well as plain RSS.
+    items = root.findall(".//{*}item") or root.findall(".//{*}entry")
     for item in items:
+        if required_categories:
+            categories = {
+                (tag.get("term") or tag.text or "").strip().casefold()
+                for tag in item.findall("{*}category")
+            }
+            if not required_categories.issubset(categories):
+                continue
         article = _parse_feed_item(item, source_name)
         if article:
             articles.append(article)
@@ -216,10 +204,19 @@ def parse_rss_feed(url: str, source_name: str) -> List[Article]:
     return articles
 
 
-def _parse_feed_soup(soup: BeautifulSoup, source_name: str) -> List[Article]:
-    """Fallback: parse feed using BeautifulSoup."""
+def _parse_feed_soup(
+    soup: BeautifulSoup, source_name: str, required_categories: frozenset[str],
+) -> List[Article]:
+    """Recover malformed feeds while retaining their configured category filters."""
     articles: List[Article] = []
     for item in soup.find_all("item") or soup.find_all("entry"):
+        if required_categories:
+            categories = {
+                (tag.get("term") or tag.get_text()).strip().casefold()
+                for tag in item.find_all("category", recursive=False)
+            }
+            if not required_categories.issubset(categories):
+                continue
         title_tag = item.find("title")
         link_tag = item.find("link")
         date_tag = item.find("pubDate") or item.find("published") or item.find("updated")
@@ -265,16 +262,20 @@ def _parse_feed_item(item, source_name: str) -> Optional[Article]:
     pub_date = _tag(item, "pubDate") or _tag(item, "published") or _tag(item, "updated")
     desc = _tag(item, "description") or _tag(item, "summary")
 
-    # Atom feeds put link in href attribute
+    # Atom uses alternate links for the article and may link the feed itself too.
     if not url:
-        for child in item.iter():
-            t = child.tag.split("}")[-1] if "}" in child.tag else child.tag
-            if t == "link" and child.get("href"):
-                url = child["href"].strip()
+        for link in item.findall("{*}link"):
+            href = link.get("href")
+            if href and link.get("rel", "alternate") == "alternate":
+                url = href.strip()
                 break
 
     if not title or not url:
         return None
+
+    # Some changelogs repeat the title or version as the description.
+    if not desc or title.endswith(desc):
+        desc = _tag(item, "encoded") or _tag(item, "content") or desc
 
     summary = ""
     if desc:
@@ -298,31 +299,42 @@ def fetch_rss_source(cfg_entry: dict) -> List[Article]:
     """Generic RSS fetcher — handles single rss_url or multiple rss_urls.
 
     Reads 'rss_url' (str) or 'rss_urls' (list) from the config entry.
-    Falls back to HTML scrape if RSS fails and fallback_url is provided.
+    Shared feeds can require categories or match titles; filtered sources skip the HTML fallback.
     """
     articles: List[Article] = []
     source_name = cfg_entry["name"]
     seen_urls: set = set()
 
-    rss_urls = cfg_entry.get("rss_urls", [])
+    rss_urls = list(cfg_entry.get("rss_urls", []))
     if cfg_entry.get("rss_url"):
         rss_urls.append(cfg_entry["rss_url"])
 
+    # Keep a shared changelog within the source's editorial scope.
+    required_categories = frozenset(
+        category.casefold() for category in cfg_entry.get("rss_required_categories", [])
+    )
+    title_pattern = cfg_entry.get("rss_title_pattern")
     for url in rss_urls:
-        fe = parse_rss_feed(url, source_name)
-        for art in fe:
+        items = parse_rss_feed(url, source_name, required_categories)
+        for art in items:
+            if title_pattern and not re.search(title_pattern, art["title"], re.IGNORECASE):
+                continue
             if art["url"] not in seen_urls:
                 seen_urls.add(art["url"])
                 articles.append(art)
-        if fe:
-            log(f"  ✓ Found {len(fe)} articles from {url}")
+        if items:
+            log(f"  ✓ Found {len(items)} articles from {url}")
 
     if articles:
         log(f"  ✓ Total: {len(articles)} unique articles from {source_name}")
         return articles
 
-    # Fallback: HTML scrape
-    fallback = cfg_entry.get("fallback_url") or cfg_entry.get("url")
+    # An HTML fallback would bypass filters on a shared product feed.
+    if required_categories or title_pattern:
+        return []
+
+    # Sources with editorial feeds can opt out of an unfiltered link crawl.
+    fallback = cfg_entry.get("fallback_url", cfg_entry.get("url"))
     if fallback:
         log(f"  → RSS failed, scraping HTML: {fallback}")
         return _generic_scrape(fallback, source_name, cfg_entry.get("scrape_config", {}))
@@ -346,6 +358,7 @@ def _generic_scrape(url: str, source_name: str, scrape_config: dict) -> List[Art
       - link_pattern: str — only keep links whose href contains this string
       - base_url: str — prepend to relative links
       - selector: str — CSS selector override (default: looks for <a> tags)
+      - card_selector: str — scopes collection to publication cards with dates
     """
     articles: List[Article] = []
     pattern = scrape_config.get("link_pattern")
@@ -356,6 +369,9 @@ def _generic_scrape(url: str, source_name: str, scrape_config: dict) -> List[Art
         return []
 
     soup = BeautifulSoup(resp.content, "lxml")
+    if scrape_config.get("card_selector"):
+        return _scrape_publication_cards(soup, url, source_name, scrape_config)
+
     links = soup.select(scrape_config.get("selector", "a"))
 
     seen_titles = set()
@@ -396,6 +412,46 @@ def _generic_scrape(url: str, source_name: str, scrape_config: dict) -> List[Art
     else:
         log(f"  ✗ No links found at {url} (may be JS-rendered)")
 
+    return articles
+
+
+def _scrape_publication_cards(
+    soup: BeautifulSoup, listing_url: str, source_name: str, config: dict,
+) -> List[Article]:
+    """Read the date on each publication card before queuing article requests."""
+    articles: List[Article] = []
+    host = urlsplit(listing_url).netloc
+    link_selector = config.get("link_selector")
+    summary_selector = config.get("summary_selector")
+    for card in soup.select(config["card_selector"]):
+        link = card.select_one(link_selector) if link_selector else card
+        heading = card.select_one(config["title_selector"])
+        if link is None or not link.get("href") or heading is None:
+            continue
+        title = heading.get_text(" ", strip=True)
+        if not title:
+            continue
+        # Keep follow-up requests on the publisher's host. These listings identify
+        # articles by path and sometimes append analytics queries to the links.
+        target = urlsplit(urljoin(listing_url, link["href"]))
+        if target.scheme != "https" or target.netloc != host:
+            continue
+        published = None
+        for node in card.select(config["date_selector"]):
+            published = parse_date(node.get("datetime") or node.get_text(" ", strip=True))
+            if published:
+                break
+        if published is None:
+            continue
+        summary = card.select_one(summary_selector) if summary_selector else None
+        articles.append({
+            "title": title,
+            "url": target._replace(query="", fragment="").geturl(),
+            "date": published.isoformat(),
+            "source": source_name,
+            "summary": summary.get_text(" ", strip=True) if summary else "",
+        })
+    log(f"  → Dated publications on listing: {len(articles)}")
     return articles
 
 
@@ -624,8 +680,8 @@ def enrich_articles(articles: List[Article]) -> List[Article]:
                     if content:
                         parsed = parse_date(content)
                         if parsed:
-                            # Only format the date if it's not empty
-                            art["date"] = parsed.strftime("%m-%d")
+                            # Keep the year so the window can be checked after enrichment.
+                            art["date"] = parsed.isoformat()
                             break
 
             # Try to extract description/summary
@@ -688,221 +744,58 @@ def weekday_name(d: date) -> str:
     return ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"][d.weekday()]
 
 
-def month_abbr(d: date) -> str:
-    return ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
-            "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][d.month - 1]
+def archive_publication_date(issue: date, published: str) -> str:
+    """Normalize source dates while keeping a dated edition usable when a date is missing."""
+    parsed = parse_date(published)
+    if parsed:
+        return parsed.isoformat()
+    if re.fullmatch(r"\d{2}-\d{2}", published):
+        month, day = map(int, published.split("-"))
+        # Early January reports can contain articles published in December.
+        year = issue.year - (month - issue.month > 6)
+        try:
+            return date(year, month, day).isoformat()
+        except ValueError:
+            pass
+    return issue.isoformat()
 
 
-def generate_report(today: date, articles: List[Article], start: date, end: date,
-                    sources_cfg: dict) -> str:
-    """Generate an HTML report string — dynamically handles all sources."""
-    date_str = today.strftime("%Y-%m-%d")
-    day_name = weekday_name(today)
-
-    # Build badge lookup: source name -> (css_class, label)
-    badge_map = {}
-    for s in sources_cfg["sources"]:
-        if s.get("enabled", True):
-            badge_map[s["name"]] = (s["id"], s["label"])
-
-    # Group articles by source name
-    groups: Dict[str, List[Article]] = {}
-    for art in articles:
-        src = art["source"]
-        if src not in groups:
-            groups[src] = []
-        groups[src].append(art)
-
-    for items in groups.values():
-        items.sort(
-            key=lambda item: parse_date(item.get("date", "")) or date.min,
-            reverse=True,
-        )
-
-    # Coverage window description
-    if start == end:
-        coverage_desc = f"{start.strftime('%b %d (%a)')}"
-    elif (end - start).days == 1:
-        coverage_desc = f"{start.strftime('%b %d')} – {end.strftime('%b %d (%a)')}"
-    else:
-        coverage_desc = f"{start.strftime('%b %d')} – {end.strftime('%b %d (%a)')}"
-
-    def render_section(name: str, items: List[Article]) -> str:
-        cls, label = badge_map.get(name, (name.lower().replace(" ", "-"), name))
-        parts = [f'<div class="src">',
-                 f'<h2><span class="badge {cls}">{label}</span></h2>']
-
-        if not items:
-            parts.append('<div class="item"><span class="none">No new posts within the coverage window.</span></div>')
-        else:
-            for art in items:
-                date_display = art.get("date", "")
-                if date_display and len(date_display) <= 6:
-                    date_tag = f'<span class="date">{date_display}</span>'
-                elif date_display:
-                    parsed = parse_date(date_display)
-                    if parsed:
-                        date_tag = f'<span class="date">{parsed.strftime("%m-%d")}</span>'
-                    else:
-                        date_tag = ""
-                else:
-                    date_tag = ""
-
-                summary = art.get("summary", "")
-                summary_html = f'<div class="desc">{html_mod.escape(summary)}</div>' if summary else ""
-                safe_url = html_mod.escape(art["url"], quote=True)
-                safe_title = html_mod.escape(art["title"])
-
-                if art.get("source_type") == "social":
-                    platform = art.get("platform", "Social")
-                    platform_class = re.sub(r"[^a-z0-9-]", "", platform.lower()) or "social"
-                    account = art.get("account", "")
-                    account_html = (
-                        f'<span class="account">{html_mod.escape(account)}</span>'
-                        if account else ""
-                    )
-                    parts.append(
-                        f'<div class="item social-item">'
-                        f'<div class="item-meta"><span class="platform {platform_class}">'
-                        f'{html_mod.escape(platform)}</span>{account_html}{date_tag}</div>'
-                        f'<a class="social-post" href="{safe_url}" target="_blank" '
-                        f'rel="noopener noreferrer">{safe_title}</a>'
-                        f'{summary_html}</div>'
-                    )
-                else:
-                    parts.append(
-                        f'<div class="item">'
-                        f'<a href="{safe_url}" target="_blank" rel="noopener noreferrer">'
-                        f'{safe_title}{date_tag}</a>'
-                        f'{summary_html}</div>'
-                    )
-
-        parts.append('</div>')
-        return "\n".join(parts)
-
-    # Render sections in display_order from config
-    sections = []
-    for sid in sources_cfg.get("display_order", []):
-        # Find which source name corresponds to this id
-        for s in sources_cfg["sources"]:
-            if s["id"] == sid and s.get("enabled", True) and s["name"] in groups:
-                sections.append(render_section(s["name"], groups[s["name"]]))
-                break
-        else:
-            continue
-
-    # Also render any article sources not in the display order (edge case)
-    rendered_names = set()
-    for sec in sections:
-        pass  # We'll just append extras below
-
-    # Add sections for sources with articles but not in display_order
-    rendered_ids = set()
-    for sid in sources_cfg.get("display_order", []):
-        for s in sources_cfg["sources"]:
-            if s["id"] == sid and s.get("enabled", True):
-                rendered_ids.add(s["name"])
-                break
-
-    for name, arts in groups.items():
-        if name not in rendered_ids and name in badge_map:
-            sections.append(render_section(name, arts))
-
-    badge_css = generate_badge_css(sources_cfg)
-
-    html = f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI News {date_str}</title>
-<style>
-  body {{ font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; background:#f5f6f8; color:#1f2329; margin:0; padding:32px 16px; line-height:1.6; }}
-  .wrap {{ max-width:820px; margin:0 auto; }}
-  h1 {{ font-size:26px; margin:0 0 4px; }}
-  .src {{ background:#fff; border-radius:12px; padding:20px 24px; margin-bottom:20px; box-shadow:0 1px 4px rgba(0,0,0,.06); }}
-  .src h2 {{ font-size:18px; margin:0 0 14px; display:flex; align-items:center; gap:8px; }}
-  .badge {{ font-size:12px; font-weight:600; color:#fff; padding:2px 10px; border-radius:20px; }}
-{badge_css}
-  .item {{ padding:12px 0; border-top:1px solid #eef0f3; }}
-  .item:first-of-type {{ border-top:none; }}
-  .item a {{ color:#1a56db; text-decoration:none; font-weight:600; font-size:15.5px; }}
-  .item a:hover {{ text-decoration:underline; }}
-  .item-meta {{ display:flex; align-items:center; gap:7px; margin-bottom:5px; min-height:20px; }}
-  .platform {{ display:inline-flex; align-items:center; height:20px; padding:0 7px; border-radius:4px; background:#e8eaed; color:#3c4043; font-size:11px; font-weight:700; }}
-  .platform.x {{ background:#111; color:#fff; }}
-  .account {{ color:#727780; font-size:12.5px; }}
-  .social-post {{ display:block; overflow-wrap:anywhere; }}
-  .date {{ color:#9aa0aa; font-size:12.5px; margin-left:6px; }}
-  .item-meta .date {{ margin-left:0; }}
-  .desc {{ color:#52575e; font-size:14px; margin-top:4px; }}
-  .none {{ color:#9aa0aa; font-size:14px; }}
-  footer {{ text-align:center; color:#aab0ba; font-size:12px; margin-top:24px; }}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <h1>📰 AI News · {date_str} ({day_name})</h1>
-
-{chr(10).join(sections)}
-
-  <footer>Auto-generated by fetch_news.py · Updated daily at 07:00 Beijing time</footer>
-</div>
-</body>
-</html>
-"""
-    return html
+def generate_edition(issue: date, articles: List[Article], sources_cfg: dict) -> dict:
+    """Produce the data consumed by the same reader in both sites."""
+    labels = {source["name"]: source["label"] for source in sources_cfg["sources"]}
+    items = []
+    for article in articles:
+        item = {
+            "title": article["title"],
+            "url": article["url"],
+            "source": labels.get(article["source"], article["source"]),
+            "date": archive_publication_date(issue, article.get("date", "")),
+            "summary": article.get("summary", ""),
+        }
+        for field in ("platform", "account"):
+            if article.get(field):
+                item[field] = article[field]
+        items.append(item)
+    items.sort(key=lambda item: item["date"], reverse=True)
+    return {"date": issue.isoformat(), "items": items}
 
 
-# ── Index.html Update ───────────────────────────────────────────────────────
+def write_archive_json(path: Path, data) -> None:
+    """Replace a complete JSON file so a reader cannot see a partial write."""
+    pending = path.with_suffix(".json.tmp")
+    pending.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    pending.replace(path)
 
-def update_index_html(new_date: str) -> bool:
-    """Update the DAYS array in index.html with the new date.
 
-    Scans Archive/*.html files, sorts newest first, replaces the DAYS array.
-    Returns True if modified.
-    """
-    if not INDEX_FILE.exists():
-        log(f"  ✗ index.html not found at {INDEX_FILE}")
-        return False
-
-    # Find all report files in Archive/
-    report_files = sorted(ARCHIVE_DIR.glob("*.html"))
-    entries = []
-    for f in report_files:
-        fname = f.stem  # e.g., "2026-07-01"
-        # Validate YYYY-MM-DD format
-        if re.match(r"^\d{4}-\d{2}-\d{2}$", fname):
-            entries.append((fname, f"Archive/{f.name}"))
-
-    # Sort newest first
-    entries.sort(key=lambda x: x[0], reverse=True)
-
-    if not entries:
-        log("  ✗ No report files found in Archive/")
-        return False
-
-    # Build the new DAYS array
-    lines = ["  const DAYS = ["]
-    for date_str, path in entries:
-        lines.append(f'    {{ date: "{date_str}", path: "{path}" }},')
-    lines.append("  ];")
-    new_days_block = "\n".join(lines)
-
-    # Read and replace in index.html
-    content = INDEX_FILE.read_text(encoding="utf-8")
-
-    # Match the DAYS array — from "const DAYS = [" to "];"
-    pattern = r"const DAYS = \[.*?\];"
-    match = re.search(pattern, content, re.DOTALL)
-    if not match:
-        log("  ✗ Could not find DAYS array in index.html")
-        return False
-
-    content = content.replace(match.group(0), new_days_block)
-    INDEX_FILE.write_text(content, encoding="utf-8")
-    log(f"  ✓ Updated DAYS array with {len(entries)} entries (newest: {entries[0][0]})")
-    return True
+def update_archive_index() -> int:
+    dates = sorted(
+        (entry.stem for entry in ARCHIVE_DIR.glob("*.json")
+         if re.fullmatch(r"\d{4}-\d{2}-\d{2}", entry.stem)),
+        reverse=True,
+    )
+    write_archive_json(ARCHIVE_INDEX, dates)
+    log(f"  ✓ Archive index refreshed ({len(dates)} editions)")
+    return len(dates)
 
 
 def update_seen_urls(seen: set, new_articles: List[Article]) -> None:
@@ -911,37 +804,6 @@ def update_seen_urls(seen: set, new_articles: List[Article]) -> None:
         seen.add(art["url"].rstrip("/"))
     save_seen_urls(seen)
 
-
-def update_index_css(cfg: dict) -> bool:
-    """Update the badge CSS in index.html to match sources config."""
-    if not INDEX_FILE.exists():
-        log(f"  ✗ index.html not found at {INDEX_FILE}")
-        return False
-
-    content = INDEX_FILE.read_text(encoding="utf-8")
-
-    # Generate badge CSS block (with leading newline to separate from previous rule)
-    css_lines = ["\n"]
-    for s in cfg["sources"]:
-        if s.get("enabled", True):
-            css_lines.append(f'  #viewer .{s["id"]} {{ background: {s["badge_color"]}; }}')
-    new_css_block = "\n".join(css_lines)
-
-    # Find and replace the badge CSS section in index.html
-    # Match one or more consecutive #viewer .xxx { background: ...; } lines
-    pattern = r"\s*#viewer \.\w+\s*\{\s*background:\s*#[0-9a-fA-F]+;\s*\}(?:\s*\n\s*#viewer \.\w+\s*\{\s*background:\s*#[0-9a-fA-F]+;\s*\})*"
-    match = re.search(pattern, content)
-    if match:
-        content = content.replace(match.group(0), new_css_block)
-        INDEX_FILE.write_text(content, encoding="utf-8")
-        log(f"  ✓ Updated badge CSS in index.html ({len(cfg['sources'])} sources)")
-        return True
-    else:
-        log("  ⚠ Could not find badge CSS pattern in index.html — CSS not updated")
-        return False
-
-
-# ── Main ────────────────────────────────────────────────────────────────────
 
 def main():
     parser = argparse.ArgumentParser(
@@ -956,19 +818,18 @@ def main():
         help="Scrape and show results without writing files.",
     )
     parser.add_argument(
-        "--update-css-only", action="store_true",
-        help="Only update badge CSS in index.html from sources.json, then exit.",
+        "--index-only", action="store_true",
+        help="Rebuild the date index from existing reports without fetching news.",
     )
     args = parser.parse_args()
+
+    if args.index_only:
+        update_archive_index()
+        return
 
     # Load source config
     cfg = load_sources()
     log(f"📋 Loaded {len([s for s in cfg['sources'] if s.get('enabled', True)])} enabled sources from sources.json")
-
-    # CSS-only mode
-    if args.update_css_only:
-        update_index_css(cfg)
-        return
 
     # Determine target date
     if args.date:
@@ -986,9 +847,9 @@ def main():
     log(f"📁 Seen URLs in record: {len(seen_urls)}")
 
     # Check if report already exists for today
-    report_path = ARCHIVE_DIR / f"{date_str}.html"
+    report_path = ARCHIVE_DIR / f"{date_str}.json"
     if report_path.exists() and not args.dry_run:
-        log(f"⚠️  Report for {date_str} already exists — will overwrite")
+        log(f"⚠️  Report for {date_str} already exists — will append new articles")
 
     # ── Fetch from all sources ───────────────────────────────────────────
     log("")
@@ -1042,8 +903,10 @@ def main():
     # ── Enrich (get dates & summaries) only for filtered articles ────────
     log("")
     log("📝 Enriching article metadata...")
-    new_articles = enrich_articles(window_articles)
-    log(f"  → Enriched {len(new_articles)} articles")
+    enriched = enrich_articles(window_articles)
+    # Some HTML sources only expose the date on the article page.
+    new_articles = filter_by_window(enriched, start, end, seen_urls)
+    log(f"  → After checking enriched dates: {len(new_articles)} articles")
 
     # Show results
     for art in new_articles:
@@ -1063,28 +926,33 @@ def main():
         log(f"  Would add {len(new_articles)} URLs to dedup")
         return
 
-    report_html = generate_report(today, new_articles, start, end, cfg)
-    report_path.write_text(report_html, encoding="utf-8")
+    edition = generate_edition(today, new_articles, cfg)
+    if report_path.exists():
+        # A rerun may find only articles added since the first run of the day.
+        previous = json.loads(report_path.read_text(encoding="utf-8"))
+        items_by_url = {item["url"].rstrip("/"): item for item in previous["items"]}
+        items_by_url.update((item["url"].rstrip("/"), item) for item in edition["items"])
+        edition["items"] = sorted(items_by_url.values(), key=lambda item: item["date"], reverse=True)
+    write_archive_json(report_path, edition)
     log(f"✅ Report written: {report_path}")
 
     # ── Update dedup ─────────────────────────────────────────────────────
     update_seen_urls(seen_urls, new_articles)
 
-    # ── Update index.html ────────────────────────────────────────────────
-    update_index_html(date_str)
-    update_index_css(cfg)
+    # Publish the new date only after the reader can fetch its complete edition.
+    update_archive_index()
 
     # ── Summary ──────────────────────────────────────────────────────────
     log("")
     log("=" * 50)
     log("📊 SUMMARY")
-    log(f"  Report: Archive/{date_str}.html")
+    log(f"  Report: Archive/{date_str}.json")
     log(f"  Total new items: {len(new_articles)}")
     sources_found = set(art["source"] for art in new_articles)
     for s in sorted(sources_found):
         count = sum(1 for art in new_articles if art["source"] == s)
         log(f"    - {s}: {count}")
-    log(f"  Timeline: index.html updated ({len(new_articles)})")
+    log("  Archive index refreshed")
     log("=" * 50)
 
 

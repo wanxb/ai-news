@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-13",
+  "items": [
+    {
+      "url": "https://openai.com/business/customer-stories/amplitude",
+      "source": "OpenAI",
+      "date": "2026-11-13",
+      "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
+      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/gondola",
+      "source": "OpenAI",
+      "date": "2026-11-12",
+      "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
+      "title": "Gondola doubles revenue as its team builds more with Codex"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+      "source": "OpenAI",
+      "date": "2026-11-12",
+      "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
+      "title": "Holiday Extras is rethinking what it can build with Codex"
+    },
+    {
+      "url": "https://openai.com/index/children-first-declaration",
+      "source": "OpenAI",
+      "date": "2026-11-12",
+      "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
+      "title": "Supporting research on AI and children’s safety"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-13",
+      "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen"
+    },
+    {
+      "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/saving-giant-kelp-australia/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-13",
+      "summary": "Underwater forests of giant kelp protect coastlines, provide habitat, and support marine ecosystems — but they’re disappearing worldwide due to ocean warming. As COP31 k…",
+      "title": "Scientists are using Google AI to help restore giant kelp forests."
+    },
+    {
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/phd-fellows-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-13",
+      "summary": "A classroom lecture scene on the lower left showing students listening to an instructor, and a researcher in a lab coat working at a computer station with laboratory equipment on the upper right.",
+      "title": "Meet the 2026 Google PhD Fellows"
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-13",
+      "summary": "Google introduces Gemini 4 Hydrogen, a fast, cost-efficient model built for reliable agentic workflows and everyday tasks. Get the details.",
+      "title": "Introducing Gemini 4 Hydrogen"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+      "source": "Hugging Face",
+      "date": "2026-11-13",
+      "summary": "A Blog post by IBM Granite on Hugging Face",
+      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B"
+    },
+    {
+      "url": "https://huggingface.co/blog/3d-lora-finetuning",
+      "source": "Hugging Face",
+      "date": "2026-11-12",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models"
+    }
+  ]
+}

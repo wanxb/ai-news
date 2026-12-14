@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-30",
+  "items": [
+    {
+      "url": "https://openai.com/index/updated-model-spec",
+      "source": "OpenAI",
+      "date": "2026-10-30",
+      "summary": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
+      "title": "An updated Model Spec for more capable and beneficial AI"
+    },
+    {
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+      "source": "OpenAI",
+      "date": "2026-10-29",
+      "summary": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
+      "title": "How we detect frontier model misalignment"
+    },
+    {
+      "url": "https://openai.com/index/ropes-gray-ai-diligence",
+      "source": "OpenAI",
+      "date": "2026-10-29",
+      "summary": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
+      "title": "How Ropes & Gray is developing AI for transactional diligence"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-large-4-oss",
+      "source": "Mistral",
+      "date": "2026-10-29",
+      "summary": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe.",
+      "title": "Le Chonk: Built for Coders, Trusted by Defenders."
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+      "source": "Hugging Face",
+      "date": "2026-10-29",
+      "summary": "A Blog post by IBM Granite on Hugging Face",
+      "title": "Granite Switch 4.1.1 — Update models like you update software"
+    },
+    {
+      "url": "https://huggingface.co/blog/announcing-project-protostar",
+      "source": "Hugging Face",
+      "date": "2026-10-29",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready"
+    },
+    {
+      "url": "https://huggingface.co/blog/mistral-large4",
+      "source": "Hugging Face",
+      "date": "2026-10-29",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/blog/anydecisionmodel",
+      "source": "Hugging Face",
+      "date": "2026-10-29",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms"
+    },
+    {
+      "url": "https://www.volcengine.com/activity/ai618?infrom=100001.100.274",
+      "source": "字节跳动 (豆包)",
+      "date": "2026-10-30",
+      "summary": "方舟Agent Plan、Coding Plan 9.9元起，豆包旗舰模型19元购，还有Seedance2.0、ArkClaw、创作Agent、豆包语音、即梦AI、TRAE、扣子、市场洞察Agent等热门AI产品优惠放送，助力业务提效！",
+      "title": "11.11 AI 智选，旗舰模型19元起"
+    }
+  ]
+}

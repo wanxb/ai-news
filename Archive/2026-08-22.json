@@ -1,0 +1,110 @@
+{
+  "date": "2026-08-22",
+  "items": [
+    {
+      "url": "https://x.com/OpenAI/status/2090885187634905500",
+      "source": "OpenAI",
+      "date": "2026-08-22",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "As we continue to push the frontier of capabilities while improving efficiency, we're dropping API and credit pricing of GPT-5.6 Sol by over 20% for the next 3 months. https://t.co/UoTb3hcB2t"
+    },
+    {
+      "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-21",
+      "summary": "Google DeepMind partners with game studios to prototype breakthrough AI gameplay.",
+      "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2090772922818286080",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-21",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "Games have been an important testbed for our AI research for over 15 years. 🎮 From mastering Atari to reaching Grandmaster in StarCraft II, they have driven some of our biggest AI breakthroughs. Our work with SIMA taught agents how to understand 3D worlds, but learning to https://t.co/xDKtqPgGH4"
+    },
+    {
+      "url": "https://x.com/MicrosoftAI/status/2090831292308799577",
+      "source": "Microsoft",
+      "date": "2026-08-22",
+      "summary": "",
+      "platform": "X",
+      "account": "@MicrosoftAI",
+      "title": "Bring your mood board to life with MAI-Image-2.6. Our latest image model can modify color, style, and visual details while maintaining consistency across iterations. https://t.co/HyHOy8Nt4s"
+    },
+    {
+      "url": "https://huggingface.co/blog/asr-benchmark-optimization",
+      "source": "Hugging Face",
+      "date": "2026-08-21",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Measuring benchmark optimization in speech recognition"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2090842341196407089",
+      "source": "NVIDIA",
+      "date": "2026-08-22",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "As AI agents take on more complex work, where should security live? The harness guides what an agent tries to do. Infrastructure controls what it can actually do. Our AI safety and security teams share how they’re thinking about security across the agent stack. 👇 https://t.co/rAAi4FUZZC"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2090786258981466231",
+      "source": "NVIDIA",
+      "date": "2026-08-21",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Our general-purpose coding agent just scored 100% on the ARC-AGI-3 interactive reasoning benchmark. NVIDIA AVO completed all 183 levels across all 25 public environments, figuring out what to do with no instructions, explicit rules, or stated goals. https://t.co/UgROuDrMtn"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2090587015272403373",
+      "source": "NVIDIA",
+      "date": "2026-08-21",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "https://t.co/lpXNR8BhIS"
+    },
+    {
+      "url": "https://x.com/xai/status/2090885694407250418",
+      "source": "xAI (Grok)",
+      "date": "2026-08-22",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "Grok 4.6 is now available on Google Vertex AI https://t.co/K8433IlivQ https://t.co/04hnhPq2lu"
+    },
+    {
+      "url": "https://x.ai/news/grok-bot-more-plans",
+      "source": "xAI (Grok)",
+      "date": "2026-08-22",
+      "summary": "Grok Bot is now available for SuperGrok Plus, Cursor Pro+, and all Cursor Teams plans.",
+      "title": "Aug 21, 2026Grok Bot is now included with more plansAug 21, 2026Grok Bot is now included with more plansGrok Bot is now available for SuperGrok Plus, Cursor Pro+, and all Cursor Teams plans.Read More"
+    },
+    {
+      "url": "https://x.ai/news/grok-4-6-vertex-ai",
+      "source": "xAI (Grok)",
+      "date": "2026-08-22",
+      "summary": "Grok 4.6 is now available via Google Cloud Vertex AI.",
+      "title": "Aug 21, 2026Grok 4.6 on Vertex AI"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/vision",
+      "source": "DeepSeek",
+      "date": "2026-08-22",
+      "summary": "deepseek-v4-flash-vision-exp 模型支持在文本之外输入图片，你可以让模型描述图片、识别截图中的文字、分析图表等。",
+      "title": "API 指南"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/files_api",
+      "source": "DeepSeek",
+      "date": "2026-08-22",
+      "summary": "Files API 让你上传图片，之后通过 file_id 引用。推荐在以下场景使用：",
+      "title": "Files API"
+    }
+  ]
+}

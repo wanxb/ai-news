@@ -53,10 +53,11 @@
       "label": "Microsoft",
       "badge_color": "#00A4EF",
       "fetch_method": "rss",
-      "rss_url": "https://blogs.microsoft.com/blog/tag/microsoft-ai/feed/",
-      "fallback_url": "https://blogs.microsoft.com/blog/tag/microsoft-ai/",
-      "url": "https://blogs.microsoft.com/blog/tag/microsoft-ai/",
-      "enabled": true
+      "rss_url": "https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/feed/",
+      "fallback_url": null,
+      "url": "https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/",
+      "enabled": true,
+      "note": "Use the dated Azure AI category feed; the former feed redirects to a corporate landing page."
     },
     {
       "id": "mistral",
@@ -108,12 +109,14 @@
       "label": "MiniMax (海螺AI)",
       "badge_color": "#10B981",
       "fetch_method": "scrape",
-      "url": "https://www.minimax.io/news",
+      "url": "https://www.minimax.io/blog",
       "scrape_config": {
-        "link_pattern": null,
-        "base_url": "https://www.minimax.io"
+        "card_selector": "a[href^='/blog/']:has(article)",
+        "title_selector": "article h2, article h3",
+        "date_selector": "time"
       },
-      "enabled": true
+      "enabled": true,
+      "note": "Follow dated research and release posts; the former news page also exposed footer and status links."
     },
     {
       "id": "deepseek",
@@ -146,27 +149,28 @@
       "name": "Alibaba Qwen",
       "label": "千问 (Qwen)",
       "badge_color": "#FF6A00",
-      "fetch_method": "scrape",
+      "fetch_method": "rss",
+      "rss_url": "https://qwen.ai/research/rss?language=zh-CN",
+      "fallback_url": null,
       "url": "https://qwen.ai/research",
-      "scrape_config": {
-        "link_pattern": null,
-        "base_url": "https://qwen.ai"
-      },
-      "enabled": false,
-      "note": "JS-rendered site, no RSS available. Covered by Hugging Face blog."
+      "enabled": true,
+      "note": "Use the official Chinese feed to avoid duplicate translations of the same release."
     },
     {
       "id": "bytedance",
       "name": "ByteDance",
-      "label": "字节跳动 (豆包)",
+      "label": "字节跳动 Seed",
       "badge_color": "#0D9488",
       "fetch_method": "scrape",
-      "url": "https://www.volcengine.com/",
+      "url": "https://seed.bytedance.com/zh/research",
       "scrape_config": {
-        "link_pattern": null,
-        "base_url": "https://www.volcengine.com"
+        "card_selector": "main a[href^='/zh/blog/']",
+        "title_selector": "h3, h4",
+        "date_selector": "span",
+        "summary_selector": "p"
       },
-      "enabled": true
+      "enabled": true,
+      "note": "The research index covers Seedance, Seedream and audio releases; its cards include dates."
     },
     {
       "id": "moonshot",
@@ -174,12 +178,15 @@
       "label": "月之暗面 (Kimi)",
       "badge_color": "#E11D48",
       "fetch_method": "scrape",
-      "url": "https://kimi-k2.org/zh/blog",
+      "url": "https://www.kimi.com/blog/",
       "scrape_config": {
-        "link_pattern": "/zh/blog/",
-        "base_url": "https://kimi-k2.org"
+        "card_selector": "main .cards-list .menu-card",
+        "link_selector": "a[href^='/en/blog/']",
+        "title_selector": ".card-title",
+        "date_selector": ".card-date"
       },
-      "enabled": true
+      "enabled": true,
+      "note": "The research index publishes dates on cards and links to the official model reports."
     },
     {
       "id": "baichuan",
@@ -222,6 +229,81 @@
       },
       "enabled": false,
       "note": "No accessible blog/RSS for ERNIE/Wenxin news."
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "label": "Cursor",
+      "badge_color": "#444444",
+      "fetch_method": "rss",
+      "rss_url": "https://cursor.com/changelog/rss.xml",
+      "fallback_url": null,
+      "url": "https://cursor.com/changelog",
+      "enabled": true,
+      "note": "Cursor's own changelog covers milestones across the editor and agents."
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "label": "Claude Code",
+      "badge_color": "#cc785c",
+      "fetch_method": "rss",
+      "rss_url": "https://claude.com/changelog/rss.xml",
+      "rss_title_pattern": "\\bClaude Code\\b",
+      "url": "https://claude.com/changelog",
+      "enabled": true,
+      "note": "Use the editorial product changelog for Claude Code features instead of every package version."
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "label": "Codex",
+      "badge_color": "#10a37f",
+      "fetch_method": "rss",
+      "rss_url": "https://learn.chatgpt.com/docs/changelog/rss.xml",
+      "rss_title_pattern": "^(?!Codex CLI Release:).*\\bCodex\\b|^Codex CLI Release: \\d+\\.\\d+\\.0$",
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "enabled": true,
+      "note": "Track Codex items in the combined changelog, including the first CLI release in each version series."
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "label": "GitHub Copilot",
+      "badge_color": "#6366f1",
+      "fetch_method": "rss",
+      "rss_url": "https://blog.github.com/changelog/feed/",
+      "rss_required_categories": [
+        "Copilot",
+        "Release"
+      ],
+      "url": "https://blog.github.com/changelog/?label=copilot",
+      "enabled": true,
+      "note": "The feed covers all GitHub products, so require its Copilot and Release categories."
+    },
+    {
+      "id": "vllm",
+      "name": "vLLM",
+      "label": "vLLM",
+      "badge_color": "#315aab",
+      "fetch_method": "rss",
+      "rss_url": "https://vllm.ai/blog/rss.xml",
+      "fallback_url": null,
+      "url": "https://vllm.ai/blog",
+      "enabled": true,
+      "note": "Follow first-party posts on model support, inference performance, and deployment."
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "label": "Ollama",
+      "badge_color": "#444444",
+      "fetch_method": "rss",
+      "rss_url": "https://ollama.com/blog/rss.xml",
+      "fallback_url": null,
+      "url": "https://ollama.com/blog",
+      "enabled": true,
+      "note": "Follow model availability and deployment through the project blog."
     }
   ],
   "display_order": [
@@ -242,6 +324,12 @@
     "moonshot",
     "baichuan",
     "stepfun",
-    "baidu"
+    "baidu",
+    "cursor",
+    "claude-code",
+    "codex",
+    "copilot",
+    "vllm",
+    "ollama"
   ]
 }

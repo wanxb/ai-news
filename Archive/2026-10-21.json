@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-21",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/announcements",
+      "source": "Anthropic",
+      "date": "2026-10-18",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Announcements"
+    },
+    {
+      "url": "https://www.anthropic.com/news/partnerships",
+      "source": "Anthropic",
+      "date": "2026-10-08",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Partnerships"
+    },
+    {
+      "url": "https://www.anthropic.com/news/product",
+      "source": "Anthropic",
+      "date": "2026-07-22",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Product"
+    },
+    {
+      "url": "https://www.anthropic.com/news/policy",
+      "source": "Anthropic",
+      "date": "2026-10-15",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Policy"
+    },
+    {
+      "url": "https://www.anthropic.com/news/safeguards",
+      "source": "Anthropic",
+      "date": "2026-10-14",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Safeguards"
+    },
+    {
+      "url": "https://www.anthropic.com/news/distillation-defenses",
+      "source": "Anthropic",
+      "date": "2026-10-12",
+      "summary": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more…",
+      "title": "Strengthening our defenses against distillation attacks"
+    },
+    {
+      "url": "https://www.anthropic.com/news/security",
+      "source": "Anthropic",
+      "date": "2026-10-08",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Security"
+    },
+    {
+      "url": "https://openai.com/index/ted-taylor-restaurant",
+      "source": "OpenAI",
+      "date": "2026-10-20",
+      "summary": "An independent Schlotzsky’s and Cinnabon franchisee cut menu repricing time by 95% and built a workflow that could free up $100K in cash flow.",
+      "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work"
+    },
+    {
+      "url": "https://openai.com/index/terminal-x",
+      "source": "OpenAI",
+      "date": "2026-10-20",
+      "summary": "Terminal X’s Eval Agent grades outputs against a 54-criterion rubric, catching 25% more deviances from a fund’s mandate with GPT-6.1 Sol.",
+      "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1"
+    },
+    {
+      "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+      "source": "OpenAI",
+      "date": "2026-10-20",
+      "summary": "OpenAI is acquiring Orchestra Bio to bring AI-powered operations to life sciences R&D, helping biopharma teams accelerate drug development and advance new treatments.",
+      "title": "OpenAI acquires Orchestra Bio"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-clinical-study/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-21",
+      "summary": "Two Googlers in a virtual interview with text to the left of them that says 'Ask a scientist about patient care research'",
+      "title": "Ask a Scientist: How can AI help doctors spend more time on collaborative care?"
+    },
+    {
+      "url": "https://mistral.ai/news/voxtral-3",
+      "source": "Mistral",
+      "date": "2026-10-20",
+      "summary": "Voxtral 3: Mistral's voice agent SDK for real-time speech in 50+ languages — accurate transcription, emotional TTS, deep tool use. EU-hosted or self-deployed.",
+      "title": "Voxtral 3"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/cosmos3-h-dreams",
+      "source": "Hugging Face",
+      "date": "2026-10-21",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "NVIDIA Cosmos3-H-Dreams: Bringing Clinical Surgery to Life Through Generative Simulation"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/fairstress",
+      "source": "Hugging Face",
+      "date": "2026-10-21",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "FairStress: A deeper evaluation of fairness in LLM decision-making"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/altk-evolve-bc",
+      "source": "Hugging Face",
+      "date": "2026-10-20",
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "title": "ALTK-Evolve: How learned memory tops the τ²-bench leaderboard on customer service tasks without a frontier model"
+    },
+    {
+      "url": "https://huggingface.co/blog/hf-torchtpu",
+      "source": "Hugging Face",
+      "date": "2026-10-20",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively"
+    },
+    {
+      "url": "https://huggingface.co/blog/anylanguagemodel-1-0",
+      "source": "Hugging Face",
+      "date": "2026-10-20",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms"
+    },
+    {
+      "url": "https://huggingface.co/blog/mps-pytorch-2-15",
+      "source": "Hugging Face",
+      "date": "2026-10-20",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "MPS in PyTorch 2.15"
+    },
+    {
+      "url": "https://x.ai/news/incident-sweep",
+      "source": "xAI (Grok)",
+      "date": "2026-10-20",
+      "summary": "IncidentWatch spots ticket spikes before internal alerts fire. IncidentSweep clears the related backlog in an approved batch.",
+      "title": "Product·Oct 20, 2026Using Grok Bot to detect and respond to incidents"
+    },
+    {
+      "url": "https://platform.minimax.io/activity/contact-us-en",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-10-21",
+      "summary": "Integrate Multi-modal AI into apps and products with ease and speed.",
+      "title": "Contact Us"
+    }
+  ]
+}

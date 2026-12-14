@@ -1,0 +1,75 @@
+{
+  "date": "2026-07-21",
+  "items": [
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-small-business-program",
+      "source": "OpenAI",
+      "date": "2026-07-21",
+      "summary": "OpenAI launches the ChatGPT for Small Businesses program, helping entrepreneurs build AI skills, automate work, and grow with ChatGPT Work.",
+      "title": "Introducing the ChatGPT for small business program"
+    },
+    {
+      "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
+      "source": "OpenAI",
+      "date": "2026-07-21",
+      "summary": "OpenAI and Hugging Face share early findings from a security incident during AI model evaluation, highlighting advanced cyber capabilities and lessons for defenders.",
+      "title": "OpenAI and Hugging Face partner to address security incident during model evaluation"
+    },
+    {
+      "url": "https://openai.com/index/david-velez-robin-vince-join-openai-boards",
+      "source": "OpenAI",
+      "date": "2026-07-21",
+      "summary": "David Vélez and Robin Vince join the boards of the OpenAI Foundation and OpenAI Group PBC, bringing global leadership in finance, technology, and governance.",
+      "title": "David Vélez and Robin Vince join the boards of the OpenAI Foundation and OpenAI Group PBC"
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-36-flash-35-flash-lite-and-35-flash-cyber/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-21",
+      "summary": "We’re introducing new Gemini models, including Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber.",
+      "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
+    },
+    {
+      "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+      "source": "Meta AI",
+      "date": "2026-07-21",
+      "summary": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
+      "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/state-of-simulation-for-physical-ai",
+      "source": "Hugging Face",
+      "date": "2026-07-21",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "The State of Simulation for Physical AI: An Overview"
+    },
+    {
+      "url": "https://huggingface.co/blog/grabette",
+      "source": "Hugging Face",
+      "date": "2026-07-21",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Grabette: an open system to record robot-manipulation data"
+    },
+    {
+      "url": "https://x.ai/news/introducing-outlook-addin",
+      "source": "xAI (Grok)",
+      "date": "2026-07-21",
+      "summary": "Use the Grok add-in for Microsoft Outlook to summarize long email threads, draft replies in your voice, and keep your inbox organized.",
+      "title": "Jul 21, 2026Grok for Outlook"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/34-kimi-k3-vram-ollama-local-requirements",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-21",
+      "summary": "搜 Ollama、GGUF、显存还在找 Kimi K3？本文直说：权重还没到、2.8T 意味着什么、七月底前能干什么——不编假显存表。",
+      "title": "Kimi K3 本地部署：Ollama、显存与 VRAM 现状（2026）"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/34-kimi-k3-vram-ollama-local-requirements",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-21",
+      "summary": "搜 Ollama、GGUF、显存还在找 Kimi K3？本文直说：权重还没到、2.8T 意味着什么、七月底前能干什么——不编假显存表。",
+      "title": "阅读全文:Kimi K3 本地部署：Ollama、显存与 VRAM 现状（2026）"
+    }
+  ]
+}

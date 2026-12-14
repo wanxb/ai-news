@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-07",
+  "items": [
+    {
+      "url": "https://openai.com/index/partnering-with-hacktron",
+      "source": "OpenAI",
+      "date": "2026-11-06",
+      "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
+      "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems"
+    },
+    {
+      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+      "source": "OpenAI",
+      "date": "2026-11-06",
+      "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
+      "title": "Measuring how AI agents handle everyday wet-lab science"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/toyblocks",
+      "source": "Hugging Face",
+      "date": "2026-11-06",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "ToyBlocks: A controlled world for robot learning and evaluation"
+    },
+    {
+      "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+      "source": "Hugging Face",
+      "date": "2026-11-06",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Egyptian and Nigerian English join the Open ASR Leaderboard"
+    }
+  ]
+}

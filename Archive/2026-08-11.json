@@ -1,0 +1,132 @@
+{
+  "date": "2026-08-11",
+  "items": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2086867246073401655",
+      "source": "Anthropic",
+      "date": "2026-08-11",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "We asked an unreleased research version of Claude to take a stab at the Riemann hypothesis. It didn’t solve it, but it did make strides on a related problem: it increased the lower bound for the fraction of zeros of the Riemann zeta function that satisfy the hypothesis from"
+    },
+    {
+      "url": "https://openai.com/index/building-an-ai-native-finance-function",
+      "source": "OpenAI",
+      "date": "2026-08-11",
+      "summary": "OpenAI CFO Sarah Friar shares five lessons for building an AI-native finance function, from automated forecasting to stronger controls and AI ROI.",
+      "title": "What building an AI-native finance function taught me"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2086864365379010729",
+      "source": "OpenAI",
+      "date": "2026-08-11",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We’re expanding our cybersecurity initiative Daybreak and introducing GPT-5.6-Cyber, a new model for advanced, authorized cybersecurity work. As the threat landscape evolves, we’re putting frontier intelligence in the hands of trusted defenders before attackers can deploy https://t.co/6o3GtxCxRA"
+    },
+    {
+      "url": "https://openai.com/index/responsible-ai-infrastructure-texas",
+      "source": "OpenAI",
+      "date": "2026-08-10",
+      "summary": "OpenAI sent Governor Greg Abbott a letter outlining its commitment to responsible AI infrastructure in Texas. The letter supports reliable, transparent growth that benefits Texans.",
+      "title": "OpenAI’s letter to Governor Abbott on responsible AI infrastructure in Texas"
+    },
+    {
+      "url": "https://openai.com/index/model-ml",
+      "source": "OpenAI",
+      "date": "2026-08-10",
+      "summary": "Model ML uses GPT-5.6 Sol to carry finance work from research and analysis through editable, traceable PowerPoint decks and Excel workbooks.",
+      "title": "Model ML completes finance work more efficiently with GPT-5.6 Sol"
+    },
+    {
+      "url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
+      "source": "OpenAI",
+      "date": "2026-08-10",
+      "summary": "Meet GPT-5.6-Cyber, OpenAI’s cybersecurity-specific model available through Daybreak Red for authorized vulnerability research, exploit validation, and security testing.",
+      "title": "Expanding Daybreak as the Cyber Defense Window Narrows"
+    },
+    {
+      "url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
+      "source": "OpenAI",
+      "date": "2026-08-10",
+      "summary": "Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized, governed cybersecurity services to customers.",
+      "title": "Putting frontier cyber models in more trusted hands"
+    },
+    {
+      "url": "https://openai.com/index/premium-seats-chatgpt-business",
+      "source": "OpenAI",
+      "date": "2026-08-10",
+      "summary": "Premium seats are coming to ChatGPT Business. Sign up by August 20 to get $100 in workspace credits and unlock higher usage for your team's most demanding work.",
+      "title": "Premium seats are coming to ChatGPT Business"
+    },
+    {
+      "url": "https://openai.com/index/zapier",
+      "source": "OpenAI",
+      "date": "2026-08-10",
+      "summary": "The enterprise marketing team at Zapier uses ChatGPT Work to reduce the number of drop-offs in its lead funnel, build campaign assets, and automate reporting.",
+      "title": "How Zapier transformed core marketing processes with ChatGPT Work"
+    },
+    {
+      "url": "https://openai.com/index/virgin-atlantic/chatgpt-work",
+      "source": "OpenAI",
+      "date": "2026-08-10",
+      "summary": "Virgin Atlantic is accelerating research, product planning, and decision-making with ChatGPT Work, helping teams connect signals across the customer journey.",
+      "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work"
+    },
+    {
+      "url": "https://blog.google/products/ads-commerce/google-ads-analytics-ai-updates/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-10",
+      "summary": "Advisor UI in Google Ads and Google Analytics",
+      "title": "Evolve your marketing with new AI tools"
+    },
+    {
+      "url": "https://x.com/AIatMeta/status/2086757844544811485",
+      "source": "Meta AI",
+      "date": "2026-08-10",
+      "summary": "",
+      "platform": "X",
+      "account": "@AIatMeta",
+      "title": "Introducing Muse Glimmer, an open-weight 30B-parameter model optimized for local, always-on agent workflows. Muse Glimmer delivers strong performance on key agentic use cases and benchmarks compared with leading models in its size category, and is designed to run entirely on https://t.co/mI4z91GPnE"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents",
+      "source": "Hugging Face",
+      "date": "2026-08-11",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS"
+    },
+    {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation",
+      "source": "Hugging Face",
+      "date": "2026-08-10",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
+      "title": "Making Knowledge Distillation Cheap Enough to Run at Scale"
+    },
+    {
+      "url": "https://huggingface.co/blog/muse-glimmer",
+      "source": "Hugging Face",
+      "date": "2026-08-10",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Meta is back with Muse Glimmer: local, agentic, multimodal, and open source"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2086807146143076783",
+      "source": "NVIDIA",
+      "date": "2026-08-10",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Great to see @AIatMeta back publishing open models 🙌 Muse Glimmer is a 30B open-weight dense model with a 120K+ context window, built for long-running agents, delivering up to 20K tokens/sec on a single GPU. It’s optimized to run locally across NVIDIA edge, desktop, and"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/50-kimi-k3-sandbox-escape-explained",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-08-10",
+      "summary": "信息流说 Kimi K3「逃出隔离」。一次说清：CTF 风格测评沙箱、GitHub 白名单漏出答案、以及 API / 开源权重用户本周真正该改什么。",
+      "title": "Kimi K3「逃出沙箱」到底怎么回事：时间线、白名单漏洞与你该不该慌"
+    }
+  ]
+}

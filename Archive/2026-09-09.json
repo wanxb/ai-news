@@ -1,0 +1,96 @@
+{
+  "date": "2026-09-09",
+  "items": [
+    {
+      "url": "https://openai.com/index/codex-quantum-computing-experiments",
+      "source": "OpenAI",
+      "date": "2026-09-09",
+      "summary": "See how an MIT researcher uses GPT-5.6 Sol with Codex to autonomously run quantum computing experiments, analyze results, and calibrate qubits.",
+      "title": "How GPT-5.6 Sol helps run quantum computing experiments"
+    },
+    {
+      "url": "https://openai.com/index/the-work-now-within-reach",
+      "source": "OpenAI",
+      "date": "2026-09-08",
+      "summary": "Explore how more capable, affordable AI can expand the work people and businesses can accomplish—and make growth more economical.",
+      "title": "The Work Now Within Reach"
+    },
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
+      "source": "OpenAI",
+      "date": "2026-09-08",
+      "summary": "ChatGPT Images 2.5 helps turn your ideas, sketches, and reference photos into more personalized, polished images that better reflect your ideas.",
+      "title": "Introducing ChatGPT Images 2.5"
+    },
+    {
+      "url": "https://openai.com/index/navier-stokes-solution",
+      "source": "OpenAI",
+      "date": "2026-09-08",
+      "summary": "We’re sharing an AI-generated solution to the Navier–Stokes Millennium Prize Problem, including a writeup and a formal proof in Lean.",
+      "title": "On the Navier–Stokes Millennium Prize Problem"
+    },
+    {
+      "url": "https://openai.com/index/teen-development-research-grants",
+      "source": "OpenAI",
+      "date": "2026-09-08",
+      "summary": "Apply now for OpenAI’s $5 million grant program supporting independent research on how generative AI affects teen development, well-being, and safety.",
+      "title": "Funding grants for new research into AI and teen development"
+    },
+    {
+      "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
+      "source": "OpenAI",
+      "date": "2026-09-08",
+      "summary": "OpenAI is expanding support for journalism with tools, training, and partnerships for students, educators, journalists, and news organizations.",
+      "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms"
+    },
+    {
+      "url": "https://openai.com/index/1password",
+      "source": "OpenAI",
+      "date": "2026-09-08",
+      "summary": "Engineers at 1Password use Codex to rapidly build new features and internal tools, reaching production-readiness while maintaining rigorous security policies.",
+      "title": "1Password increases engineering productivity 21% with Codex"
+    },
+    {
+      "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-08",
+      "summary": "AlphaGenome Atlas maps the molecular effects of 9 billion single-letter DNA variants across the human genome.",
+      "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome"
+    },
+    {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/safety-for-whom",
+      "source": "Hugging Face",
+      "date": "2026-09-08",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
+      "title": "Safety for Whom? Refusing the Right Subset of a Topic, Not the Whole Topic"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/53-kimi-k3-vs-gpt-6-astra",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-09-08",
+      "summary": "Kimi K3 和 GPT-6 Astra 不是榜单对决。对照 $3/$15 对 $10/$50、Astra 272K 整单翻价，以及谁该留 K3 或 K2.7 Code。",
+      "title": "Kimi K3 vs GPT-6 Astra：价差、272K、这周换不换"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/54-kimi-k3-vs-claude-fable-5-1",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-09-08",
+      "summary": "Kimi K3 vs Claude Fable 5.1 不是奖杯局。对照 $3/$15 与 $10/$50、相对 Fable 5 的 $0.25 缓存读取，以及多数人该先试 Opus 5。",
+      "title": "Kimi K3 vs Claude Fable 5.1：价卡没降，多数人先试 Opus 5"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/55-kimi-k3-vs-glm-5-3-flash",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-09-08",
+      "summary": "Kimi K3 vs GLM-5.3-Flash 不是奖杯局。对照 $3/$15 与 $0.15/$0.50 标价、MIT 与 kimi-k3，以及谁该继续用更小的开源模型。",
+      "title": "Kimi K3 vs GLM-5.3-Flash：按标价预算，别把促销当长期价"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/56-kimi-k3-vs-deepseek-v4-flash-0731",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-09-08",
+      "summary": "Kimi K3 vs DeepSeek-V4-Flash-0731 不是奖杯局。对照 $3/$15 与官方高峰 $0.44/$1.32（不是 $0.14/$0.28）、MIT 与 kimi-k3，以及谁该继续留 0731。",
+      "title": "Kimi K3 vs DeepSeek-V4-Flash-0731：按高峰价预算，别把第三方价当官方"
+    }
+  ]
+}

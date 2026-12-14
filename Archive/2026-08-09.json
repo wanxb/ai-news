@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-09",
+  "items": [
+    {
+      "url": "https://x.ai/news/grok-imagine-image-2",
+      "source": "xAI (Grok)",
+      "date": "2026-08-09",
+      "summary": "Precise image generation and editing, built for real creative work.",
+      "title": "Aug 7, 2026Imagine Image 2.0Aug 7, 2026Imagine Image 2.0Precise image generation and editing, built for real creative work.Read More"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/48-kimi-k3-github-copilot",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-08-08",
+      "summary": "GitHub 把 Kimi K3 放进了 Copilot 模型列表。本文讲清如何启用、provider 定价到底怎么算，以及 K3 与 K2.7 Code、Claude、Kimi Code 怎么分流。",
+      "title": "GitHub Copilot 已上 Kimi K3：怎么开、怎么计费、什么时候该选它"
+    }
+  ]
+}

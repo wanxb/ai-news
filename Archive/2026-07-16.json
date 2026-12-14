@@ -1,0 +1,124 @@
+{
+  "date": "2026-07-16",
+  "items": [
+    {
+      "url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
+      "source": "OpenAI",
+      "date": "2026-07-16",
+      "summary": "Learn how OpenAI is making ChatGPT safer for teens with age-appropriate protections, learning tools, parental controls, and expert partnerships.",
+      "title": "Why teens deserve access to safe AI"
+    },
+    {
+      "url": "https://openai.com/index/cars24",
+      "source": "OpenAI",
+      "date": "2026-07-16",
+      "summary": "Cars24 uses OpenAI-powered voice and chat agents to handle 1M+ monthly conversation minutes, recover 12% of lost leads, and bring agentic workflows to teams across the company.",
+      "title": "How Cars24 scales conversations and builds faster with OpenAI"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/connected-apps/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-16",
+      "summary": "Connected apps rendering",
+      "title": "Connect more of your apps to Search"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/workspace/gemini-omni-personal-avatars/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-16",
+      "summary": "Text \"Gemini Omni and Personal Avatars in Google Vids\" surrounded by various images",
+      "title": "Create, edit and star in videos with two Google Vids updates"
+    },
+    {
+      "url": "https://deepmind.google/blog/our-approach-to-bioresilience/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-16",
+      "summary": "Google DeepMind and Isomorphic Labs are sharing our joint approach to bioresilience and AI models.",
+      "title": "Our approach to bioresilience"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nemotron-3-embed-wins-rteb",
+      "source": "Hugging Face",
+      "date": "2026-07-16",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "NVIDIA Nemotron 3 Embed Ranks #1 Overall on RTEB, Advancing Agentic Retrieval"
+    },
+    {
+      "url": "https://huggingface.co/blog/Dharma-AI/newer-models-same-advantages",
+      "source": "Hugging Face",
+      "date": "2026-07-16",
+      "summary": "A Blog post by Dharma-AI on Hugging Face",
+      "title": "Newer Models, Same Advantage"
+    },
+    {
+      "url": "https://huggingface.co/blog/security-incident-july-2026",
+      "source": "Hugging Face",
+      "date": "2026-07-16",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Security incident disclosure — July 2026"
+    },
+    {
+      "url": "https://x.ai/news/grok-automations",
+      "source": "xAI (Grok)",
+      "date": "2026-07-16",
+      "summary": "Describe a job once and Grok runs it on a schedule or when an email arrives, then reports back.",
+      "title": "Jul 16, 2026Automations in Grok"
+    },
+    {
+      "url": "https://platform.minimax.io/docs/guides/music-generation",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-07-16",
+      "summary": "Use the prompt parameter to define the music's style, mood, and scenario, and the lyrics parameter to provide the vocal content. This feature is ideal for quickly generating unique theme songs for…",
+      "title": "MiniMax Music 3.0"
+    },
+    {
+      "url": "https://platform.minimax.io/docs/guides/music-generation",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-07-16",
+      "summary": "Use the prompt parameter to define the music's style, mood, and scenario, and the lyrics parameter to provide the vocal content. This feature is ideal for quickly generating unique theme songs for…",
+      "title": "MiniMax Music 3.0NEW"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/28-kimi-k3-eve-what-we-know",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-16",
+      "summary": "Kimi K3 尚未正式发布。以下是关于月之暗面下一代旗舰模型的事实与传闻简报：已确认的信号、7月15日的宣传泄露、2.5T参数/1M上下文长度的说法、Kivine竞技场上的讨论，以及真实模型卡的核对清单。",
+      "title": "Kimi K3 发布前夕：我们真正知道什么（以及哪些仍是泄露噪音）"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/28-kimi-k3-eve-what-we-know",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-16",
+      "summary": "Kimi K3 尚未正式发布。以下是关于月之暗面下一代旗舰模型的事实与传闻简报：已确认的信号、7月15日的宣传泄露、2.5T参数/1M上下文长度的说法、Kivine竞技场上的讨论，以及真实模型卡的核对清单。",
+      "title": "阅读全文:Kimi K3 发布前夕：我们真正知道什么（以及哪些仍是泄露噪音）"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/29-kimi-which-model-k26-k27-k3",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-16",
+      "summary": "刷到满屏 K3 预热先别慌。今天能落地的选择很简单：长跑 Agent 用 K2.6，正经写代码用 K2.7 Code，K3 等月之暗面放出正式文档再上。",
+      "title": "Kimi 选哪个：K2.6、K2.7 Code 还是 K3？现在该用什么"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/29-kimi-which-model-k26-k27-k3",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-16",
+      "summary": "刷到满屏 K3 预热先别慌。今天能落地的选择很简单：长跑 Agent 用 K2.6，正经写代码用 K2.7 Code，K3 等月之暗面放出正式文档再上。",
+      "title": "阅读全文:Kimi 选哪个：K2.6、K2.7 Code 还是 K3？现在该用什么"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/30-kimi-k3-release",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-16",
+      "summary": "Kimi K3 模型已正式上线。解读 2.8T 参数、1M 上下文、官方定价与 kimi-k3 API，以及何时该从 K2.6 / K2.7 Code 切换到 Kimi K3。",
+      "title": "Kimi K3 正式发布：参数、价格、API 与选型指南"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/30-kimi-k3-release",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-16",
+      "summary": "Kimi K3 模型已正式上线。解读 2.8T 参数、1M 上下文、官方定价与 kimi-k3 API，以及何时该从 K2.6 / K2.7 Code 切换到 Kimi K3。",
+      "title": "阅读全文:Kimi K3 正式发布：参数、价格、API 与选型指南"
+    }
+  ]
+}

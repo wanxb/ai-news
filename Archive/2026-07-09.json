@@ -1,0 +1,54 @@
+{
+  "date": "2026-07-09",
+  "items": [
+    {
+      "url": "https://openai.com/index/government-national-security-partnerships",
+      "source": "OpenAI",
+      "date": "2026-07-08",
+      "summary": "Learn how OpenAI approaches government and national security partnerships, with principles for responsible AI use, democratic accountability, and public safety.",
+      "title": "Our approach to government and national security partnerships"
+    },
+    {
+      "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
+      "source": "OpenAI",
+      "date": "2026-07-08",
+      "summary": "A new analysis from OpenAI reveals issues in SWE-Bench Pro, a popular coding benchmark, raising concerns about reliability and accuracy in evaluating AI models.",
+      "title": "Separating signal from noise in coding evaluations"
+    },
+    {
+      "url": "https://openai.com/index/k-12-educators-practical-skills",
+      "source": "OpenAI",
+      "date": "2026-07-08",
+      "summary": "OpenAI Academy and the Walton Family Foundation are bringing hands-on AI Skills Jams to help K–12 educators build practical AI skills for the classroom.",
+      "title": "Helping K–12 educators build practical AI skills"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live",
+      "source": "OpenAI",
+      "date": "2026-07-08",
+      "summary": "A new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.",
+      "title": "Introducing GPT-Live"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/open-data-for-agents",
+      "source": "Hugging Face",
+      "date": "2026-07-08",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "Data for Agents"
+    },
+    {
+      "url": "https://huggingface.co/blog/native-speed-vllm-transformers-backend",
+      "source": "Hugging Face",
+      "date": "2026-07-08",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Native-speed vLLM transformers modeling backend"
+    },
+    {
+      "url": "https://x.ai/news/grok-4-5",
+      "source": "xAI (Grok)",
+      "date": "2026-07-09",
+      "summary": "Grok 4.5 is SpaceXAI's smartest model built for coding, agentic tasks, and knowledge work.",
+      "title": "Grok 4.5Jul 8, 2026Introducing Grok 4.5Jul 8, 2026Introducing Grok 4.5Grok 4.5 is SpaceXAI's smartest model built for coding, agentic tasks, and knowledge work.Read More"
+    }
+  ]
+}

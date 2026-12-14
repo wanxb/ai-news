@@ -1,0 +1,12 @@
+{
+  "date": "2026-08-03",
+  "items": [
+    {
+      "url": "https://kimi-k2.org/zh/blog/43-kimi-code-with-k3-setup",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-08-02",
+      "summary": "Kimi Code 里已能选 K3。本文讲清 CLI 安装、K3 与 K2.7 Code 怎么分流，以及 token 账单怎么避坑——非官方文档，独立观察。",
+      "title": "Kimi Code 接 K3：CLI 怎么装、模型怎么选、何时别急着弃 K2.7"
+    }
+  ]
+}

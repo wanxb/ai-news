@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-27",
+  "items": [
+    {
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "Hugging Face",
+      "date": "2026-11-26",
+      "summary": "A Blog post by ggml-org on Hugging Face",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "source": "Hugging Face",
+      "date": "2026-11-26",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference"
+    },
+    {
+      "url": "https://huggingface.co/blog/training-swarms",
+      "source": "Hugging Face",
+      "date": "2026-11-26",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
+    },
+    {
+      "url": "https://docs.bigmodel.cn/cn/terms/account-service",
+      "source": "智谱 AI (GLM)",
+      "date": "2026-11-27",
+      "summary": "Z.AI 账号服务须知",
+      "title": "Z.AI 账号服务须知"
+    }
+  ]
+}

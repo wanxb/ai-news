@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-11",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "source": "Anthropic",
+      "date": "2026-11-10",
+      "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "title": "Anthropic launches roadshow for proposed initial public offering"
+    },
+    {
+      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+      "source": "OpenAI",
+      "date": "2026-11-10",
+      "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
+      "title": "Helping caregivers use AI in everyday life"
+    },
+    {
+      "url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "source": "OpenAI",
+      "date": "2026-11-10",
+      "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
+      "title": "Introducing Businesses in ChatGPT"
+    },
+    {
+      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+      "source": "OpenAI",
+      "date": "2026-11-10",
+      "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
+      "title": "Closing the AI guidance gap in education"
+    },
+    {
+      "url": "https://openai.com/index/ai-effect-on-freelance-work",
+      "source": "OpenAI",
+      "date": "2026-11-10",
+      "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
+      "title": "Work at the Frontier: AI’s effect on freelance work"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-11",
+      "summary": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
+      "title": "Gemini Intelligence: New features, on more devices"
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-11",
+      "summary": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers.",
+      "title": "Gemini 4 Carbon is now available"
+    },
+    {
+      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-10",
+      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-10",
+      "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+      "title": "Google Cloud launches Gemini for healthcare."
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-10",
+      "summary": "AlphaProof Code agents wrote three  million lines of proofs in Lean to verify Signal’s core encryption.",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth"
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-10",
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity"
+    },
+    {
+      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+      "source": "Hugging Face",
+      "date": "2026-11-10",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Pay for Hugging Face Hub with your Google Cloud Account"
+    },
+    {
+      "url": "https://huggingface.co/blog/decision",
+      "source": "Hugging Face",
+      "date": "2026-11-10",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Decision Models in Hugging Face"
+    },
+    {
+      "url": "https://www.minimax.io/blog/minimax-h3-image",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-11-11",
+      "summary": "Today, we're releasing MiniMax H3-Image, an open-weight image generation model built on H3. It supports text-to-image generation, reference-based generation, and image editing.",
+      "title": "MiniMax H3 Image"
+    },
+    {
+      "url": "https://www.volcengine.com/developer-tools/agent-toolkit",
+      "source": "字节跳动 (豆包)",
+      "date": "2026-11-11",
+      "summary": "为你的 Agent 加载火山引擎官方工具包，通过 Plugins、Skills、CLI 与 MCP 获取最新官方知识，完成模型接入、Managed Agents 创建管理、应用部署、故障排查与费用分析。",
+      "title": "让你的 Agent 善用火山引擎"
+    }
+  ]
+}

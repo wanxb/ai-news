@@ -1,0 +1,40 @@
+{
+  "date": "2026-07-24",
+  "items": [
+    {
+      "url": "https://openai.com/index/health-in-chatgpt",
+      "source": "OpenAI",
+      "date": "2026-07-23",
+      "summary": "Health in ChatGPT now lets eligible U.S. users securely connect medical records and Apple Health to get more personalized insights and better understand their health.",
+      "title": "Launching Health in ChatGPT"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/research/understanding-the-ai-economy/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-23",
+      "summary": "\"AI & Economy Atlas\" with Google logo, all over a green grid background",
+      "title": "Understanding the AI economy"
+    },
+    {
+      "url": "https://huggingface.co/blog/nunchaku-diffusers",
+      "source": "Hugging Face",
+      "date": "2026-07-23",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Bringing Nunchaku 4-bit Diffusion Inference to Diffusers"
+    },
+    {
+      "url": "https://x.ai/news/workflows",
+      "source": "xAI (Grok)",
+      "date": "2026-07-24",
+      "summary": "Grok Build can now write and run workflows: orchestration scripts that fan a task out across hundreds of parallel agents, verify the results, and report back in one background run.",
+      "title": "Jul 23, 2026Workflows in Grok Build"
+    },
+    {
+      "url": "https://x.ai/news/grok-4-5-everywhere",
+      "source": "xAI (Grok)",
+      "date": "2026-07-24",
+      "summary": "Grok 4.5, our most intelligent model yet, is now on grok.com, X, iOS, and Android.",
+      "title": "Jul 22, 2026Bringing Grok 4.5 to iOS, Android, Web, and X"
+    }
+  ]
+}

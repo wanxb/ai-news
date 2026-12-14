@@ -1,0 +1,68 @@
+{
+  "date": "2026-09-22",
+  "items": [
+    {
+      "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
+      "source": "OpenAI",
+      "date": "2026-09-21",
+      "summary": "OpenAI is working with an independent Advisory Group on Mathematics and Artificial Intelligence to guide the review and communication of emerging AI results.",
+      "title": "Advisory Group on Mathematics and Artificial Intelligence"
+    },
+    {
+      "url": "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra",
+      "source": "OpenAI",
+      "date": "2026-09-21",
+      "summary": "With GPT-6 Astra, Higgsfield AI makes video ad creation easier for small businesses and brings new creative tools to market faster.",
+      "title": "Higgsfield AI ships new video features in a day with GPT-6 Astra"
+    },
+    {
+      "url": "https://openai.com/index/building-standards-next-phase-ai",
+      "source": "OpenAI",
+      "date": "2026-09-21",
+      "summary": "OpenAI outlines a path to shared global AI standards, calling for coordinated evaluation, reporting, and governance to improve safety.",
+      "title": "Building standards for the next phase of AI"
+    },
+    {
+      "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
+      "source": "OpenAI",
+      "date": "2026-09-21",
+      "summary": "Explore new OpenAI Academy learning paths for employees, developers, leaders, educators, and students to build and demonstrate practical AI skills.",
+      "title": "Expanding OpenAI Academy with new learning paths"
+    },
+    {
+      "url": "https://openai.com/index/v7",
+      "source": "OpenAI",
+      "date": "2026-09-21",
+      "summary": "Using GPT-5.6, V7 turns scattered company files into context agents can use to complete complex, source-linked work.",
+      "title": "How V7 gives AI agents institutional memory"
+    },
+    {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/pruning-llms-like-a-physicist-block-removal-as-an",
+      "source": "Hugging Face",
+      "date": "2026-09-21",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
+      "title": "Pruning LLMs Like a Physicist: Block Removal as an Ising Optimization Problem"
+    },
+    {
+      "url": "https://huggingface.co/blog/tokenizers-v1",
+      "source": "Hugging Face",
+      "date": "2026-09-21",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "tokenizers v1: encode, decode and scaling, measured"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/ai-security-agent-stack/",
+      "source": "NVIDIA",
+      "date": "2026-09-21",
+      "summary": "AI security is an engineering problem. That means defined security requirements, enforceable controls, named owners and evidence that protections work.  As AI becomes more capable, the industry must…",
+      "title": "AI Security Is an Engineering Problem — How to Solve It at Every Layer of the Agent Stack"
+    },
+    {
+      "url": "https://x.ai/news/grok-4-7",
+      "source": "xAI (Grok)",
+      "date": "2026-09-21",
+      "summary": "SpaceXAI's most powerful model for coding and knowledge work. Twice as fast, at half the price of comparable models.",
+      "title": "Grok 4.7Sep 21, 2026IntroducingGrok 4.7SpaceXAI's most powerful model for coding and knowledge work. Twice as fast, at half the price of comparable models.Read More"
+    }
+  ]
+}

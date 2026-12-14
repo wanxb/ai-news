@@ -1,0 +1,92 @@
+{
+  "date": "2026-08-20",
+  "items": [
+    {
+      "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+      "source": "OpenAI",
+      "date": "2026-08-20",
+      "summary": "OpenAI reaffirms Zero Data Retention for eligible API customers and previews Private Safety Processing for advanced AI safety without compromising data privacy.",
+      "title": "Offering Zero Data Retention for frontier models"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2090165328290701800",
+      "source": "OpenAI",
+      "date": "2026-08-20",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We will continue to offer Zero Data Retention for frontier models. As AI takes on longer, more autonomous work and delivers greater value to businesses, safety systems also need to identify risks across related interactions. To help address those risks, we're previewing https://t.co/PTEVBS4p3Q"
+    },
+    {
+      "url": "https://openai.com/index/replit",
+      "source": "OpenAI",
+      "date": "2026-08-19",
+      "summary": "Replit introduces Free Mode, powered by GPT-5.6 Luna, so anyone can turn ideas into working software without worrying about token costs.",
+      "title": "Replit expands access to software creation with GPT-5.6 Luna"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-ads-expands-across-europe",
+      "source": "OpenAI",
+      "date": "2026-08-19",
+      "summary": "ChatGPT Ads is expanding to 31 European markets. Learn how advertisers can reach people as they explore, compare options, and make decisions.",
+      "title": "ChatGPT Ads expands across Europe"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/back-to-school-study-tools/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-20",
+      "summary": "an illustrated image with icons and phrasing like \"Add Notebook\" and \"Ask Google\"",
+      "title": "5 new ways to level up your learning with Search"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2090165248196252003",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-20",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Back-to-school season is here and starting today, eligible college students can get a full year of Gemini on us: - US students: 1 year of Google AI Pro at no cost - 140+ countries: 1 year of Google AI Plus at no cost Here’s what’s new for students 👇"
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/qad",
+      "source": "Hugging Face",
+      "date": "2026-08-19",
+      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "title": "LFM2.5 Q4\\_0 Checkpoints from Quantization-Aware Distillation"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2090193774643446117",
+      "source": "NVIDIA",
+      "date": "2026-08-20",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "NVIDIA cuOpt is the fastest open source solver on Hans Mittelmann benchmarks across three optimization problem classes. https://t.co/xqO7bY6gyh"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2090113635683340622",
+      "source": "NVIDIA",
+      "date": "2026-08-20",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "We benchmarked 300+ NVIDIA verified skills to see how much they actually help agents on real tasks. Same task, same model, same setup. The only difference was whether the agent had the skill. Across the benchmarks, skills improved correctness by 41 points, effectiveness by 39, https://t.co/gsG5OSYOLN"
+    },
+    {
+      "url": "https://x.com/xai/status/2090096322858660260",
+      "source": "xAI (Grok)",
+      "date": "2026-08-19",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "Grok 4.6 is live on Amazon Bedrock https://t.co/GCyTOsc7l1 https://t.co/HBr70kO0ia"
+    },
+    {
+      "url": "https://x.ai/news/grok-4-6-amazon-bedrock",
+      "source": "xAI (Grok)",
+      "date": "2026-08-20",
+      "summary": "Grok 4.6 is now available via Amazon Bedrock.",
+      "title": "Aug 19, 2026Grok 4.6 on Amazon Bedrock"
+    }
+  ]
+}

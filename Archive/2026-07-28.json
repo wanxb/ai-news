@@ -1,0 +1,75 @@
+{
+  "date": "2026-07-28",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/position-open-weights-models",
+      "source": "Anthropic",
+      "date": "2026-07-28",
+      "summary": "Anthropic CEO Dario Amodei on open-weights models",
+      "title": "Jul 27, 2026AnnouncementsOur position on open-weights models"
+    },
+    {
+      "url": "https://www.anthropic.com/news/cognizant-anthropic",
+      "source": "Anthropic",
+      "date": "2026-07-28",
+      "summary": "Cognizant embeds Claude across its platforms, with 30,000+ associates trained, and becomes a Global Premier Partner in the Claude Partner Network.",
+      "title": "Jul 27, 2026AnnouncementsCognizant and Anthropic expand their partnership to bring Claude to enterprise clients"
+    },
+    {
+      "url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
+      "source": "OpenAI",
+      "date": "2026-07-27",
+      "summary": "New OpenAI research shows how AI is expanding what workers do, with ChatGPT users taking on tasks across roles and reshaping job boundaries.",
+      "title": "How AI is expanding what people do at work"
+    },
+    {
+      "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "source": "Meta AI",
+      "date": "2026-07-27",
+      "summary": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
+      "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/cosmos-h-dreams",
+      "source": "Hugging Face",
+      "date": "2026-07-27",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "NVIDIA Cosmos-H-Dreams: Bringing Real-Time Generative Simulation to Surgical Robotics"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/open-secure-ai-alliance/",
+      "source": "NVIDIA",
+      "date": "2026-07-27",
+      "summary": "Open source software is a critical pillar of the global economy. It underpins cloud computing, financial services, manufacturing, telecommunications, government and internet services by making…",
+      "title": "Industry Leaders Unite in Open Secure AI Alliance for AI Safety and Security"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/38-kimi-k3-self-host-vllm-day0",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-27",
+      "summary": "想自己跑 Kimi K3？先分清两件事：集群级 vLLM day-0 准备，和「游戏本一键 Ollama」——权重还在 Upcoming 时该怎么做。",
+      "title": "Kimi K3 首日自托管：vLLM 正经路径 vs Ollama 笔记本幻觉"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/38-kimi-k3-self-host-vllm-day0",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-27",
+      "summary": "想自己跑 Kimi K3？先分清两件事：集群级 vLLM day-0 准备，和「游戏本一键 Ollama」——权重还在 Upcoming 时该怎么做。",
+      "title": "阅读全文:Kimi K3 首日自托管：vLLM 正经路径 vs Ollama 笔记本幻觉"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/39-kimi-k3-weights-live",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-27",
+      "summary": "Kimi K3 开源权重已在 Hugging Face 上线（2026-07-27）。官方下载入口、2.8T/104B 规格、Kimi K3 License，以及该自托管还是继续用 API。",
+      "title": "Kimi K3 Hugging Face 下载：开源权重已上线"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/39-kimi-k3-weights-live",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-27",
+      "summary": "Kimi K3 开源权重已在 Hugging Face 上线（2026-07-27）。官方下载入口、2.8T/104B 规格、Kimi K3 License，以及该自托管还是继续用 API。",
+      "title": "阅读全文:Kimi K3 Hugging Face 下载：开源权重已上线"
+    }
+  ]
+}

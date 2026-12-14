@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic",
+      "date": "2026-12-10",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+    },
+    {
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "date": "2026-12-10",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "title": "Investing in San Francisco"
+    },
+    {
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "date": "2026-12-10",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "title": "Honoring human rights defenders"
+    },
+    {
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "date": "2026-12-10",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "title": "Additional privacy information for Australian users"
+    },
+    {
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "date": "2026-12-10",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "title": "Reconstructing molecular structures with AI"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-11",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "title": "New updates to SynthID Detector"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-11",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "title": "Playground is expanding to more countries and languages around the world."
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-11",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "title": "Search Live adds new visual responses for your voice conversations."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-11",
+      "summary": "A barn in a grass field",
+      "title": "Our work with the Farm Bureau to support U.S. farmers"
+    },
+    {
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-11",
+      "summary": "Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details.",
+      "title": "Accurate, robust transcription for real-world audio"
+    },
+    {
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-10",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
+    },
+    {
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "date": "2026-12-11",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "date": "2026-12-11",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "The Open Data Behind Nemotron Models"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "date": "2026-12-10",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "Training the next Olmo with Google Cloud TPUs"
+    },
+    {
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "date": "2026-12-10",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Phonon TTS now speaks 15 languages"
+    },
+    {
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "date": "2026-12-10",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Accelerating Color’s beta development with open models"
+    },
+    {
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "date": "2026-12-10",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
+    }
+  ]
+}

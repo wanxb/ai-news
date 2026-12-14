@@ -1,0 +1,55 @@
+{
+  "date": "2026-08-25",
+  "items": [
+    {
+      "url": "https://openai.com/index/gpt-5-6-in-kiro",
+      "source": "OpenAI",
+      "date": "2026-08-24",
+      "summary": "GPT‑5.6 is now available in Kiro, helping developers plan, build, review, and test software with better price-performance.",
+      "title": "Advancing price-performance for developers with GPT‑5.6 in Kiro"
+    },
+    {
+      "url": "https://x.com/MistralAI/status/2091964930715013224",
+      "source": "Mistral",
+      "date": "2026-08-25",
+      "summary": "",
+      "platform": "X",
+      "account": "@MistralAI",
+      "title": "Today, we’re announcing a strategic collaboration with @HUMAIN spanning AI infrastructure, advanced model development, and the deployment of AI solutions in Saudi Arabia and across the region. Together, we will work on localized frontier AI models, with initial areas of focus"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2091971982867022139",
+      "source": "NVIDIA",
+      "date": "2026-08-25",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Love seeing Nemotron 3.5 Lightning land in the top 4 open-weight models on @pinchbench with an 86.4% avg success rate on standardized @OpenClaw agent tests 🦞 And Nemotron 3 Ultra is still holding down the #1 spot. https://t.co/w1RGTYUPGI"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/vera-rubin-nvl72-efficiency-ai-agents/",
+      "source": "NVIDIA",
+      "date": "2026-08-24",
+      "summary": "According to OpenRouter data, agentic AI workloads consume 15x more tokens than a simple chat request. Why?  Consider what happens when an AI agent researches a company for an investment decision.…",
+      "title": "Up to 30x More Work Per Watt: NVIDIA Vera Rubin NVL72 Sets a New Efficiency Standard for AI Agents"
+    },
+    {
+      "url": "https://x.com/xai/status/2091987538999197752",
+      "source": "xAI (Grok)",
+      "date": "2026-08-25",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "Grok Voice Think Fast 2.0 is now #1 on the Artificial Analysis Speech-to-Speech Index. This index measures whether voice agents can reason over the speech it hears, resolve real customer issues, and correctly complete tasks using agent tools. https://t.co/KnZ9udioNa"
+    },
+    {
+      "url": "https://x.com/xai/status/2091957125941543034",
+      "source": "xAI (Grok)",
+      "date": "2026-08-25",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "Try Grok 4.6 in Hermes, now with a 50% discount through the @NousResearch portal Or, use your existing SuperGrok and X Premium+ paid subscription."
+    }
+  ]
+}

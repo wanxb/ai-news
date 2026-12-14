@@ -1,0 +1,26 @@
+{
+  "date": "2026-07-10",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/ust-claude",
+      "source": "Anthropic",
+      "date": "2026-07-10",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Jul 9, 2026Case StudyUST is bringing Claude to physical AI"
+    },
+    {
+      "url": "https://openai.com/index/deutsche-telekom",
+      "source": "OpenAI",
+      "date": "2026-07-10",
+      "summary": "How Deutsche Telekom is becoming an AI-native telco with OpenAI-transforming customer service, employee workflows, network operations, and the future of voice.",
+      "title": "How Deutsche Telekom is rewiring telecommunications with AI"
+    },
+    {
+      "url": "https://huggingface.co/blog/torch-attention-profile",
+      "source": "Hugging Face",
+      "date": "2026-07-10",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Profiling in PyTorch (Part 3): Attention is all you profile"
+    }
+  ]
+}

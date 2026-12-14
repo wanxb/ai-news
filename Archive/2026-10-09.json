@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-09",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+      "source": "Anthropic",
+      "date": "2026-10-09",
+      "summary": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
+      "title": "Oct 8, 2026Announcements2026 Usage Policy update"
+    },
+    {
+      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
+      "source": "Anthropic",
+      "date": "2026-10-08",
+      "summary": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
+      "title": "Oct 8, 2026AnnouncementsBuilding on our commitment to American scientific discovery"
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "source": "Anthropic",
+      "date": "2026-10-08",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Oct 8, 2026AnnouncementsIntroducing the Anthropic Cyber Mission"
+    },
+    {
+      "url": "https://openai.com/index/oracle",
+      "source": "OpenAI",
+      "date": "2026-10-09",
+      "summary": "Across recruiting, engineering, and operations, Oracle turns specialist knowledge into fast, repeatable workflows with ChatGPT Work and Codex.",
+      "title": "How Oracle turns days of work into minutes with ChatGPT and Codex"
+    },
+    {
+      "url": "https://openai.com/index/pollo-ai",
+      "source": "OpenAI",
+      "date": "2026-10-08",
+      "summary": "With GPT-5.6, GPT-6 Astra, and GPT‑Image‑2.5, Pollo AI helps creators turn bold ideas into detailed images and cinematic video ads.",
+      "title": "Pollo AI turns creative ideas into campaigns with OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/legalon-halves-codex-costs",
+      "source": "OpenAI",
+      "date": "2026-10-08",
+      "summary": "LegalOn cut estimated daily Codex costs by 65% while maintaining development speed. It matched Astra, Sol, and Luna to tasks and managed budgets strategically.",
+      "title": "LegalOn halves Codex costs while maintaining development speed"
+    },
+    {
+      "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+      "source": "OpenAI",
+      "date": "2026-10-08",
+      "summary": "OpenAI disrupted two AI-enabled influence operations that used false-front journalists and a think tank to spread geopolitical messaging.",
+      "title": "Disrupting AI-enabled “false front” operations"
+    },
+    {
+      "url": "https://huggingface.co/blog/building-with-ml-intern",
+      "source": "Hugging Face",
+      "date": "2026-10-08",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "The model that didn't exist, so you made it yourself"
+    }
+  ]
+}

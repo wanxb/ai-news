@@ -1,0 +1,789 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "url": "http://blogs.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-08",
+      "summary": "Dec 8, 2026|Brad Smith - President & Vice Chair",
+      "title": "Official Microsoft Blog"
+    },
+    {
+      "url": "https://news.microsoft.com/microsoft-signal/magazine/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "An inside look at how technology is changing our world",
+      "title": "Signal magazine"
+    },
+    {
+      "url": "https://news.microsoft.com/ai-in-action/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Get the scoop on how leading companies around the world are embracing Microsoft AI capabilities to reinvent customer engagement, enrich employee experiences, reshape business processes, and bend the…",
+      "title": "AI in Action"
+    },
+    {
+      "url": "https://commandline.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Founded in 2026, Command Line is a technical blog from Microsoft where we share how we build and what we learn—from both our wins and failures",
+      "title": "Command Line"
+    },
+    {
+      "url": "https://blogs.microsoft.com/on-the-issues/",
+      "source": "Microsoft",
+      "date": "2026-12-08",
+      "summary": "News and perspectives on legal, public policy and citizenship topics",
+      "title": "Microsoft On The Issues"
+    },
+    {
+      "url": "https://news.microsoft.com/source/canada/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "This post is also available in: Français (French)",
+      "title": "Canada"
+    },
+    {
+      "url": "https://news.microsoft.com/europe/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "This post is also available in: Dansk (Danish) العربية (Arabic) Polski (Polish) Français (French) Italiano (Italian) Suomi (Finnish) Deutsch (German) Español (Spanish) Norsk bokmål (Norwegian Bokmål)…",
+      "title": "Europe, Middle East and Africa"
+    },
+    {
+      "url": "https://news.microsoft.com/es-xl/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Este contenido también está disponible en: Português (Portugués, Brasil) English (Inglés)",
+      "title": "Latin America"
+    },
+    {
+      "url": "https://news.microsoft.com/codeofus",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "We're activating the same ingenuity, intention, and experience behind our most groundbreaking technological innovations to develop solutions to the diversity and inclusion challenges in our workplace…",
+      "title": "The Code of Us"
+    },
+    {
+      "url": "https://news.microsoft.com/signal/",
+      "source": "Microsoft",
+      "date": "2026-08-14",
+      "summary": "Find out what’s new and what’s next for AI and tech — directly from Microsoft.",
+      "title": "What's new"
+    },
+    {
+      "url": "https://news.microsoft.com/source/topics/innovation/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "At Microsoft, we strive for meaningful innovation with research, products and services that both improve people’s lives on a daily basis and have the potential to change the world.",
+      "title": "Innovation"
+    },
+    {
+      "url": "https://news.microsoft.com/source/topics/digital-transformation/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Microsoft customers and partners are using technology in innovative, disruptive and transformative ways. These are their stories.",
+      "title": "Digital Transformation"
+    },
+    {
+      "url": "https://news.microsoft.com/source/topics/sustainability/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Microsoft is accelerating progress toward a more sustainable future by working to reduce our environmental footprint, helping our customers build sustainable solutions and advocating for policies…",
+      "title": "Sustainability"
+    },
+    {
+      "url": "https://news.microsoft.com/source/topics/security/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Meet the people and organizations thriving with Microsoft’s security innovations — stories of resilience, trust and protection powered by Microsoft’s Secure Future Initiative and commitment to…",
+      "title": "Security"
+    },
+    {
+      "url": "https://news.microsoft.com/source/topics/work-life/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Learn how we’re helping people stay connected, engaged and productive — at work, at school, at home and at play.",
+      "title": "Work & Life"
+    },
+    {
+      "url": "https://news.microsoft.com/source/topics/diversity-inclusion/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "At Microsoft, we aim to leverage our global influence to drive positive change within our company, as well as in the communities where we live and work.",
+      "title": "Diversity & Inclusion"
+    },
+    {
+      "url": "https://unlocked.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Stories from the heart and soul of innovation.",
+      "title": "Unlocked"
+    },
+    {
+      "url": "https://www.microsoft.com/microsoft-365",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Microsoft 365 (formerly Office 365) subscriptions offer a suite of productivity tools and cloud services with world-class security and powerful AI. Try for free.",
+      "title": "Microsoft 365"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Azure"
+    },
+    {
+      "url": "https://copilot.com/?fromcode=cmmuaql67jy",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Microsoft Copilot is AI built to help you get things done. Create, brainstorm, learn, and solve problems with AI chat that works across your day.",
+      "title": "Copilot"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/windows/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Power your possibilities with Windows PCs for work, creativity, gaming, and AI. Explore powerful features, built-in security, and more ways to do what you love.",
+      "title": "Windows"
+    },
+    {
+      "url": "https://www.microsoft.com/surface",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore Microsoft Surface—premium Windows laptops, computers, and 2-in-1 tablet PCs designed for performance, flexibility, portability, and everyday productivity.",
+      "title": "Surface"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/sale?icid=DSM_TopNavDeals",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Deals"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/business",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Small Business"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Microsoft Support is here to help you with Microsoft products. Find how-to articles, videos, and training for Microsoft Copilot, Microsoft 365, Windows 11, Surface, and more.",
+      "title": "Support"
+    },
+    {
+      "url": "https://apps.microsoft.com/home",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore the Microsoft Store for apps and games on Windows. Enjoy exclusive deals, new releases, and your favorite content all in one place.",
+      "title": "Windows Apps"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Manage your email and calendar for free with Microsoft Outlook. Get AI-powered writing, replies, and inbox triage from Copilot in Microsoft 365.",
+      "title": "Outlook"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Store, share, and back up files and photos with Microsoft OneDrive. Get free, secure online cloud storage, file sharing, and AI-powered summaries with Copilot in Microsoft 365.",
+      "title": "OneDrive"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Meet, chat, and collaborate for free with Microsoft Teams video conferencing software. Get AI-powered meeting notes and action items from Copilot in Microsoft 365.",
+      "title": "Microsoft Teams"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Get your digital notebook needs covered with tools in OneNote that strengthen organization and simplify collaboration.",
+      "title": "OneNote"
+    },
+    {
+      "url": "https://www.microsoft.com/edge",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "On Microsoft Edge, what starts here, gets done here. Learn more about built-in Edge features and capabilities that help you achieve more.",
+      "title": "Microsoft Edge"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/office/moving-from-skype-to-microsoft-teams-free-3c0caa26-d9db-4179-bcb3-930ae2c87570?icid=DSM_All_Skype",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Get started with Microsoft Teams for personal use. Explore your options, find out what’s new, browse help topics, and more.",
+      "title": "Moving from Skype to Teams"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/pc?icid=CNavDevicesPC",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Computers"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/xbox?icid=DSM_All_ShopXbox",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Shop XBOX"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/accessories?icid=CNavDevicesAccessories",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Accessories"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/virtualreality?icid=CNavVirtualReality",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "VR & mixed reality"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/certified-refurbished-products",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Certified Refurbished"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/microsoft-trade-in",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Trade-in for cash"
+    },
+    {
+      "url": "https://www.xbox.com/en-us/games/store/xbox-game-pass-ultimate/cfq7ttc0khs0?icid=DSM_All_XboxGamePassUltimate",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "New games on day one. 300+ console and PC games. Stream and play anywhere.* Get all benefits. Earn even more exclusive rewards.",
+      "title": "XBOX Game Pass Ultimate"
+    },
+    {
+      "url": "https://www.xbox.com/en-us/games/store/pc-game-pass/cfq7ttc0kgq8?icid=CNavAllPCGamePass",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "PC Game Pass is designed for PC players. Play Call of Duty: Black Ops 7, High on Life 2, and more on day one. Enjoy titles from EA Play. Try out franchises you’re curious about. Get discounts on the…",
+      "title": "PC Game Pass"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/xboxgames?icid=DSM_All_XboxGames",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "XBOX games"
+    },
+    {
+      "url": "https://apps.microsoft.com/games",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore the ultimate collection of Xbox and PC games. Play, buy, and enjoy new releases, and sale deals on the Microsoft Store.",
+      "title": "PC games"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/ai?icid=DSM_All_AI",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore Microsoft AI solutions, responsible AI, and AI tools for business. Get clear guidance, pathways, and insights to confidently adopt AI with Microsoft AI.",
+      "title": "Microsoft AI"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore Microsoft Security for AI and agentic security across SecOps, identity, data, cloud, and endpoint protection.",
+      "title": "Microsoft Security"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/dynamics-365",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Enter the era of agentic business with Dynamics 365—CRM and ERP business applications that connect your teams, processes, and data.",
+      "title": "Dynamics 365"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/microsoft-365/business",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore Microsoft 365 business suites. Manage daily tasks, build your brand, and scale securely with AI tools and apps like Excel, Outlook, and SharePoint.",
+      "title": "Microsoft 365 for business"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/power-platform",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Improve enterprise workflow automation with low-code development tools in Power Platform—Power Apps, Power Automate, Power Pages, and Microsoft Copilot Studio.",
+      "title": "Microsoft Power Platform"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/windows-365",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Empower hybrid work with Windows 365 Cloud PCs. Securely stream a personalized Windows experience to any device. Explore plans for business and enterprise.",
+      "title": "Windows 365"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/sovereignty?icid=DSM_More_Sovereignty",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Empower digital resilience and digital and operational sovereignty with trusted, comprehensive cloud solutions from Microsoft. Discover Microsoft Sovereign Cloud.",
+      "title": "Digital Sovereignty"
+    },
+    {
+      "url": "https://developer.microsoft.com/en-us/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Any platform. Any language. Our tools. Develop solutions, on your terms, using Microsoft products and services.",
+      "title": "Microsoft Developer"
+    },
+    {
+      "url": "https://learn.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Find official documentation, practical know-how, and expert guidance for builders working and troubleshooting in Microsoft products.",
+      "title": "Microsoft Learn"
+    },
+    {
+      "url": "https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_All_SupportAIMarketplace&ocid=cmm3atxvn98",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Support for AI marketplace apps"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Our community is a collaborative place to learn about our products and ask questions! Check out our most popular conversations!",
+      "title": "Microsoft Tech Community"
+    },
+    {
+      "url": "https://marketplace.microsoft.com?icid=DSM_All_Marketplace&ocid=cmm3atxvn98",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Accelerate your AI transformation with Microsoft Marketplace—your trusted source to find, try, and buy cloud solutions, AI apps, and agents to meet",
+      "title": "Microsoft Marketplace"
+    },
+    {
+      "url": "https://www.microsoft.com/software-development-companies?icid=DSM_All_SoftwareCompanies&ocid=cmm3atxvn98",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore Microsoft solutions and AI tools that help software development companies build on Azure, optimize apps, and scale with trusted support.",
+      "title": "Software companies"
+    },
+    {
+      "url": "https://visualstudio.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Visual Studio dev tools & services make app development easy for any developer, on any platform & language. Develop with our code editor or IDE anywhere for free.",
+      "title": "Visual Studio"
+    },
+    {
+      "url": "https://www.microsoft.com/rewards",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Earn points with Microsoft Rewards, redeemable for gift cards, bonus sweepstakes entries, and more.",
+      "title": "Microsoft Rewards"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/download",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Free downloads & security"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/education",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Discover Microsoft for Education solutions, including secure AI technology for education and software for schools, with free software options like Microsoft 365.",
+      "title": "Education"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/gift-cards?icid=DSM_All_GiftCards",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Gift cards"
+    },
+    {
+      "url": "https://www.microsoft.com/licensing/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore Microsoft Licensing for comprehensive resources on software and online services. Find licensing guides, terms, and support for all your needs.",
+      "title": "Licensing"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/sitemap",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Discover products and services Microsoft has to offer, including Windows, Microsoft 365, Xbox, Surface, and more—all in our sitemap.",
+      "title": "View Sitemap"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/author/cdemaria/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Microsoft Corporate Blogs"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2025/04/04/your-ai-companion/",
+      "source": "Microsoft",
+      "date": "2026-04-05",
+      "summary": "As I look back on the incredible impact that Microsoft has had over its now 50 years of relentless innovation, I’m inspired by the simplicity and power of Bill Gates’ bold ambition all those years…",
+      "title": "Your AI Companion"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2024/10/01/an-ai-companion-for-everyone/",
+      "source": "Microsoft",
+      "date": "2026-10-01",
+      "summary": "We’re living through a technological paradigm shift. In a few short years, our computers have learned to speak our languages, see what we see and hear what we hear. Yet technology for its own sake…",
+      "title": "An AI companion for everyone"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/author/jasonzander/",
+      "source": "Microsoft",
+      "date": "2026-09-10",
+      "summary": "Sep 10, 2024|Jason Zander - EVP, Strategic Missions and Technologies",
+      "title": "Jason Zander - EVP, Strategic Missions and Technologies"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2024/09/10/microsoft-announces-the-best-performing-logical-qubits-on-record-and-will-provide-priority-access-to-reliable-quantum-hardware-in-azure-quantum/",
+      "source": "Microsoft",
+      "date": "2026-09-10",
+      "summary": "At Microsoft, we’re ushering in a new era of computing on the path to unlocking scientific advantage and tackling some of the world’s most pressing challenges. This is why we’re building Azure…",
+      "title": "Microsoft announces the best performing logical qubits on record and will provide priority access to reliable quantum hardware in Azure Quantum"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/author/takeshinumoto/",
+      "source": "Microsoft",
+      "date": "2026-09-24",
+      "summary": "Sep 24, 2024|Takeshi Numoto - Executive Vice President and Chief Marketing Officer",
+      "title": "Takeshi Numoto - Executive Vice President and Chief Marketing Officer"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2024/08/13/unlocking-the-future-of-innovation-the-microsoft-ai-tour/",
+      "source": "Microsoft",
+      "date": "2026-08-14",
+      "summary": "Innovation isn’t just a buzzword — it’s the heartbeat of thought leadership and a catalyst for growth. And in the past year, no innovation has changed the business landscape quite like AI. At…",
+      "title": "Unlocking the future of innovation: The Microsoft AI Tour"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/author/mustafasuleyman/",
+      "source": "Microsoft",
+      "date": "2026-04-07",
+      "summary": "Apr 7, 2024|Mustafa Suleyman, EVP and CEO of Microsoft AI",
+      "title": "Mustafa Suleyman, EVP and CEO of Microsoft AI"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2024/04/07/announcing-new-microsoft-ai-hub-in-london/",
+      "source": "Microsoft",
+      "date": "2026-04-08",
+      "summary": "Microsoft recently announced the creation of Microsoft AI, a newly formed organization to help advance our consumer AI products and research, including Copilot. Building on that news, I’m thrilled to…",
+      "title": "Announcing new Microsoft AI Hub in London"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/author/judson-althoff/",
+      "source": "Microsoft",
+      "date": "2026-10-27",
+      "summary": "Oct 27, 2026|Judson Althoff - CEO, Microsoft Commercial Business",
+      "title": "Judson Althoff - CEO, Microsoft Commercial Business"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2024/01/29/embracing-ai-transformation-how-customers-and-partners-are-driving-pragmatic-innovation-to-achieve-business-outcomes-with-the-microsoft-cloud/",
+      "source": "Microsoft",
+      "date": "2026-01-29",
+      "summary": "This past year was one of technology’s most exciting with the emergence of generative AI, as leaders everywhere considered the possibilities it represented for their organizations. Many recognized…",
+      "title": "Embracing AI Transformation: How customers and partners are driving pragmatic innovation to achieve business outcomes with the Microsoft Cloud"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2023/10/23/innovating-with-responsibility-how-customers-and-partners-are-bridging-data-ai-and-trust-with-the-microsoft-cloud/",
+      "source": "Microsoft",
+      "date": "2026-10-23",
+      "summary": "For the past decade, we have been on a journey with our customers to help them achieve digital transformation, which is business transformation empowered by cloud technology. With increasing…",
+      "title": "Innovating with responsibility: How customers and partners are bridging data, AI and trust with the Microsoft Cloud"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2023/04/24/the-era-of-ai-how-the-microsoft-cloud-is-accelerating-ai-transformation-across-industries/",
+      "source": "Microsoft",
+      "date": "2026-04-24",
+      "summary": "This past quarter has put a spotlight on advancements in generative AI, and the possibilities of its application to deliver pragmatic business outcomes. For organizations around the world, there is…",
+      "title": "The era of AI: How the Microsoft Cloud is accelerating AI transformation across industries"
+    },
+    {
+      "url": "https://blogs.microsoft.com?feed=rss2",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Check us out on RSS"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Experience performance that keeps up with you with Surface Laptop 8th Edition. Get up to 80 TOPS NPU for sustained AI workloads with this portable laptop. Available in a 13, 13.8-inch or 15-inch LCD…",
+      "title": "Surface Laptop Ultra"
+    },
+    {
+      "url": "https://www.microsoft.com/surface/devices/surface-pro",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Surface Pro 12th Edition is the latest portable 2‑in‑1 with laptop performance, tablet flexibility, 5G options, and all‑day battery life for work, creativity, and more. Available in 12-inch and…",
+      "title": "Surface Pro"
+    },
+    {
+      "url": "https://www.microsoft.com/surface/devices/surface-laptop",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "The Surface Laptop 8th Edition delivers fast, sustained performance, all-day battery life, and a PixelSense touchscreen display in a thin, premium design. Available in a 13, 13.8 or 15-inch LCD…",
+      "title": "Surface Laptop"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box?icid=DSM_Footer_WhatsNew_SurfaceRTXSparkDevBox",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Build with the new Surface RTX Spark Dev Box for developers. Power local AI and agent development on a compact desktop PC designed to meet your coding and programming needs.",
+      "title": "Surface RTX Spark Dev Box"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/copilot?icid=DSM_Footer_WhatsNew_Copilot",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Microsoft Copilot knows your work, lives in the apps you already use, and brings you the leading AI models. Explore Copilot for individuals, business, and enterprise.",
+      "title": "Explore Copilot"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/microsoft-products-and-apps",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Uncover the power of Microsoft's products, apps, and devices designed to simplify your life and fuel your passions. Explore our comprehensive range and unlock new capabilities.",
+      "title": "Explore Microsoft products"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Learn more about Windows 11 apps that make work and everyday life a little bit better. Explore must-have apps for productivity, creativity, communication, and more.",
+      "title": "Windows 11 apps"
+    },
+    {
+      "url": "https://account.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Sign In with your Microsoft account. One account. One place to manage it all. Welcome to your account dashboard.",
+      "title": "Account profile"
+    },
+    {
+      "url": "https://go.microsoft.com/fwlink/?linkid=2139749",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Get help for the account you use with Microsoft. Find how to set up Microsoft account, protect it, and use it to manage your services and subscriptions.",
+      "title": "Microsoft Store support"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/returns",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Returns"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/order-tracking",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Order tracking"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/why-microsoft-store?icid=footer_why-msft-store?icid=DSM_Footer_MicrosoftStore_WhyBuy",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Why buy from Microsoft Store"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/payment-financing-options?icid=footer_financing_vcc",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Flexible Payments"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/education/devices/overview",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Example PDP 3 template page",
+      "title": "Devices for education"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/education/products/teams",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Teach, collaborate, and more with Microsoft Teams for Education. Learn how this video conferencing and communication app for schools can support in-person & remote students.",
+      "title": "Microsoft Teams for Education"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/education/products/microsoft-365",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Empower learning with Microsoft 365 for Education—an all-in-one education software suite including Office 365 tools for teachers, students, and classrooms.",
+      "title": "Microsoft 365 Education"
+    },
+    {
+      "url": "https://www.microsoft.com/education/how-to-buy",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore licensing options for new education devices and software from Microsoft Education. Provide the best school software, technology, and tools for your teachers and students.",
+      "title": "How to buy for your school"
+    },
+    {
+      "url": "https://education.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Microsoft Learn",
+      "title": "Educator training and development"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/store/b/education",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "",
+      "title": "Deals for students and parents"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/education/ai-in-education",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Explore AI tools in the classroom with Microsoft Education. See how you can use AI to personalize learning experiences, and empower students and educators alike with Microsoft 365 AI resources.",
+      "title": "AI for education"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/copilot?icid=DSM_Footer_Business_Copilot",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Microsoft Copilot knows your work, lives in the apps you already use, and brings you the leading AI models. Explore Copilot for individuals, business, and enterprise.",
+      "title": "Microsoft Copilot"
+    },
+    {
+      "url": "https://careers.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Do what you love. Create the future you want. Explore the career options that Microsoft has to offer Stage.",
+      "title": "Careers"
+    },
+    {
+      "url": "https://www.microsoft.com/about",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Our mission is to empower every person and every organization on the planet to achieve more. Learn more about Microsoft, our commitments, and values.",
+      "title": "About Microsoft"
+    },
+    {
+      "url": "https://news.microsoft.com/source/?icid=DSM_Footer_Company_CompanyNews",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "The latest news and stories about how technology is helping people around the world solve problems, innovate and do more each day.",
+      "title": "Company news"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Privacy at Microsoft",
+      "title": "Privacy at Microsoft"
+    },
+    {
+      "url": "https://www.microsoft.com/investor/default.aspx",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "VIEW ONLINE",
+      "title": "Investors"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/diversity/default?icid=DSM_Footer_Company_Diversity",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "In over 20 years of committed diversity and inclusion efforts, we’ve learned that diversity is not a finite goal; it is a journey that requires constant self-assessment and recommitment.",
+      "title": "Diversity and inclusion"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/accessibility",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "We embed accessibility into our design process to create better experiences for everyone. Explore accessible technology, training, and inclusive innovation.",
+      "title": "Accessibility"
+    },
+    {
+      "url": "http://www.microsoft.com/en-us/locale.aspx",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "View available products, services, news and support in your country and language",
+      "title": "English (United States)"
+    },
+    {
+      "url": "https://aka.ms/yourcaliforniaprivacychoices",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "The privacy dashboard",
+      "title": "Your Privacy Choices Opt-Out IconYour Privacy Choices"
+    },
+    {
+      "url": "https://go.microsoft.com/fwlink/?linkid=2259814",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "This notice supplements the Microsoft Privacy Statement and applies to personal data defined as “consumer health data” subject to the Washington State My Health My Data Act (MHMDA).",
+      "title": "Consumer Health Privacy"
+    },
+    {
+      "url": "https://support.microsoft.com/contactus",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Contact Microsoft Support. Find solutions to common problems, or get help from a support agent.",
+      "title": "Contact us"
+    },
+    {
+      "url": "https://go.microsoft.com/fwlink/?LinkId=521839",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Last Updated: November 2026",
+      "title": "Privacy"
+    },
+    {
+      "url": "https://go.microsoft.com/fwlink/?LinkID=530144",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Published:July 30, 2026",
+      "title": "Terms of use"
+    },
+    {
+      "url": "https://www.microsoft.com/trademarks",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "Follow these trademark and brand guidelines when referring to Microsoft trademarks and the names of Microsoft software, products, and services.",
+      "title": "Trademarks"
+    },
+    {
+      "url": "https://choice.microsoft.com/",
+      "source": "Microsoft",
+      "date": "2026-12-13",
+      "summary": "The privacy dashboard",
+      "title": "About our ads"
+    }
+  ]
+}

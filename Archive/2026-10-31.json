@@ -1,0 +1,82 @@
+{
+  "date": "2026-10-31",
+  "items": [
+    {
+      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+      "source": "OpenAI",
+      "date": "2026-10-30",
+      "summary": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
+      "title": "Making it easier for websites to express AI training preferences"
+    },
+    {
+      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+      "source": "OpenAI",
+      "date": "2026-10-30",
+      "summary": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.",
+      "title": "Community safety report and new protections for teens"
+    },
+    {
+      "url": "https://openai.com/index/fair-use-benefits-everyone",
+      "source": "OpenAI",
+      "date": "2026-10-30",
+      "summary": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
+      "title": "Fair use benefits everyone"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-31",
+      "summary": "Video showing the Project Suncatcher team explaining the project and reacting to the TPU-generated haiku",
+      "title": "We’ve received our first response from the Project Suncatcher prototype satellite."
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nemotron-halloween",
+      "source": "Hugging Face",
+      "date": "2026-10-31",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "nemotron-halloween"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA",
+      "date": "2026-10-30",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI…",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+    },
+    {
+      "url": "https://platform.minimax.io/console/home",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-10-31",
+      "summary": "Integrate Multi-modal AI into apps and products with ease and speed.",
+      "title": "API Platform"
+    },
+    {
+      "url": "https://agent.minimax.io/about",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-10-31",
+      "summary": "Download MiniMax Code for macOS and Windows. Connect local files, tools and your browser to write code, create presentations, analyze data and automate everyday work.",
+      "title": "MiniMax Code"
+    },
+    {
+      "url": "https://www.minimax.io/m-plan",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-10-31",
+      "summary": "Revamped M Plan 2x Tokens Frontier Models.",
+      "title": "M Plan"
+    },
+    {
+      "url": "https://www.minimax.io/blog",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-10-19",
+      "summary": "MiniMax research: AI technology articles, product updates, best practices, and industry insights.",
+      "title": "Research"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/updates.md",
+      "source": "DeepSeek",
+      "date": "2026-10-31",
+      "summary": "",
+      "title": "打开 Markdown"
+    }
+  ]
+}

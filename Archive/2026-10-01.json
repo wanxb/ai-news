@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-01",
+  "items": [
+    {
+      "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
+      "source": "OpenAI",
+      "date": "2026-09-30",
+      "summary": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
+      "title": "Disrupting a coordinated model-distillation campaign"
+    },
+    {
+      "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
+      "source": "OpenAI",
+      "date": "2026-09-30",
+      "summary": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
+      "title": "Helping small businesses put AI to work"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-science-ai-flu-forecasts/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-01",
+      "summary": "Google’s science AI model was the best at forecasting flu-related hospital admissions, the Centers for Disease Control announced.",
+      "title": "Google's AI ranks #1 for predicting flu hospitalizations."
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-01",
+      "summary": "Announcing Gemini 4 Argon, our frontier model for real-world coding, enterprise knowledge work, and cyber defense, rolling out soon.",
+      "title": "Gemini 4 Argon: our next era of frontier intelligence"
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-30",
+      "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+      "title": "Introducing SynthID Bio"
+    },
+    {
+      "url": "https://huggingface.co/blog/open-tts-leaderboard",
+      "source": "Hugging Face",
+      "date": "2026-09-30",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/",
+      "source": "NVIDIA",
+      "date": "2026-09-30",
+      "summary": "Building on nearly a decade of co-engineering, CoreWeave has built NVIDIA compute, networking and software into a cloud purpose-built for AI that’s still returning on investment across multiple…",
+      "title": "From Training to Production, NVIDIA and CoreWeave Close the Loop on Agentic AI"
+    }
+  ]
+}

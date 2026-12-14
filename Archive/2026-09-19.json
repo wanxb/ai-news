@@ -1,0 +1,33 @@
+{
+  "date": "2026-09-19",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
+      "source": "Anthropic",
+      "date": "2026-09-19",
+      "summary": "We’re partnering with Accenture on independent evaluation of frontier AI—part of our recent commitment to embed evaluators at Anthropic. Both we and Accenture expect to invest at least $1 billion to…",
+      "title": "Sep 18, 2026AnnouncementsPartnering with Accenture on embedded evaluation"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-18",
+      "summary": "Text \"AI & Economy Research Program\" all over a green grid background, with the Google G logo in the bottom right corner",
+      "title": "New experts join Google’s AI & Economy team"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-18",
+      "summary": "Jane Wade and Sergio Hudson",
+      "title": "Co-creating the future of fashion with Google"
+    },
+    {
+      "url": "https://x.ai/news/grok-voice-transcribe-2",
+      "source": "xAI (Grok)",
+      "date": "2026-09-18",
+      "summary": "Announcing SpaceXAI's newest speech-to-text model, with unparalleled accuracy and cost effectiveness.",
+      "title": "Sep 18, 2026Introducing Grok Voice Transcribe 2.0Announcing SpaceXAI's newest speech-to-text model, with unparalleled accuracy and cost effectiveness.Read More"
+    }
+  ]
+}

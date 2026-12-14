@@ -1,0 +1,68 @@
+{
+  "date": "2026-09-11",
+  "items": [
+    {
+      "url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
+      "source": "OpenAI",
+      "date": "2026-09-11",
+      "summary": "César de la Fuente’s lab uses Codex and ChatGPT to search living and extinct genomes for antimicrobial candidates to fight drug-resistant infections.",
+      "title": "How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules"
+    },
+    {
+      "url": "https://openai.com/index/put-data-to-work",
+      "source": "OpenAI",
+      "date": "2026-09-10",
+      "summary": "Meet the Data agent in ChatGPT Work. Connect company data, uncover insights, and build interactive dashboards with AI using natural language.",
+      "title": "Now everyone can put data to work"
+    },
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-financial-services",
+      "source": "OpenAI",
+      "date": "2026-09-10",
+      "summary": "Introducing ChatGPT for Financial Services, combining built-in financial data and GPT-6 Astra for research, modeling, and client-ready materials.",
+      "title": "Introducing ChatGPT for Financial Services"
+    },
+    {
+      "url": "https://openai.com/index/expanding-ai-access-us-government",
+      "source": "OpenAI",
+      "date": "2026-09-10",
+      "summary": "OpenAI and GSA will offer eligible federal, state, local, and tribal governments $0 license fees, 50% off usage, and expanded cyber defense support.",
+      "title": "Expanding AI access and cyber defense for federal, state, local, and tribal governments"
+    },
+    {
+      "url": "https://openai.com/index/introducing-the-agents-api",
+      "source": "OpenAI",
+      "date": "2026-09-10",
+      "summary": "Build and launch cloud agents with the Agents API, a managed service powered by the Codex harness for orchestration, long-running sessions, and tool use.",
+      "title": "Introducing the Agents API"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api",
+      "source": "OpenAI",
+      "date": "2026-09-10",
+      "summary": "GPT‑Live‑1 brings natural, full-duplex voice conversations to the API, with stronger instruction following, custom voices, and telephony support.",
+      "title": "Build more natural voice experiences with GPT‑Live‑1 in the API"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/running-race-training-tips/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-11",
+      "summary": "Illustration on a blue background of technicolor runners with a magnifying glass and Gemini spark overlaid",
+      "title": "3 ways to prep for your next big race with Search"
+    },
+    {
+      "url": "https://huggingface.co/blog/gradio-workflow-1111",
+      "source": "Hugging Face",
+      "date": "2026-09-10",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Rebuilding AUTOMATIC1111 with Gradio Workflow"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/57-deepseek-v41-flash-release",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-09-10",
+      "summary": "DeepSeek V4.1 Flash 已正式上线，支持原生视觉、1M 上下文和 384K 输出，低谷时段每百万个未缓存输入 token 的价格为 $0.15。本文梳理 API 变化、基准结果与使用注意事项。",
+      "title": "DeepSeek V4.1 Flash 发布：规格、价格与 API 使用指南"
+    }
+  ]
+}

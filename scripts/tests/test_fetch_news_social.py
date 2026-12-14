@@ -8,7 +8,7 @@ from unittest.mock import patch
 SCRIPTS_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS_DIR))
 
-from fetch_news import enrich_articles, filter_by_window, generate_report  # noqa: E402
+from fetch_news import enrich_articles, filter_by_window, generate_edition  # noqa: E402
 
 
 def social_article(**overrides):
@@ -49,7 +49,7 @@ class SocialPipelineTests(unittest.TestCase):
 
         self.assertEqual(filtered, [article])
 
-    def test_report_renders_social_metadata_and_escapes_content(self):
+    def test_edition_keeps_social_metadata_as_plain_text(self):
         article = social_article(title="New <model> & safety update")
         config = {
             "sources": [{
@@ -62,18 +62,15 @@ class SocialPipelineTests(unittest.TestCase):
             "display_order": ["openai"],
         }
 
-        report = generate_report(
-            date(2026, 7, 29),
-            [article],
-            date(2026, 7, 28),
-            date(2026, 7, 29),
-            config,
-        )
+        edition = generate_edition(date(2026, 7, 29), [article], config)
+        item = edition["items"][0]
 
-        self.assertIn('<span class="platform x">X</span>', report)
-        self.assertIn('<span class="account">@OpenAI</span>', report)
-        self.assertIn("New &lt;model&gt; &amp; safety update", report)
-        self.assertNotIn("New <model>", report)
+        # The reader inserts this text with textContent rather than treating it as HTML.
+        self.assertEqual(item["title"], "New <model> & safety update")
+        self.assertEqual(item["date"], "2026-07-29")
+        self.assertEqual(item["source"], "OpenAI")
+        self.assertEqual(item["platform"], "X")
+        self.assertEqual(item["account"], "@OpenAI")
 
 
 if __name__ == "__main__":

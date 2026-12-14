@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "date": "2026-12-02",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "title": "Bringing dots to more people in ChatGPT"
+    },
+    {
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "date": "2026-12-02",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "title": "OpenAI and AWS expand partnership at re:Invent"
+    },
+    {
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-02",
+      "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
+    },
+    {
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-02",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity"
+    },
+    {
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+      "source": "Mistral",
+      "date": "2026-12-02",
+      "summary": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding"
+    },
+    {
+      "url": "https://mistral.ai/news/content-authenticity",
+      "source": "Mistral",
+      "date": "2026-12-02",
+      "summary": "Content authenticity and detection tools for generative AI transparency",
+      "title": "Content authenticity and detection tools for generative AI transparency"
+    },
+    {
+      "url": "https://mistral.ai/news/glm-5-4",
+      "source": "Mistral",
+      "date": "2026-12-02",
+      "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero."
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "date": "2026-12-02",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+    },
+    {
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face",
+      "date": "2026-12-02",
+      "summary": "A Blog post by ServiceNow-AI on Hugging Face",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "source": "NVIDIA",
+      "date": "2026-12-02",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC…",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "source": "NVIDIA",
+      "date": "2026-12-02",
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice…",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "source": "NVIDIA",
+      "date": "2026-12-02",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned…",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source": "NVIDIA",
+      "date": "2026-12-02",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated…",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
+    }
+  ]
+}

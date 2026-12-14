@@ -1,0 +1,19 @@
+{
+  "date": "2026-06-25",
+  "items": [
+    {
+      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
+      "source": "OpenAI",
+      "date": "2026-06-24",
+      "summary": "OpenAI unveiled \"Jalapeño,\" its first custom AI inference chip co-developed with Broadcom and Celestica, delivering substantially better performance-per-watt than current solutions and targeting deployment by the end of 2026.",
+      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/research/helping-communities-prepare-for-natural-disasters/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-06-23",
+      "summary": "Google's flood forecasting AI research aims to provide early warnings for natural disasters, leveraging AI to help communities prepare before disaster strikes.",
+      "title": "Towards a world where no one is surprised by a natural disaster"
+    }
+  ]
+}

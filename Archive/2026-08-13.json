@@ -1,0 +1,92 @@
+{
+  "date": "2026-08-13",
+  "items": [
+    {
+      "url": "https://openai.com/index/how-enterprises-put-ai-to-work",
+      "source": "OpenAI",
+      "date": "2026-08-12",
+      "summary": "OpenAI research reveals how enterprises are adopting agentic AI, using ChatGPT and Codex, and how frontier firms are pulling ahead in AI adoption.",
+      "title": "From assistance to execution: How enterprises put AI to work"
+    },
+    {
+      "url": "https://openai.com/index/ringcentral",
+      "source": "OpenAI",
+      "date": "2026-08-12",
+      "summary": "See how RingCentral uses ChatGPT Work and Codex to accelerate AI product development and centralize operational intelligence across engineering and operations.",
+      "title": "How RingCentral builds AI-native work from engineering to ops"
+    },
+    {
+      "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-12",
+      "summary": "Introducing sign-language-to-text (SL2T), our breakthrough model powering new sign language features for Deaf and hard of hearing users.",
+      "title": "Putting sign language AI into users’ hands"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2087541213284946191",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "SL2T is our breakthrough sign language-to-text model powering new features for Deaf and hard of hearing users on @Android. Starting with American Sign Language-to-English on Pixel 11, people can sign directly into Gboard and Live Transcribe instead of typing. https://t.co/p9Vx7tJtLT"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2087567329567904048",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "You can now connect to even more apps in Gemini to get more done. By linking your favorite services to Gemini in your settings, you can easily plan, create, and tackle your to-do list all in one place. Here are 14 new apps to use with Gemini. 🧵"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/olmoearth-embeddings",
+      "source": "Hugging Face",
+      "date": "2026-08-13",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis"
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm2-5-vl-3b",
+      "source": "Hugging Face",
+      "date": "2026-08-12",
+      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "title": "LFM2.5-VL-3B for Better and Faster Vision Capabilities for the Edge"
+    },
+    {
+      "url": "https://x.com/huggingface/status/2087521619459850348",
+      "source": "Hugging Face",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@huggingface",
+      "title": "would be even more popular than @UseCorgi cafe"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2087662769512571010",
+      "source": "NVIDIA",
+      "date": "2026-08-13",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Love seeing our partners post-training Nemotron 3.5 Lightning for their own domains, tools, and workflows, as well as those offering post-training support ⚡ Check out below to see what they’re building 🧵 https://t.co/hgi7dskM8A"
+    },
+    {
+      "url": "https://x.com/xai/status/2087562800982077492",
+      "source": "xAI (Grok)",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "Introducing Grok 4.6. It delivers frontier intelligence and is a significant improvement over Grok 4.5 at the same price. https://t.co/RtTbpXcb3a"
+    },
+    {
+      "url": "https://x.ai/news/grok-4-6",
+      "source": "xAI (Grok)",
+      "date": "2026-08-13",
+      "summary": "Grok 4.6 builds on Grok 4.5 with a particular focus on long-running agents and more ambitious interactive and visual work.",
+      "title": "Grok 4.6Aug 12, 2026Introducing Grok 4.6Aug 12, 2026IntroducingGrok 4.6Grok 4.6 builds on Grok 4.5 with a particular focus on long-running agents and more ambitious interactive and visual work.Read More"
+    }
+  ]
+}

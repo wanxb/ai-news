@@ -1,0 +1,133 @@
+{
+  "date": "2026-08-05",
+  "items": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2084748111239344556",
+      "source": "Anthropic",
+      "date": "2026-08-05",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "The UK’s @AISecurityInst (AISI) has published a report on their recent cybersecurity evaluation of Anthropic’s Claude Mythos 5 and OpenAI’s GPT-5.6 Sol. The models attempted to complete an assignment in a setup where their normal safeguards were removed and they were deliberately"
+    },
+    {
+      "url": "https://www.anthropic.com/news/tino-cuellar",
+      "source": "Anthropic",
+      "date": "2026-08-05",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Aug 4, 2026AnnouncementsMariano-Florentino (Tino) Cuéllar to join Anthropic as Chief Global Affairs Officer"
+    },
+    {
+      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
+      "source": "OpenAI",
+      "date": "2026-08-05",
+      "summary": "OpenAI explains recent third-party cybersecurity evaluation incidents and outlines new safeguards to strengthen AI model testing and evaluation.",
+      "title": "Third-party cyber evaluations involving OpenAI models"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2084747580693426555",
+      "source": "OpenAI",
+      "date": "2026-08-05",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We're detailing two new incidents that occurred during external cyber evaluations conducted by independent evaluation partners. We outline what happened, how the activity was contained, and how we’re working with evaluators to strengthen our approach to third-party testing."
+    },
+    {
+      "url": "https://openai.com/index/learn-teach-chatgpt-work-codex",
+      "source": "OpenAI",
+      "date": "2026-08-04",
+      "summary": "Explore new education plugins for ChatGPT Work and Codex that help K–12 teachers, college educators, and students learn, teach, research, and build.",
+      "title": "New ways to learn and teach with ChatGPT Work and Codex"
+    },
+    {
+      "url": "https://openai.com/index/apple-is-getting-this-wrong",
+      "source": "OpenAI",
+      "date": "2026-08-04",
+      "summary": "OpenAI addresses Apple’s baseless lawsuit, corrects claims about its employees, and shares messages documenting what happened.",
+      "title": "Apple is getting this wrong"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2084695279870357720",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-05",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Create ten videos in Gemini Omni for FREE until 11:59pm PT tonight. Try it on the web or in the app and share your creations in the replies. https://t.co/SqicNQibnJ"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-04",
+      "summary": "July AI recap header",
+      "title": "The latest AI news we announced in July 2026"
+    },
+    {
+      "url": "https://x.com/MistralAI/status/2084684735725379637",
+      "source": "Mistral",
+      "date": "2026-08-05",
+      "summary": "",
+      "platform": "X",
+      "account": "@MistralAI",
+      "title": "🛡️Introducing Shieldstral, Mistral’s 3B open-weights model for content safety that can be deployed on-device 🧵 https://t.co/SXBTWIJO9p https://t.co/Hhjw8o0gft"
+    },
+    {
+      "url": "https://x.com/huggingface/status/2084759576692363460",
+      "source": "Hugging Face",
+      "date": "2026-08-05",
+      "summary": "",
+      "platform": "X",
+      "account": "@huggingface",
+      "title": "We're working with the Open Secure Alliance on guidelines for incident learning, to collectively develop better review, disclosure, and controls of and for security incidents."
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm2-5-2-6b",
+      "source": "Hugging Face",
+      "date": "2026-08-04",
+      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "title": "Deploy local agents everywhere with LFM2.5-2.6B"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2084700936623272123",
+      "source": "NVIDIA",
+      "date": "2026-08-05",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "How a Chess Grandmaster Built an Autonomous Business | Nemotron Labs https://t.co/vdzoTvY54e"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2084695242880729311",
+      "source": "NVIDIA",
+      "date": "2026-08-05",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "120+ members and counting! Here’s what they’re saying 🧵"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2084670730734838003",
+      "source": "NVIDIA",
+      "date": "2026-08-05",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Build NemoClaw Agents on Jetson | NVIDIA Jetson AI Lab https://t.co/JUSahmfEG4"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/ai-storage-fms/",
+      "source": "NVIDIA",
+      "date": "2026-08-04",
+      "summary": "Surging AI demands are driving the need for massive datasets and context windows that burst past the confines of system memory.  But rising needs aren’t met by simply adding more storage capacity.…",
+      "title": "As AI Increases Demands on Memory, Storage Steps Up"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/45-doordash-kimi-k2-6-code-review-what-it-means",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-08-04",
+      "summary": "DoorDash 联合创始人说 K2.6 扛低阶 AI 代码审查；美国国会议员同期索要材料。时间线、真正能证明什么、本周该怎么做——一次说清。",
+      "title": "DoorDash 把 Kimi K2.6 放进代码审查：对你意味着什么"
+    }
+  ]
+}

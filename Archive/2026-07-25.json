@@ -1,0 +1,40 @@
+{
+  "date": "2026-07-25",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/claude-opus-5",
+      "source": "Anthropic",
+      "date": "2026-07-25",
+      "summary": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
+      "title": "Introducing Claude Opus 5ProductJul 24, 2026Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work."
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-opus-5",
+      "source": "Anthropic",
+      "date": "2026-07-25",
+      "summary": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
+      "title": "Jul 24, 2026ProductIntroducing Claude Opus 5"
+    },
+    {
+      "url": "https://x.ai/news/introducing-google-workspace-addon",
+      "source": "xAI (Grok)",
+      "date": "2026-07-25",
+      "summary": "Use the Grok add-on for Google Workspace to work directly in Sheets, Slides, and Docs.",
+      "title": "Jul 24, 2026Grok in Google Workspace"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/36-how-to-use-kimi-k3",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-24",
+      "summary": "信息流全是 Kimi K3。这周实用地图：App/免费试用怎么开、订阅暂停卡住怎么办、API 何时值得付、7 月 27 日权重出来前可以先忽略什么。",
+      "title": "这周怎么用 Kimi K3：App、免费试用、API 与编程"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/36-how-to-use-kimi-k3",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-24",
+      "summary": "信息流全是 Kimi K3。这周实用地图：App/免费试用怎么开、订阅暂停卡住怎么办、API 何时值得付、7 月 27 日权重出来前可以先忽略什么。",
+      "title": "阅读全文:这周怎么用 Kimi K3：App、免费试用、API 与编程"
+    }
+  ]
+}

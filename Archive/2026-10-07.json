@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-07",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "source": "Anthropic",
+      "date": "2026-10-07",
+      "summary": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security…",
+      "title": "Oct 6, 2026AnnouncementsExpanding the Cyber Verification Program"
+    },
+    {
+      "url": "https://openai.com/index/atlassian-partnership",
+      "source": "OpenAI",
+      "date": "2026-10-07",
+      "summary": "Atlassian and OpenAI are expanding their partnership to connect frontier models with enterprise knowledge and help teams plan, build, and deliver work.",
+      "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action"
+    },
+    {
+      "url": "https://openai.com/index/jump-trading",
+      "source": "OpenAI",
+      "date": "2026-10-06",
+      "summary": "Jump Trading uses OpenAI to expand quantitative research. See how longer-running AI workflows combine multiple data sources with human review.",
+      "title": "How Jump Trading is scaling quant research with ChatGPT"
+    },
+    {
+      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
+      "source": "OpenAI",
+      "date": "2026-10-06",
+      "summary": "OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.",
+      "title": "Sharing AI progress in mathematics"
+    },
+    {
+      "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
+      "source": "OpenAI",
+      "date": "2026-10-06",
+      "summary": "Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.",
+      "title": "Advancing computer use with Ironclad"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blind-sweep-ultrasounds-ai/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-07",
+      "summary": "Still from a virtual interview featuring three Googlers. Next to them is text saying: Ask a scientist about maternal health research",
+      "title": "Ask a Scientist: How are researchers using AI to help pregnant women access ultrasounds?"
+    },
+    {
+      "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-07",
+      "summary": "Introducing EmbeddingGemma 2, an open multimodal embedding model optimized for privacy-first use cases",
+      "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-large-4",
+      "source": "Mistral",
+      "date": "2026-10-06",
+      "summary": "Introducing Mistral Large 4",
+      "title": "Introducing Mistral Large 4"
+    },
+    {
+      "url": "https://huggingface.co/blog/tiiuae/falcon-emirati",
+      "source": "Hugging Face",
+      "date": "2026-10-06",
+      "summary": "A Blog post by Technology Innovation Institute on Hugging Face",
+      "title": "Falcon-Emirati: When an LLM Learns the Dialect, the Culture, and the Nuance"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/telecom-operators-open-models/",
+      "source": "NVIDIA",
+      "date": "2026-10-06",
+      "summary": "Telecom operators are increasingly building their AI strategies on open models — and the reasons go beyond mere cost.  Open models give telcos the ability to trust, control and customize AI across…",
+      "title": "Why Telecom Operators Are Building Their AI Strategy on Open Models"
+    }
+  ]
+}

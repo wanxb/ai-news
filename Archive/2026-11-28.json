@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-28",
+  "items": [
+    {
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "Hugging Face",
+      "date": "2026-11-27",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+    },
+    {
+      "url": "https://docs.bigmodel.cn/cn/terms/privacy-policy",
+      "source": "智谱 AI (GLM)",
+      "date": "2026-11-28",
+      "summary": "隐私保护政策说明",
+      "title": "隐私政策New"
+    },
+    {
+      "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4",
+      "source": "智谱 AI (GLM)",
+      "date": "2026-11-28",
+      "summary": "30B 模型，经 200K 长文本 SFT 后，开启 thinking 评测",
+      "title": "GLM-5.4"
+    }
+  ]
+}

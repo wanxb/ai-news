@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-04",
+  "items": [
+    {
+      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
+      "source": "OpenAI",
+      "date": "2026-11-03",
+      "summary": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
+      "title": "Accelerating engineering for the physical world"
+    },
+    {
+      "url": "https://openai.com/index/cisco-cyber",
+      "source": "OpenAI",
+      "date": "2026-11-03",
+      "summary": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
+      "title": "How Cisco defends at machine speed with OpenAI"
+    },
+    {
+      "url": "https://openai.com/index/heimstaden",
+      "source": "OpenAI",
+      "date": "2026-11-03",
+      "summary": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe.",
+      "title": "Heimstaden is changing residential real estate management with AI"
+    },
+    {
+      "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+      "source": "OpenAI",
+      "date": "2026-11-03",
+      "summary": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
+      "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer"
+    },
+    {
+      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-04",
+      "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "title": "Agentic cheminformatics with Google Antigravity"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-03",
+      "summary": "A light beam is focused through a lens into thin wires that pass through panels featuring increasingly complex patterns of blue dots, dashes, and other geometric shapes. The Google G is on the bottom…",
+      "title": "Advancing research and partnering with universities in Singapore"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/statebench",
+      "source": "Hugging Face",
+      "date": "2026-11-04",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "StateBench: Testing how language models track state changes over long documents"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+      "source": "Hugging Face",
+      "date": "2026-11-04",
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "title": "Palette: teaching a small model to build decks in your design language"
+    },
+    {
+      "url": "https://huggingface.co/blog/cwe-bench",
+      "source": "Hugging Face",
+      "date": "2026-11-03",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "CWE-bench v2: More coverage, quality, and transparency"
+    },
+    {
+      "url": "https://huggingface.co/blog/transformers-mic",
+      "source": "Hugging Face",
+      "date": "2026-11-03",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Transformers Model Integration Contracts"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/ai-semiconductor-fabs/",
+      "source": "NVIDIA",
+      "date": "2026-11-04",
+      "summary": "Demand for advanced chips is rising. The processes to build them are getting more complex. And the margin for error is shrinking. For engineers, understanding how a process change will behave, how a…",
+      "title": "AI Is Changing How Semiconductor Fabs Work — and Engineers Are Moving Faster Because of It"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/",
+      "source": "NVIDIA",
+      "date": "2026-11-03",
+      "summary": "Cities generate enormous amounts of data from cameras, sensors and operational systems, but turning it into useful action — for planning, maintenance and public services — remains a challenge.…",
+      "title": "Cities Worldwide Build and Scale AI Services With NVIDIA Physical and Agentic AI"
+    }
+  ]
+}

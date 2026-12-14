@@ -1,0 +1,54 @@
+{
+  "date": "2026-09-29",
+  "items": [
+    {
+      "url": "https://openai.com/index/how-we-will-do-better-for-australia",
+      "source": "OpenAI",
+      "date": "2026-09-29",
+      "summary": "OpenAI apologizes for incidents involving Australian government websites and outlines stronger safeguards and support to strengthen Australia’s cyber defences.",
+      "title": "How we will do better for Australia"
+    },
+    {
+      "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+      "source": "OpenAI",
+      "date": "2026-09-28",
+      "summary": "OpenAI is expanding the Lenfest AI Collaborative and Fellowship Program with $5 million in funding and up to $5 million in software credits and engineering support.",
+      "title": "The Lenfest Institute grows landmark program with expanded OpenAI support"
+    },
+    {
+      "url": "https://openai.com/form/codex-originals",
+      "source": "OpenAI",
+      "date": "2026-09-28",
+      "summary": "We’re collecting real stories of builders, tinkerers, researchers, and creators who are using Codex to do incredible things. If you want to be a part of the next chapter of the Codex Originals…",
+      "title": "Are you a Codex Original?"
+    },
+    {
+      "url": "https://openai.com/index/basis-tax-workbook-with-astra",
+      "source": "OpenAI",
+      "date": "2026-09-28",
+      "summary": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
+      "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-29",
+      "summary": "Watch the winning trailer from the Future Vision XPRIZE, The Gifted.",
+      "title": "Watch the winning trailer from the Future Vision XPRIZE, The Gifted."
+    },
+    {
+      "url": "https://huggingface.co/blog/Hcompany/holo4",
+      "source": "Hugging Face",
+      "date": "2026-09-28",
+      "summary": "A Blog post by H company on Hugging Face",
+      "title": "Holo4: powering generalist computer-use agents"
+    },
+    {
+      "url": "https://x.ai/news/team-bots",
+      "source": "xAI (Grok)",
+      "date": "2026-09-28",
+      "summary": "Give a Grok Bot the files, apps, and expertise it needs, then share it so your whole team can work from the same context.",
+      "title": "Product·Sep 28, 2026Team Bots: AI coworkers that learn from your team"
+    }
+  ]
+}

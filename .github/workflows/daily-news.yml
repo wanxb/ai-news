@@ -4,11 +4,8 @@ env:
   TZ: Asia/Shanghai
 
 on:
-  # GitHub cron is always UTC: 23:00 UTC = 07:00 Beijing time the next day.
   schedule:
-    - cron: '0 23 * * *'
-
-  # ── Manual trigger from GitHub Actions tab ──
+    - cron: '0 23 * * *' # 07:00 Beijing time, after the last complete archive hour
   workflow_dispatch:
     inputs:
       date:
@@ -20,19 +17,17 @@ on:
         required: false
         type: boolean
         default: false
-
-  # ── Auto-run when push includes scripts/ changes (useful for testing) ──
   push:
     branches: [main]
     paths:
       - 'scripts/**'
+      - 'index.html'
+      - 'reader.*'
       - '.github/workflows/daily-news.yml'
 
-# ── Permissions ────────────────────────────────────────────────────────────
 permissions:
   contents: write
 
-# ── Concurrency: only one daily run at a time ──────────────────────────────
 concurrency:
   group: ai-news-daily
   cancel-in-progress: false
@@ -40,81 +35,71 @@ concurrency:
 jobs:
   fetch-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 50
 
     steps:
-      # ── 1. Checkout ──────────────────────────────────────────────────
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      # ── 2. Setup Python ──────────────────────────────────────────────
-      - name: Setup Python 3.12
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: 'pip'
           cache-dependency-path: scripts/requirements.txt
-
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r scripts/requirements.txt
-
-      - name: Run scraper tests
+        run: python -m pip install -r scripts/requirements.txt
+      - name: Run scraper and ranking tests
         run: python -m unittest discover -s scripts/tests -v
 
-      # ── 3. Run the scraper ────────────────────────────────────────────
       - name: Fetch news and generate report
-        id: scraper
+        env:
+          REPORT_DATE: ${{ inputs.date }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          if [ "${{ github.event_name == 'workflow_dispatch' && inputs.date != '' }}" = "true" ]; then
-            DATE_ARGS="--date ${{ inputs.date }}"
-          else
-            DATE_ARGS=""
-          fi
+          args=()
+          if [[ -n "$REPORT_DATE" ]]; then args+=(--date "$REPORT_DATE"); fi
+          if [[ "$DRY_RUN" == "true" ]]; then args+=(--dry-run); fi
+          python scripts/fetch_news.py "${args[@]}"
 
-          if [ "${{ github.event_name == 'workflow_dispatch' && inputs.dry_run == 'true' }}" = "true" ]; then
-            DATE_ARGS="$DATE_ARGS --dry-run"
-          fi
+      # Keep compact hourly Star records outside the static site, including between scheduled runs.
+      - name: Get archive cache key
+        if: inputs.dry_run != true
+        id: archive-cache
+        run: date -u +day=%F >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        if: inputs.dry_run != true
+        with:
+          path: ${{ runner.temp }}/ai-news-gharchive-v1
+          key: ai-news-stars-v1-${{ steps.archive-cache.outputs.day }}
+          restore-keys: ai-news-stars-v1-
 
-          python scripts/fetch_news.py $DATE_ARGS 2>&1 | tee scrape_output.log
+      - name: Refresh GitHub ranking
+        if: inputs.dry_run != true
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          AI_NEWS_GITHUB_TOKEN: ${{ secrets.AI_NEWS_RANKING_TOKEN || github.token }}
+        # A missed hour or rate limit leaves the last complete ranking in place.
+        run: python -u scripts/github_ranking.py --cache "${{ runner.temp }}/ai-news-gharchive-v1"
 
-          # Check if report was actually generated
-          if grep -q "Report written:" scrape_output.log; then
-            echo "report_generated=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "report_generated=false" >> "$GITHUB_OUTPUT"
-            echo "No new content — skipping commit & deploy."
-          fi
-
+      - name: Commit generated content
+        id: content
+        if: inputs.dry_run != true
         shell: bash
-
-      # ── 4. Commit changes (if report generated) ──────────────────────
-      - name: Commit report and timeline update
-        if: steps.scraper.outputs.report_generated == 'true'
         run: |
-          git config user.name "AI News Bot"
-          git config user.email "ai-news-bot@users.noreply.github.com"
-
-          git add Archive/ index.html
-
-          # Check if there's actually something to commit
+          git add Archive/
+          if [[ -f github-ranking.json ]]; then git add github-ranking.json; fi
           if git diff --cached --quiet; then
-            echo "No changes to commit."
+            echo "updated=false" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "🤖 Daily AI News report $(date +'%Y-%m-%d')
-
-            Auto-generated by fetch_news.py
-
-            Co-Authored-By: Claude <noreply@anthropic.com>"
+            git config user.name "AI News Bot"
+            git config user.email "ai-news-bot@users.noreply.github.com"
+            git commit -m "🤖 Update AI News for $(date +'%Y-%m-%d')"
             git push
+            echo "updated=true" >> "$GITHUB_OUTPUT"
           fi
 
-        shell: bash
-
-      # ── 5. Deploy to Cloudflare Pages ─────────────────────────────────
+      # A ranking-only update and a reader change both need a fresh Pages deploy.
       - name: Deploy to Cloudflare Pages
-        if: steps.scraper.outputs.report_generated == 'true'
+        if: inputs.dry_run != true && (steps.content.outputs.updated == 'true' || github.event_name == 'push')
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

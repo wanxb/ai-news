@@ -1,0 +1,82 @@
+{
+  "date": "2026-10-16",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "source": "Anthropic",
+      "date": "2026-10-16",
+      "summary": "Anthropic announces updates to embedding independent evaluators",
+      "title": "Oct 15, 2026AnnouncementsAn update on independent evaluators"
+    },
+    {
+      "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
+      "source": "OpenAI",
+      "date": "2026-10-16",
+      "summary": "Introducing the Rosalind Academic Plan, offering eligible academic labs sponsored access to GPT-Rosalind and tools to advance life sciences research.",
+      "title": "Bringing GPT-Rosalind to academic research labs"
+    },
+    {
+      "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
+      "source": "OpenAI",
+      "date": "2026-10-15",
+      "summary": "Celebrate Teachers’ Day with AI for Educators in Brazilian Portuguese and see how Study Mode can help teachers support active, step-by-step learning.",
+      "title": "Teaching students to think and learn through questions"
+    },
+    {
+      "url": "https://openai.com/index/sullivan-cromwell",
+      "source": "OpenAI",
+      "date": "2026-10-15",
+      "summary": "In collaboration with OpenAI, Sullivan & Cromwell developed Agreement Analyzer, an AI tool for identifying issues in a draft agreement.",
+      "title": "Sullivan & Cromwell brings legal expertise into agreement review"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-16",
+      "summary": "Magic State video",
+      "title": "Bringing the magic: Google breaks open a bottleneck in quantum computing"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/crisis-resilience-white-paper/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-16",
+      "summary": "Our north star is simple yet ambitious: No one should be surprised by a natural disaster.",
+      "title": "How we're helping the world prepare for natural disasters"
+    },
+    {
+      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-16",
+      "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity"
+    },
+    {
+      "url": "https://mistral.ai/news/timestral",
+      "source": "Mistral",
+      "date": "2026-10-15",
+      "summary": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready.",
+      "title": "Introducing Timestral"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1",
+      "source": "Hugging Face",
+      "date": "2026-10-16",
+      "summary": "A Blog post by IBM Granite on Hugging Face",
+      "title": "Granite Switch 4.1: Chat, Decisions, and Speech from One Endpoint"
+    },
+    {
+      "url": "https://huggingface.co/blog/meta-muse-spark-open",
+      "source": "Hugging Face",
+      "date": "2026-10-15",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta"
+    },
+    {
+      "url": "https://huggingface.co/blog/flux-3",
+      "source": "Hugging Face",
+      "date": "2026-10-15",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Welcome FLUX.3 Image Klein in Diffusers"
+    }
+  ]
+}

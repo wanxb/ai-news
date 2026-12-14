@@ -1,556 +1,72 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI News</title>
-<meta name="description" content="Daily AI news timeline — Anthropic, OpenAI, Google, Meta, Microsoft, Mistral, DeepSeek, and more">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="alternate icon" href="favicon.ico">
-<style>
-  *, *::before, *::after { box-sizing: border-box; }
-
-  :root {
-    --parchment:   #f5f4ed;
-    --brand:       #1B365D;
-    --near-black:  #141413;
-    --stone:       #6b6a64;
-    --border:      #e8e6dc;
-    --tl-line:     #ddd9cc;
-    --tl-dot-bg:   #fff;
-    --tl-dot-ring: #c8c4b7;
-    --tl-active:   #1B365D;
-    --serif:  Charter, Georgia, Palatino, "Times New Roman", serif;
-    --sans:   -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  }
-
-  body {
-    margin: 0;
-    font-family: var(--serif);
-    background: var(--parchment);
-    color: var(--near-black);
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-  }
-
-  /* ── Header ── */
-  header {
-    text-align: center;
-    padding: 18px 16px 4px;
-    background: var(--parchment);
-  }
-  header h1 {
-    font-size: 17px;
-    font-weight: 500;
-    margin: 0;
-    color: var(--near-black);
-  }
-
-  /* ── Main row: timeline + scroll-wrap ── */
-  .main-row {
-    display: flex;
-    flex: 1;
-    min-height: 0;
-  }
-
-  /* ── Scroll container (browser-edge scrollbar) ── */
-  .scroll-wrap {
-    flex: 1;
-    min-width: 0;
-    overflow-y: auto;
-    overflow-x: hidden;
-  }
-
-  .layout {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 0 24px;
-    display: flex;
-    align-items: flex-start;
-  }
-
-  /* ── Timeline ── */
-  .timeline {
-    width: 150px;
-    flex-shrink: 0;
-    padding: 6px 0 20px;
-    scrollbar-width: none;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    position: sticky;
-    top: 0;
-    max-height: calc(100vh - 44px);
-  }
-  .timeline::-webkit-scrollbar { display: none; }
-
-  .tl-items { display: flex; flex-direction: column; }
-
-  .tl-item {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    height: 48px;
-    cursor: pointer;
-    user-select: none;
-    position: relative;
-  }
-  .tl-item:hover { opacity: .65; }
-
-  .tl-lbl {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    margin-right: 18px;
-    line-height: 1.2;
-  }
-  .tl-date {
-    font-size: 15px;
-    font-weight: 500;
-    color: var(--stone);
-    white-space: nowrap;
-    transition: color .2s;
-  }
-  .tl-day {
-    font-family: var(--sans);
-    font-size: 10px;
-    color: var(--stone);
-  }
-  .tl-item.active .tl-date { color: #c85a17; }
-
-  /* Vertical line */
-  .timeline::before {
-    content: "";
-    position: absolute;
-    right: 0;
-    top: 0;
-    bottom: 0;
-    width: 2px;
-    background: var(--tl-line);
-    z-index: 1;
-  }
-  .tl-item:first-child::before,
-  .tl-item:last-child::before { display: none; }
-
-  /* ── Content ── */
-  .content {
-    flex: 1;
-    min-width: 0;
-    padding: 28px 20px 40px 20px;
-  }
-  #viewer { min-height: 200px; }
-
-  /* ── Archive content styling (injected) ── */
-  #viewer .wrap { max-width: none !important; margin: 0 !important; padding: 0 !important; }
-
-  #viewer h1 {
-    font-size: 22px;
-    font-weight: 500;
-    margin: 4px 0 20px;
-    color: var(--near-black);
-  }
-
-
-  #viewer .src {
-    padding: 12px 0;
-    margin-bottom: 0;
-  }
-  #viewer .src h2 {
-    font-size: 16px;
-    font-weight: 500;
-    margin: 0 0 10px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: var(--near-black);
-  }
-  #viewer .badge {
-    font-size: 11px;
-    font-weight: 600;
-    color: #fff;
-    padding: 2px 10px;
-    border-radius: 20px;
-    font-family: var(--sans);
-  }
-
-  #viewer .anthropic { background: #cc785c; }
-  #viewer .openai { background: #10a37f; }
-  #viewer .gemini { background: #4285f4; }
-  #viewer .meta { background: #1877F2; }
-  #viewer .microsoft { background: #00A4EF; }
-  #viewer .mistral { background: #FF6B35; }
-  #viewer .huggingface { background: #F59E0B; }
-  #viewer .nvidia { background: #76B900; }
-  #viewer .xai { background: #1a1a2e; }
-  #viewer .minimax { background: #10B981; }
-  #viewer .deepseek { background: #4F46E5; }
-  #viewer .zhipu { background: #7C3AED; }
-  #viewer .bytedance { background: #0D9488; }
-  #viewer .moonshot { background: #E11D48; }
-
-  #viewer .item {
-    padding: 11px 0;
-    border-top: 1px solid var(--border);
-  }
-  #viewer .item:first-of-type { border-top: none; }
-  #viewer .item a {
-    color: #1a56db;
-    text-decoration: none;
-    font-weight: 500;
-    font-size: 15px;
-  }
-  #viewer .item a:hover { text-decoration: underline; }
-  #viewer .date {
-    color: var(--stone);
-    font-size: 12px;
-    margin-left: 8px;
-    font-family: var(--sans);
-  }
-  #viewer .desc {
-    color: var(--stone);
-    font-size: 13.5px;
-    margin-top: 3px;
-    line-height: 1.45;
-  }
-  #viewer .none {
-    color: var(--stone);
-    font-size: 14px;
-  }
-  #viewer footer {
-    text-align: center;
-    color: var(--stone);
-    font-size: 12px;
-    margin-top: 32px;
-    padding-bottom: 40px;
-    font-family: var(--sans);
-  }
-
-  /* ── Loading / Empty ── */
-  .loader {
-    display: flex;
-    align-items: center;
-    color: var(--stone);
-    font-size: 15px;
-    padding: 60px 0;
-  }
-  .loader.hidden { display: none; }
-  .loader .spinner {
-    width: 24px; height: 24px;
-    border: 2px solid var(--border);
-    border-top-color: var(--brand);
-    border-radius: 50%;
-    animation: spin .8s linear infinite;
-    margin-right: 12px;
-  }
-  @keyframes spin { to { transform: rotate(360deg); } }
-
-  .empty {
-    padding: 60px 0;
-    text-align: center;
-    color: var(--stone);
-    font-size: 15px;
-  }
-  .empty-icon { font-size: 36px; opacity: .5; }
-
-  /* ── Mobile ── */
-  @media (max-width: 780px) {
-    header { padding: 14px 12px 2px; }
-    header h1 { font-size: 16px; }
-    .main-row { flex-direction: column; }
-    .layout { padding: 0; flex-direction: column; }
-
-    .timeline {
-      width: 100%;
-      max-height: 120px;
-      display: flex;
-      overflow-x: auto;
-      overflow-y: hidden;
-      padding: 6px 0;
-      border-bottom: 1px solid var(--border);
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="按日浏览 AI 资讯，查看 GitHub 上近期受关注的 AI 项目。">
+  <title>AI 动向 · AI News</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <script>
+    // The embedded document uses Bing Works' masthead while sharing the standalone page below it.
+    if (new URLSearchParams(location.search).get("embed") === "1") {
+      document.documentElement.dataset.embedded = "true";
     }
-    .timeline::before { display: none; }
+  </script>
+  <link rel="stylesheet" href="./reader.css">
+  <script src="./reader.js" type="module"></script>
+</head>
+<body>
+  <div class="reader">
+    <header class="masthead">
+      <a class="brand" href="./">AI 动向<span aria-hidden="true">.</span></a>
+      <nav aria-label="站点链接">
+        <a href="?view=archive">资讯归档</a>
+        <a href="https://github.com/wanxb/ai-news">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-    .tl-items {
-      flex-direction: row;
-      padding: 2px 12px;
-      min-width: max-content;
-    }
-    .tl-item {
-      flex-shrink: 0;
-      height: auto;
-      padding: 8px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      margin-right: 8px;
-    }
-    .tl-lbl { flex-direction: row; align-items: center; gap: 6px; margin-right: 18px; }
-    .tl-date { font-size: 13px; }
-    .tl-day { font-size: 11px; }
-    .tl-item.active { border-color: var(--tl-active); }
+    <main>
+      <h1 class="sr-only">AI 动向</h1>
+      <section class="leaderboard" aria-labelledby="ranking-heading">
+        <header class="leaderboard-head">
+          <div>
+            <h2 id="ranking-heading">GitHub 热榜</h2>
+            <p id="rank-status" role="status">正在加载榜单…</p>
+          </div>
+          <div class="range-control" role="group" aria-label="榜单统计区间">
+            <button type="button" data-period="day" aria-pressed="false">单日</button>
+            <button type="button" data-period="week" aria-pressed="true">近 7 天</button>
+            <button type="button" data-period="month" aria-pressed="false">近 30 天</button>
+          </div>
+        </header>
+        <ol id="rank-top" class="rank-list" role="list"></ol>
+        <details id="rank-more" hidden>
+          <summary>查看其余项目</summary>
+          <ol id="rank-rest" class="rank-list" start="4" role="list"></ol>
+        </details>
+        <details class="rank-method">
+          <summary>统计口径</summary>
+          <p>按北京时间的完整自然日统计。每位用户在同一窗口为同一仓库点 Star 只计一次。按新增 Star 用户数降序排列，从增星最多的候选仓库中筛选 AI 项目。</p>
+          <p><a href="https://www.gharchive.org/" target="_blank" rel="noopener noreferrer">GH Archive <span aria-hidden="true">↗</span></a> <a href="https://github.com/trending" target="_blank" rel="noopener noreferrer">GitHub Trending <span aria-hidden="true">↗</span></a></p>
+        </details>
+      </section>
 
-    .content { padding: 8px 12px 40px; }
-  }
+      <section class="dispatch" aria-labelledby="news-heading">
+        <header class="section-head">
+          <h2 id="news-heading">资讯</h2>
+          <a href="?view=archive" id="news-nav">资讯归档 <span aria-hidden="true">→</span></a>
+        </header>
+        <div class="archive-controls" hidden>
+          <label for="edition">日报日期</label>
+          <select id="edition"></select>
+        </div>
+        <p id="news-status" role="status">正在加载资讯…</p>
+        <div id="news-entries"></div>
+      </section>
 
-  @media (max-width: 480px) {
-    header { padding: 10px 8px 0; }
-    header h1 { font-size: 15px; }
-    .timeline { max-height: 110px; }
-    .tl-item { padding: 6px 10px; }
-    .tl-date { font-size: 12px; }
-    .tl-day { font-size: 10px; }
-    .content { padding: 4px 8px 30px; }
-  }
-</style>
-
-<header>
-  <h1>AI News</h1>
-</header>
-
-<div class="main-row">
-  <div class="scroll-wrap">
-    <div class="layout">
-      <nav class="timeline" id="timeline" role="navigation"></nav>
-      <main class="content">
-      <div class="loader" id="loader">
-        <div class="spinner"></div>
-        Loading…
-      </div>
-      <div id="viewer"></div>
+      <a class="back-link" id="rank-back" href="./" hidden>← AI 动向</a>
+      <noscript><p>开启 JavaScript 后可浏览榜单和资讯归档。</p></noscript>
     </main>
   </div>
-</div>
-
-<script>
-                                                                                                                                                                                                                                                                              const DAYS = [
-    { date: "2026-12-13", path: "Archive/2026-12-13.html" },
-    { date: "2026-12-12", path: "Archive/2026-12-12.html" },
-    { date: "2026-12-11", path: "Archive/2026-12-11.html" },
-    { date: "2026-12-10", path: "Archive/2026-12-10.html" },
-    { date: "2026-12-09", path: "Archive/2026-12-09.html" },
-    { date: "2026-12-08", path: "Archive/2026-12-08.html" },
-    { date: "2026-12-06", path: "Archive/2026-12-06.html" },
-    { date: "2026-12-05", path: "Archive/2026-12-05.html" },
-    { date: "2026-12-04", path: "Archive/2026-12-04.html" },
-    { date: "2026-12-03", path: "Archive/2026-12-03.html" },
-    { date: "2026-12-01", path: "Archive/2026-12-01.html" },
-    { date: "2026-11-28", path: "Archive/2026-11-28.html" },
-    { date: "2026-11-27", path: "Archive/2026-11-27.html" },
-    { date: "2026-11-26", path: "Archive/2026-11-26.html" },
-    { date: "2026-11-25", path: "Archive/2026-11-25.html" },
-    { date: "2026-11-24", path: "Archive/2026-11-24.html" },
-    { date: "2026-11-23", path: "Archive/2026-11-23.html" },
-    { date: "2026-11-21", path: "Archive/2026-11-21.html" },
-    { date: "2026-11-20", path: "Archive/2026-11-20.html" },
-    { date: "2026-11-19", path: "Archive/2026-11-19.html" },
-    { date: "2026-11-18", path: "Archive/2026-11-18.html" },
-    { date: "2026-11-17", path: "Archive/2026-11-17.html" },
-    { date: "2026-11-16", path: "Archive/2026-11-16.html" },
-    { date: "2026-11-14", path: "Archive/2026-11-14.html" },
-    { date: "2026-11-13", path: "Archive/2026-11-13.html" },
-    { date: "2026-11-12", path: "Archive/2026-11-12.html" },
-    { date: "2026-11-11", path: "Archive/2026-11-11.html" },
-    { date: "2026-11-10", path: "Archive/2026-11-10.html" },
-    { date: "2026-11-07", path: "Archive/2026-11-07.html" },
-    { date: "2026-11-06", path: "Archive/2026-11-06.html" },
-    { date: "2026-11-05", path: "Archive/2026-11-05.html" },
-    { date: "2026-11-04", path: "Archive/2026-11-04.html" },
-    { date: "2026-11-03", path: "Archive/2026-11-03.html" },
-    { date: "2026-10-31", path: "Archive/2026-10-31.html" },
-    { date: "2026-10-30", path: "Archive/2026-10-30.html" },
-    { date: "2026-10-29", path: "Archive/2026-10-29.html" },
-    { date: "2026-10-28", path: "Archive/2026-10-28.html" },
-    { date: "2026-10-27", path: "Archive/2026-10-27.html" },
-    { date: "2026-10-24", path: "Archive/2026-10-24.html" },
-    { date: "2026-10-23", path: "Archive/2026-10-23.html" },
-    { date: "2026-10-22", path: "Archive/2026-10-22.html" },
-    { date: "2026-10-21", path: "Archive/2026-10-21.html" },
-    { date: "2026-10-20", path: "Archive/2026-10-20.html" },
-    { date: "2026-10-19", path: "Archive/2026-10-19.html" },
-    { date: "2026-10-18", path: "Archive/2026-10-18.html" },
-    { date: "2026-10-17", path: "Archive/2026-10-17.html" },
-    { date: "2026-10-16", path: "Archive/2026-10-16.html" },
-    { date: "2026-10-15", path: "Archive/2026-10-15.html" },
-    { date: "2026-10-14", path: "Archive/2026-10-14.html" },
-    { date: "2026-10-13", path: "Archive/2026-10-13.html" },
-    { date: "2026-10-10", path: "Archive/2026-10-10.html" },
-    { date: "2026-10-09", path: "Archive/2026-10-09.html" },
-    { date: "2026-10-08", path: "Archive/2026-10-08.html" },
-    { date: "2026-10-07", path: "Archive/2026-10-07.html" },
-    { date: "2026-10-06", path: "Archive/2026-10-06.html" },
-    { date: "2026-10-04", path: "Archive/2026-10-04.html" },
-    { date: "2026-10-03", path: "Archive/2026-10-03.html" },
-    { date: "2026-10-02", path: "Archive/2026-10-02.html" },
-    { date: "2026-10-01", path: "Archive/2026-10-01.html" },
-    { date: "2026-09-30", path: "Archive/2026-09-30.html" },
-    { date: "2026-09-29", path: "Archive/2026-09-29.html" },
-    { date: "2026-09-26", path: "Archive/2026-09-26.html" },
-    { date: "2026-09-25", path: "Archive/2026-09-25.html" },
-    { date: "2026-09-24", path: "Archive/2026-09-24.html" },
-    { date: "2026-09-23", path: "Archive/2026-09-23.html" },
-    { date: "2026-09-22", path: "Archive/2026-09-22.html" },
-    { date: "2026-09-20", path: "Archive/2026-09-20.html" },
-    { date: "2026-09-19", path: "Archive/2026-09-19.html" },
-    { date: "2026-09-18", path: "Archive/2026-09-18.html" },
-    { date: "2026-09-17", path: "Archive/2026-09-17.html" },
-    { date: "2026-09-16", path: "Archive/2026-09-16.html" },
-    { date: "2026-09-15", path: "Archive/2026-09-15.html" },
-    { date: "2026-09-14", path: "Archive/2026-09-14.html" },
-    { date: "2026-09-13", path: "Archive/2026-09-13.html" },
-    { date: "2026-09-12", path: "Archive/2026-09-12.html" },
-    { date: "2026-09-11", path: "Archive/2026-09-11.html" },
-    { date: "2026-09-10", path: "Archive/2026-09-10.html" },
-    { date: "2026-09-09", path: "Archive/2026-09-09.html" },
-    { date: "2026-09-08", path: "Archive/2026-09-08.html" },
-    { date: "2026-09-07", path: "Archive/2026-09-07.html" },
-    { date: "2026-09-05", path: "Archive/2026-09-05.html" },
-    { date: "2026-09-04", path: "Archive/2026-09-04.html" },
-    { date: "2026-09-03", path: "Archive/2026-09-03.html" },
-    { date: "2026-09-02", path: "Archive/2026-09-02.html" },
-    { date: "2026-09-01", path: "Archive/2026-09-01.html" },
-    { date: "2026-08-30", path: "Archive/2026-08-30.html" },
-    { date: "2026-08-29", path: "Archive/2026-08-29.html" },
-    { date: "2026-08-28", path: "Archive/2026-08-28.html" },
-    { date: "2026-08-27", path: "Archive/2026-08-27.html" },
-    { date: "2026-08-26", path: "Archive/2026-08-26.html" },
-    { date: "2026-08-25", path: "Archive/2026-08-25.html" },
-    { date: "2026-08-22", path: "Archive/2026-08-22.html" },
-    { date: "2026-08-21", path: "Archive/2026-08-21.html" },
-    { date: "2026-08-20", path: "Archive/2026-08-20.html" },
-    { date: "2026-08-19", path: "Archive/2026-08-19.html" },
-    { date: "2026-08-18", path: "Archive/2026-08-18.html" },
-    { date: "2026-08-15", path: "Archive/2026-08-15.html" },
-    { date: "2026-08-14", path: "Archive/2026-08-14.html" },
-    { date: "2026-08-13", path: "Archive/2026-08-13.html" },
-    { date: "2026-08-12", path: "Archive/2026-08-12.html" },
-    { date: "2026-08-11", path: "Archive/2026-08-11.html" },
-    { date: "2026-08-10", path: "Archive/2026-08-10.html" },
-    { date: "2026-08-09", path: "Archive/2026-08-09.html" },
-    { date: "2026-08-08", path: "Archive/2026-08-08.html" },
-    { date: "2026-08-07", path: "Archive/2026-08-07.html" },
-    { date: "2026-08-06", path: "Archive/2026-08-06.html" },
-    { date: "2026-08-05", path: "Archive/2026-08-05.html" },
-    { date: "2026-08-04", path: "Archive/2026-08-04.html" },
-    { date: "2026-08-03", path: "Archive/2026-08-03.html" },
-    { date: "2026-08-02", path: "Archive/2026-08-02.html" },
-    { date: "2026-08-01", path: "Archive/2026-08-01.html" },
-    { date: "2026-07-31", path: "Archive/2026-07-31.html" },
-    { date: "2026-07-30", path: "Archive/2026-07-30.html" },
-    { date: "2026-07-29", path: "Archive/2026-07-29.html" },
-    { date: "2026-07-28", path: "Archive/2026-07-28.html" },
-    { date: "2026-07-27", path: "Archive/2026-07-27.html" },
-    { date: "2026-07-25", path: "Archive/2026-07-25.html" },
-    { date: "2026-07-24", path: "Archive/2026-07-24.html" },
-    { date: "2026-07-23", path: "Archive/2026-07-23.html" },
-    { date: "2026-07-21", path: "Archive/2026-07-21.html" },
-    { date: "2026-07-20", path: "Archive/2026-07-20.html" },
-    { date: "2026-07-19", path: "Archive/2026-07-19.html" },
-    { date: "2026-07-18", path: "Archive/2026-07-18.html" },
-    { date: "2026-07-17", path: "Archive/2026-07-17.html" },
-    { date: "2026-07-16", path: "Archive/2026-07-16.html" },
-    { date: "2026-07-15", path: "Archive/2026-07-15.html" },
-    { date: "2026-07-14", path: "Archive/2026-07-14.html" },
-    { date: "2026-07-13", path: "Archive/2026-07-13.html" },
-    { date: "2026-07-10", path: "Archive/2026-07-10.html" },
-    { date: "2026-07-09", path: "Archive/2026-07-09.html" },
-    { date: "2026-07-07", path: "Archive/2026-07-07.html" },
-    { date: "2026-07-04", path: "Archive/2026-07-04.html" },
-    { date: "2026-07-03", path: "Archive/2026-07-03.html" },
-    { date: "2026-07-02", path: "Archive/2026-07-02.html" },
-    { date: "2026-07-01", path: "Archive/2026-07-01.html" },
-    { date: "2026-06-29", path: "Archive/2026-06-29.html" },
-    { date: "2026-06-26", path: "Archive/2026-06-26.html" },
-    { date: "2026-06-25", path: "Archive/2026-06-25.html" },
-    { date: "2026-06-24", path: "Archive/2026-06-24.html" },
-    { date: "2026-06-23", path: "Archive/2026-06-23.html" },
-  ];
-
-  const WK = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
-  const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-
-  function weekday(d) {
-    const [y,m,da] = d.split("-").map(Number);
-    return WK[new Date(y, m-1, da).getDay()];
-  }
-  function label(d) {
-    const [y,m,da] = d.split("-").map(Number);
-    return MON[m-1] + " " + da;
-  }
-  const tl = document.getElementById("timeline");
-  const viewer = document.getElementById("viewer");
-  const loader = document.getElementById("loader");
-
-  let loading = false;
-
-  async function loadReport(path) {
-    if (loading) return;
-    loading = true;
-    loader.classList.remove("hidden");
-    viewer.innerHTML = "";
-
-    if (!path) {
-      viewer.innerHTML = '<div class="empty" style="padding-top:40px"><div class="empty-icon">📄</div>No report for this date</div>';
-      document.querySelector("header h1").textContent = "AI News";
-      loader.classList.add("hidden");
-      loading = false;
-      return;
-    }
-
-    try {
-      const resp = await fetch(path);
-      const html = await resp.text();
-      const div = document.createElement("div");
-      div.innerHTML = html;
-      const body = div.querySelector(".wrap") || div.querySelector("body") || div;
-      // Remove all <style> from archive page — we style everything in index.html
-      body.querySelectorAll("style").forEach(s => s.remove());
-
-      // Extract the <h1> (date title) and move it to the header
-      const titleEl = body.querySelector("h1");
-      const headerH1 = document.querySelector("header h1");
-      if (titleEl && headerH1) {
-        headerH1.innerHTML = titleEl.innerHTML;
-        titleEl.remove();
-      }
-
-      viewer.innerHTML = body.innerHTML;
-    } catch(e) {
-      viewer.innerHTML = '<div class="empty"><div class="empty-icon">⚠️</div>Failed to load report</div>';
-    }
-
-    loader.classList.add("hidden");
-    loading = false;
-  }
-
-  if (!DAYS.length) {
-    tl.innerHTML = '<div style="padding:20px;color:var(--stone)">No reports</div>';
-  } else {
-    const wrap = document.createElement("div");
-    wrap.className = "tl-items";
-
-    DAYS.forEach((d, i) => {
-      const el = document.createElement("div");
-      el.className = "tl-item" + (i === 0 ? " active" : "");
-
-      el.innerHTML =
-        '<div class="tl-lbl">' +
-          '<div class="tl-date">' + label(d.date) + '</div>' +
-          '<div class="tl-day">' + weekday(d.date) + '</div>' +
-        '</div>';
-
-      el.addEventListener("click", () => {
-        document.querySelectorAll(".tl-item").forEach(x => x.classList.remove("active"));
-        el.classList.add("active");
-        loadReport(d.path);
-      });
-
-      wrap.appendChild(el);
-    });
-
-    tl.appendChild(wrap);
-    loadReport(DAYS[0].path);
-  }
-</script>
-</div><!-- /main-row -->
 </body>
 </html>

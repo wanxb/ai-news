@@ -1,0 +1,26 @@
+{
+  "date": "2026-06-29",
+  "items": [
+    {
+      "url": "https://openai.com/index/previewing-gpt-5-6-sol/",
+      "source": "OpenAI",
+      "date": "2026-06-26",
+      "summary": "OpenAI announced the GPT-5.6 family (Sol, Terra, Luna) with tiered pricing and enhanced reasoning capabilities, but limited initial access to ~20 trusted partners following a U.S. government request for staggered release under a new executive order on frontier AI safety reviews.",
+      "title": "Previewing GPT-5.6 Sol: a next-generation model"
+    },
+    {
+      "url": "https://openai.com/index/how-agents-are-transforming-work/",
+      "source": "OpenAI",
+      "date": "2026-06-26",
+      "summary": "OpenAI's economic research shows Codex now handles 99.8% of all output tokens inside the company, with non-developer adoption surging 137x and over 25% of users assigning Codex tasks estimated to exceed eight hours of human work.",
+      "title": "How agents are transforming work"
+    },
+    {
+      "url": "https://openai.com/index/hp-frontier-partnership/",
+      "source": "OpenAI",
+      "date": "2026-06-28",
+      "summary": "HP announced an enterprise-wide deployment of OpenAI's Frontier agent platform across 180+ countries, following pilots where a security team reclaimed ~82 hours per week and an engineer moved through 122 pull requests across 43 projects in weeks.",
+      "title": "HP Inc. launches Frontier strategic partnership with OpenAI"
+    }
+  ]
+}

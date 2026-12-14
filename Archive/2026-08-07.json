@@ -1,0 +1,97 @@
+{
+  "date": "2026-08-07",
+  "items": [
+    {
+      "url": "https://x.com/OpenAI/status/2085434712429052386",
+      "source": "OpenAI",
+      "date": "2026-08-07",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We’re making better intelligence easier to access in ChatGPT for everyone: - GPT-5.6 Sol now powers both Instant and deep reasoning for Plus & Pro users, delivering more factual, focused responses. - Free & Go users get unlimited text chats with GPT-5.6 Luna starting tomorrow. https://t.co/JXhmj5GLTH"
+    },
+    {
+      "url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt",
+      "source": "OpenAI",
+      "date": "2026-08-06",
+      "summary": "ChatGPT introduces improved GPT-5.6 Sol with better accuracy and consistency, plus expanded access for free users and unlimited everyday chats with GPT-5.6 Luna.",
+      "title": "Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users"
+    },
+    {
+      "url": "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai",
+      "source": "OpenAI",
+      "date": "2026-08-06",
+      "summary": "OpenAI and the American Psychological Association advance evidence-based guidance, resources, and safeguards for responsible AI use and youth mental health.",
+      "title": "Working with the American Psychological Association on youth mental health and AI"
+    },
+    {
+      "url": "https://openai.com/index/how-the-world-is-putting-chatgpt-to-work",
+      "source": "OpenAI",
+      "date": "2026-08-06",
+      "summary": "New OpenAI Signals data shows how people use ChatGPT worldwide, with country-level insights on adoption, usage trends, and evolving behavior.",
+      "title": "From asking to doing: How the world is putting ChatGPT to work"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2085444245058736363",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-07",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "More time to create more videos: You now have until August 11, 2026 at 11:59pm PT to create 10 Gemini Omni videos at no cost in the app or on web. Have fun!"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2-cyclones/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-06",
+      "summary": "Google DeepMind’s WeatherNext 2 shows state-of-the-art accuracy in cyclone prediction.",
+      "title": "Our WeatherNext 2 AI model demonstrated a massive leap forward in predicting cyclones."
+    },
+    {
+      "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-06",
+      "summary": "WeatherNext enables accurate cyclone forecasts that can give an extra day of warning. Now we are open sourcing the model.",
+      "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2085395442347524506",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-06",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "Predicting cyclones accurately can help save lives - and every hour of lead time counts. Published in @Nature, our AI model WeatherNext achieves state-of-the-art accuracy in forecasting a storm’s track and intensity, giving us a critical extra 24 hours to prepare on average. 🧵 https://t.co/Noht1k1Zl7"
+    },
+    {
+      "url": "https://x.com/AIatMeta/status/2085388945148297322",
+      "source": "Meta AI",
+      "date": "2026-08-06",
+      "summary": "",
+      "platform": "X",
+      "account": "@AIatMeta",
+      "title": "To understand whether we're making genuine progress on reasoning, we entered our AI models in five STEM Olympiad competitions. The results: 🏅 Asian Physics Olympiad (APhO): Perfect score, theory exam 🏅 International Physics Olympiad (IPhO): Perfect score, theory exam 🥇 https://t.co/fh1h8I1d3S"
+    },
+    {
+      "url": "https://huggingface.co/blog/baseten",
+      "source": "Hugging Face",
+      "date": "2026-08-06",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Baseten on Hugging Face Inference Providers 🔥"
+    },
+    {
+      "url": "https://design.minimax.io/",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-08-07",
+      "summary": "A new-generation multimodal AI agent that understands your creative intent and orchestrates image, video, voice and editing models — from idea to finished cut. Local files stay on your machine. Save…",
+      "title": "MiniMax Design"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/47-kimi-k3-vllm-vendor-verifier",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-08-07",
+      "summary": "权重能下，不等于端点还是 K3。Kimi Vendor Verifier 查什么、vLLM 验证路径为何重要，以及没有 GPU 集群时怎么挑托管。",
+      "title": "vLLM 已过 Kimi Vendor Verifier：开源权重不代表每家托管都是真 K3"
+    }
+  ]
+}

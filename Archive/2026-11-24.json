@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-24",
+  "items": [
+    {
+      "url": "https://openai.com/index/introducing-shirudo",
+      "source": "OpenAI",
+      "date": "2026-11-24",
+      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+      "title": "OpenAI and Cisco introduce Shirudo"
+    },
+    {
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "source": "OpenAI",
+      "date": "2026-11-23",
+      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get…",
+      "title": "Connected intelligence for in-house legal"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "source": "OpenAI",
+      "date": "2026-11-23",
+      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+      "title": "Richpanel helps companies automate 50% of support in 30 days"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-24",
+      "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
+      "title": "A more tailored Google Search that’s uniquely yours"
+    },
+    {
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-24",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "title": "Finding faster quantum algorithms with agents and formal verification"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/robotrack",
+      "source": "Hugging Face",
+      "date": "2026-11-24",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "RoboTrack: Point tracking for real-world robotic manipulation"
+    },
+    {
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "source": "Hugging Face",
+      "date": "2026-11-23",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "How to build and maintain an agentic evaluation"
+    },
+    {
+      "url": "https://platform.minimax.io/docs/guides/models-intro",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-11-24",
+      "summary": "Overview of MiniMax AI models and their capabilities",
+      "title": "Developer Docs"
+    },
+    {
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-11-24",
+      "summary": "MiniMax Open Platform developer documentation with model API references, integration guides, tool setup, and billing information for building AI applications.",
+      "title": "Pricing"
+    },
+    {
+      "url": "https://status.minimax.io/",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-11-24",
+      "summary": "Welcome to minimax's home for real-time and historical data on system performance.",
+      "title": "Status"
+    },
+    {
+      "url": "https://www.minimax.io/careers",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-11-24",
+      "summary": "MiniMax is hiring passionate talent in AI. Join us to build the next generation of artificial general intelligence. Campus, social, and internship opportunities available.",
+      "title": "Careers"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/web_tools/#search-while-thinking",
+      "source": "DeepSeek",
+      "date": "2026-11-24",
+      "summary": "DeepSeek 提供两个服务端工具，在对话中提供与 DeepSeek 网页端相同的联网搜索、深度思考搜索与阅读链接。是否联网由模型判断，搜索和抓取都在服务端完成，客户端不需要执行任何工具。",
+      "title": "深度思考搜索"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot/#demo",
+      "source": "DeepSeek",
+      "date": "2026-11-24",
+      "summary": "DeepSeek API 提供与 DeepSeek 网页端和 App 一致的对话能力：联网搜索、深度思考搜索、文件输入、阅读链接，以及基础的模型内容安全风控。你可以用它们构建自己的 Chatbot。",
+      "title": "演示客户端"
+    }
+  ]
+}

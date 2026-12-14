@@ -1,0 +1,40 @@
+{
+  "date": "2026-09-18",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/life-sciences-verification-program",
+      "source": "Anthropic",
+      "date": "2026-09-18",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Sep 17, 2026AnnouncementsIntroducing the Life Sciences Verification Program"
+    },
+    {
+      "url": "https://openai.com/index/cooley-gopublic",
+      "source": "OpenAI",
+      "date": "2026-09-17",
+      "summary": "Cooley built GO Public with ChatGPT Work to bring intelligence to the IPO process, helping lawyers surface issues earlier and focus judgment where it matters most.",
+      "title": "How Cooley is accelerating IPO work with ChatGPT"
+    },
+    {
+      "url": "https://openai.com/index/astra-for-law",
+      "source": "OpenAI",
+      "date": "2026-09-17",
+      "summary": "OpenAI for Law brings frontier intelligence for law, custom firm workflows, connected legal data sources, and legal-grade controls for confidential client work.",
+      "title": "Introducing Astra for Law"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-un-data-commons-platform/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-18",
+      "summary": "UN System Data Commons Data webpage",
+      "title": "Making global data easier to explore"
+    },
+    {
+      "url": "https://www.volcengine.com/activity/agentplan?_vtm_=a441938.b105393.c854860_0.d562002_13.0.385_7680906253586056767",
+      "source": "字节跳动 (豆包)",
+      "date": "2026-09-18",
+      "summary": "方舟 Agent Plan，超全模态模型与 Harness 升级，开启 Agent 全新体验",
+      "title": "方舟 Agent Plan 首月 9.9 元起"
+    }
+  ]
+}

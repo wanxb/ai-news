@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-18",
+  "items": [
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "source": "OpenAI",
+      "date": "2026-11-18",
+      "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
+      "title": "Introducing GPT-6.2 Astra and Sol"
+    },
+    {
+      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+      "source": "OpenAI",
+      "date": "2026-11-17",
+      "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
+      "title": "Strengthening NATO and allied cyber defenses with AI"
+    },
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+      "source": "OpenAI",
+      "date": "2026-11-17",
+      "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
+      "title": "Introducing ChatGPT for Sales"
+    },
+    {
+      "url": "https://openai.com/index/astra-law-6-2",
+      "source": "OpenAI",
+      "date": "2026-11-17",
+      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "title": "Astra for Law leads in legal intelligence"
+    },
+    {
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "source": "OpenAI",
+      "date": "2026-11-17",
+      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+      "title": "Introducing OpenAI for Chile"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-18",
+      "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
+      "title": "Put Gemini to work for you"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-18",
+      "summary": "Glowing DNA double helix made of light particles, with floating A, C, T, and G letters on a dark background.",
+      "title": "How genome mapping can help researchers better understand disease"
+    },
+    {
+      "url": "https://x.ai/news/grok-bot-accounting",
+      "source": "xAI (Grok)",
+      "date": "2026-11-16",
+      "summary": "Five Grok Bots at SpaceXSI each own an accounting job end to end, from provisioning a customer account to collecting payment. They only involve a person when the work needs judgment.",
+      "title": "Product·Nov 16, 2026Building an accounting team with Grok Bot"
+    }
+  ]
+}

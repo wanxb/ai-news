@@ -1,0 +1,47 @@
+{
+  "date": "2026-09-30",
+  "items": [
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-1-sol",
+      "source": "OpenAI",
+      "date": "2026-09-29",
+      "summary": "Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.",
+      "title": "Introducing GPT-6.1 Sol"
+    },
+    {
+      "url": "https://openai.com/index/devday-2026-recap",
+      "source": "OpenAI",
+      "date": "2026-09-29",
+      "summary": "Explore more than 20 announcements from OpenAI DevDay 2026, including GPT-6 Astra, ChatGPT, Codex, APIs, security, and new tools for builders.",
+      "title": "DevDay 2026 Recap"
+    },
+    {
+      "url": "https://openai.com/index/introducing-dots",
+      "source": "OpenAI",
+      "date": "2026-09-29",
+      "summary": "Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.",
+      "title": "Introducing dots"
+    },
+    {
+      "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
+      "source": "OpenAI",
+      "date": "2026-09-29",
+      "summary": "Our early guidelines for safety cases in frontier AI training cover technical safeguards, operational practices, and investigating misalignment incidents",
+      "title": "Towards safety cases for frontier AI training"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/kumo-tabular",
+      "source": "Hugging Face",
+      "date": "2026-09-29",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "NVIDIA Kumo Tabular Sets a New Accuracy-Efficiency Frontier for Tabular Prediction"
+    },
+    {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+      "source": "Hugging Face",
+      "date": "2026-09-29",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
+      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents"
+    }
+  ]
+}

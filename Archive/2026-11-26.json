@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-26",
+  "items": [
+    {
+      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "source": "Hugging Face",
+      "date": "2026-11-26",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "Where scientists draw the line on AI agents"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "source": "Hugging Face",
+      "date": "2026-11-25",
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "title": "An Indic Voice Agent with CUGA"
+    },
+    {
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "source": "Hugging Face",
+      "date": "2026-11-25",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
+    }
+  ]
+}

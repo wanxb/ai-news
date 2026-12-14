@@ -1,0 +1,276 @@
+{
+  "date": "2026-07-29",
+  "items": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2082228994653696371",
+      "source": "Anthropic",
+      "date": "2026-07-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "We support this petition, signed by our CEO, several co-founders, and senior staff. Our own research on recursive self-improvement, published last month, points to the need for tools to deliberately pace the frontier of AI development so society can prepare. We’re glad to see"
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2082153297670992134",
+      "source": "Anthropic",
+      "date": "2026-07-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "New Anthropic research: Discovering cryptographic weaknesses with Claude. Claude Mythos Preview has helped our researchers find weaknesses in cryptographic algorithms—the mathematical methods that are used to keep data private. Read more: https://t.co/TYKLjb3Q7V"
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2081864750296658008",
+      "source": "Anthropic",
+      "date": "2026-07-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "There’s been a lot of speculation about where we stand on open-weights models. We’ve outlined our views in full here: https://t.co/NtXQuWm2g5"
+    },
+    {
+      "url": "https://www.anthropic.com/news/claude-opus-5",
+      "source": "Anthropic",
+      "date": "2026-07-29",
+      "summary": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
+      "title": "Introducing Claude Opus 5ProductJul 24, 2026Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work."
+    },
+    {
+      "url": "https://www.anthropic.com/news/position-open-weights-models",
+      "source": "Anthropic",
+      "date": "2026-07-29",
+      "summary": "Anthropic CEO Dario Amodei on open-weights models",
+      "title": "Jul 27, 2026AnnouncementsOur position on open-weights models"
+    },
+    {
+      "url": "https://www.anthropic.com/news/cognizant-anthropic",
+      "source": "Anthropic",
+      "date": "2026-07-29",
+      "summary": "Cognizant embeds Claude across its platforms, with 30,000+ associates trained, and becomes a Global Premier Partner in the Claude Partner Network.",
+      "title": "Jul 27, 2026AnnouncementsCognizant and Anthropic expand their partnership to bring Claude to enterprise clients"
+    },
+    {
+      "url": "https://www.anthropic.com/news/economic-futures-research-fund-agenda",
+      "source": "Anthropic",
+      "date": "2026-07-29",
+      "summary": "We’re committing $200 million to the Anthropic Economic Futures Research Fund to support ambitious external research.",
+      "title": "Jul 22, 2026Economic ResearchA research agenda for the Economic Futures Research Fund"
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropic-economic-index-connector",
+      "source": "Anthropic",
+      "date": "2026-07-29",
+      "summary": "We're launching the Anthropic Economic Index connector for Claude, which lets anyone explore the data directly.",
+      "title": "Jul 22, 2026ProductAsk Claude about the Anthropic Economic Index"
+    },
+    {
+      "url": "https://www.anthropic.com/news/donation-public-first-action",
+      "source": "Anthropic",
+      "date": "2026-07-29",
+      "summary": "Anthropic is contributing an additional $20 million to Public First Action, bringing our total support to $40 million.",
+      "title": "Jul 21, 2026AnnouncementsAnthropic is donating another $20 million to Public First Action"
+    },
+    {
+      "url": "https://openai.com/index/scientific-computing-agentic-ai",
+      "source": "OpenAI",
+      "date": "2026-07-29",
+      "summary": "A new field report shows how scientists use AI coding agents to modernize scientific computing, accelerating software development and discovery in genomics and beyond.",
+      "title": "Scientific computing in the age of agentic AI"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2082263717916586117",
+      "source": "OpenAI",
+      "date": "2026-07-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We quietly released the open-source Codex Security CLI, but Hacker News found it before we had a chance to share it here... You can now use it to scan repositories, track findings across runs, verify fixes, and add security checks to CI/CD. This is an early release, and we're https://t.co/4AbAn1ZRym"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2082208694142730340",
+      "source": "OpenAI",
+      "date": "2026-07-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "At the core of our mission is working through how to ensure increasingly powerful AI benefits everyone. We believe that, at some point in the future, AI acceleration for frontier model development may be so high that the world will need to pace the rate of AI advancement. We"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2082152074071228702",
+      "source": "OpenAI",
+      "date": "2026-07-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "Coding agents are helping scientists spend more time advancing research, taking on everything from routine maintenance and targeted optimization to complete redesigns and new systems. While agents can reliably execute on ambitious projects, researchers must still define the https://t.co/ZJmRXrRAbC"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2082146058017321257",
+      "source": "OpenAI",
+      "date": "2026-07-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We're opening applications for the OpenAI Student Collective—a program for undergraduate Campus Leads bringing AI innovation to their campuses. Campus Leads will work directly with OpenAI and receive hands-on training, funding, credits, swag, and access to a global community of https://t.co/aJdwFBQm3c"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api-3-6-flash-hooks/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-29",
+      "summary": "Managed Agents Gemini 3.6 Flash, Hooks and Triggers",
+      "title": "Gemini API Managed Agents: 3.6 Flash, hooks, and more"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-real-world-tips/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-28",
+      "summary": "Illustration of a black magnifying glass in a white circle on green grass surrounded by items related to fun activities like tennis and games",
+      "title": "5 ways AI Mode in Search helps you enjoy the real world"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/dinner-party-hosting-tips/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-28",
+      "summary": "An illustrated black magnifying glass with a sparkle in a white circle surrounded by a dinner party tablescape",
+      "title": "5 ways to host the ultimate dinner party with Google Search"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2081866612005892254",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Prompt Like a Pro returns to the Gemini Discord server this week. A member of the Gemini team will spotlight some of your real life use cases and offer tips and techniques to take them to the next level. Join us to polish up your prompting skills and make the most of features"
+    },
+    {
+      "url": "https://x.com/MicrosoftAI/status/2081796647135166547",
+      "source": "Microsoft",
+      "date": "2026-07-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@MicrosoftAI",
+      "title": "Introducing MAI-Cyber-1-Flash, our new in-house cybersecurity model running inside of MDASH, our multi-agent harness that detects and remediates vulnerabilities across large-scale code bases. MDASH: MAI-Cyber-1-Flash+GPT-5.4 model combination out-performs Mythos by 12 points on https://t.co/qHz5Ika6Fz"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/olmoearth-infrastructure",
+      "source": "Hugging Face",
+      "date": "2026-07-29",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "The OlmoEarth Platform: Geospatial inference at planetary scale"
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm2-5-encoders",
+      "source": "Hugging Face",
+      "date": "2026-07-28",
+      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "title": "LFM2.5-Encoders for Fast Long-Context Inference on CPU"
+    },
+    {
+      "url": "https://x.com/huggingface/status/2082122787880333596",
+      "source": "Hugging Face",
+      "date": "2026-07-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@huggingface",
+      "title": "Training Agents 3: Learn how to do train a local/ open weight agent with reinforcement learning https://t.co/HKpiDR7iXG"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2082164011953803767",
+      "source": "NVIDIA",
+      "date": "2026-07-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "How to Train Open Models with RL on Prime Intellect | Nemotron Labs https://t.co/Uzt9Qg0agS"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2082133936067752136",
+      "source": "NVIDIA",
+      "date": "2026-07-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Run GenAI Locally on NVIDIA Jetson | NVIDIA Jetson AI Lab https://t.co/5glDcdWXOP"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2081862555220279601",
+      "source": "NVIDIA",
+      "date": "2026-07-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "10 million downloads and counting for NVIDIA Cosmos models on @huggingface. 🤗 This milestone belongs to the developers and researchers using open world foundation models to build robots, autonomous vehicles and other physical AI systems. Thank you for downloading, https://t.co/f93W0XSzKy"
+    },
+    {
+      "url": "https://x.ai/news/grok-build-mode",
+      "source": "xAI (Grok)",
+      "date": "2026-07-29",
+      "summary": "Create and share websites, apps, games, and interactive dashboards. Now in Early Beta for SuperGrok Heavy subscribers on grok.com, iOS, and Android.",
+      "title": "Jul 28, 2026Introducing Build Mode"
+    },
+    {
+      "url": "https://x.ai/news/grok-github-copilot",
+      "source": "xAI (Grok)",
+      "date": "2026-07-29",
+      "summary": "Grok 4.5, our smartest coding model, is now available in GitHub Copilot.",
+      "title": "Jul 28, 2026Grok 4.5 in GitHub Copilot"
+    },
+    {
+      "url": "https://x.ai/news/introducing-google-workspace-addon",
+      "source": "xAI (Grok)",
+      "date": "2026-07-29",
+      "summary": "Use the Grok add-on for Google Workspace to work directly in Sheets, Slides, and Docs.",
+      "title": "Jul 24, 2026Grok in Google Workspace"
+    },
+    {
+      "url": "https://x.ai/news/workflows",
+      "source": "xAI (Grok)",
+      "date": "2026-07-29",
+      "summary": "Grok Build can now write and run workflows: orchestration scripts that fan a task out across hundreds of parallel agents, verify the results, and report back in one background run.",
+      "title": "Jul 23, 2026Workflows in Grok Build"
+    },
+    {
+      "url": "https://x.ai/news/grok-4-5-everywhere",
+      "source": "xAI (Grok)",
+      "date": "2026-07-29",
+      "summary": "Grok 4.5, our most intelligent model yet, is now on grok.com, X, iOS, and Android.",
+      "title": "Bringing Grok 4.5 to iOS, Android, Web, and XGrok 4.5, our most intelligent model yet, is now on grok.com, X, iOS, and Android.Jul 22, 2026"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/38-kimi-k3-self-host-vllm-day0",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-27",
+      "summary": "想自己跑 Kimi K3？先分清两件事：集群级 vLLM day-0 准备，和「游戏本一键 Ollama」——权重还在 Upcoming 时该怎么做。",
+      "title": "Kimi K3 首日自托管：vLLM 正经路径 vs Ollama 笔记本幻觉"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/39-kimi-k3-weights-live",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-27",
+      "summary": "Kimi K3 开源权重已在 Hugging Face 上线（2026-07-27）。官方下载入口、2.8T/104B 规格、Kimi K3 License，以及该自托管还是继续用 API。",
+      "title": "Kimi K3 Hugging Face 下载：开源权重已上线"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/37-kimi-k3-api-pricing-cost-control",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-26",
+      "summary": "K3 不是免费聊天那条路。把 $0.30 / $3 / $15 价卡讲明白：缓存何时省钱、满血 thinking 何时烧钱、什么时候该换更便宜的 Kimi 型号。",
+      "title": "Kimi K3 API 定价：缓存命中、$0.30/$3/$15 与控费实操"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/36-how-to-use-kimi-k3",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-24",
+      "summary": "信息流全是 Kimi K3。这周实用地图：App/免费试用怎么开、订阅暂停卡住怎么办、API 何时值得付、7 月 27 日权重出来前可以先忽略什么。",
+      "title": "这周怎么用 Kimi K3：App、免费试用、API 与编程"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/35-kimi-k3-subscription-paused-access",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-07-22",
+      "summary": "想付费上 Kimi K3 却卡住？谁受影响、免费试用/API/老会员还能不能用、7 月 27 日开源权重又怎么改计划——一篇说清。",
+      "title": "Kimi K3 新会员暂停开通：这周到底还能怎么用"
+    }
+  ]
+}

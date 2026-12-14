@@ -1,0 +1,118 @@
+{
+  "date": "2026-09-02",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/enterprise-frontier-safeguards",
+      "source": "Anthropic",
+      "date": "2026-09-02",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Sep 1, 2026AnnouncementsDeveloping Enterprise Frontier Safeguards with our customers"
+    },
+    {
+      "url": "https://openai.com/index/ai-native-company-workflows",
+      "source": "OpenAI",
+      "date": "2026-09-02",
+      "summary": "Basis, Clay, and Exa Labs use AI agents to improve onboarding, account management, and developer integrations. See what enterprise leaders can apply.",
+      "title": "How AI-native companies turn workflows into operating capability"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2094885578173260259",
+      "source": "OpenAI",
+      "date": "2026-09-02",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "As we prepare to release Astra, we’re focused on making increasingly capable AI safe and broadly accessible. Astra represents a significant advance in cybersecurity capability, reaching the Critical threshold under our Preparedness Framework. We're previewing how we evaluated"
+    },
+    {
+      "url": "https://openai.com/index/path-to-astra",
+      "source": "OpenAI",
+      "date": "2026-09-01",
+      "summary": "Astra is the first OpenAI model to meet the Critical cybersecurity capability threshold under the Preparedness Framework, with stronger safeguards for release.",
+      "title": "Path to Astra: critical capabilities and frontier safeguards"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources",
+      "source": "OpenAI",
+      "date": "2026-09-01",
+      "summary": "ChatGPT can now connect to trusted healthcare data, helping clinicians securely access patient context, medical research, and more.",
+      "title": "Healthcare organizations can now connect EHR and additional industry data to ChatGPT"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/google-ai-updates-august-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-02",
+      "summary": "Transitioning cards: 1. Text \"Gemini 3.7 Flash\" next to the Gemini logo icon; 2. a photo of a pixel phone; 3. Google Gemini logo above the text \"Claim your student plan for 1 year at no cost\"",
+      "title": "The latest AI news we announced in August 2026"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/workspace/google-pics/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-02",
+      "summary": "Collage of images created by Google Pics, with the text \"Say hello to Google Pics\" on top",
+      "title": "Try Google Pics: Easy image creation and editing in Google Workspace"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-extreme-weather-cyclone-predictions/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-02",
+      "summary": "On the left: A blue background with black text saying 'Google' and 'Ask a scientist about predicting cyclones.' On the right: Two Googlers in a virtual interview about cyclone prediction",
+      "title": "Ask a Scientist: How do researchers use AI to predict a cyclone?"
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-agentic-video-in-gemini/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-02",
+      "summary": "We’re launching agentic video understanding across our latest Gemini models for improved accuracy and lower costs and token usage.",
+      "title": "Introducing agentic video understanding with Gemini"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2094840179676660097",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-02",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "We’re bringing agentic video understanding to our latest Gemini models. They can now analyze videos with better accuracy while using up to 88% fewer tokens. 🧵 https://t.co/ZTjlaLk7tX"
+    },
+    {
+      "url": "https://x.com/AIatMeta/status/2094839236016976028",
+      "source": "Meta AI",
+      "date": "2026-09-02",
+      "summary": "",
+      "platform": "X",
+      "account": "@AIatMeta",
+      "title": "Introducing Muse Voice Transcribe, the first real-time audio perception model from Meta Superintelligence Labs. Muse Voice Transcribe delivers real-time streaming ASR, diarization with 20+ speakers, and endpointing. It’s multilingual with seamless code-switching and improves https://t.co/x6rfDI5ocB"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/benchmirt",
+      "source": "Hugging Face",
+      "date": "2026-09-02",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "BenchMIRT: What are LLM benchmarks actually measuring?"
+    },
+    {
+      "url": "https://huggingface.co/blog/webgpu-kernels",
+      "source": "Hugging Face",
+      "date": "2026-09-01",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI"
+    },
+    {
+      "url": "https://x.com/xai/status/2094820933689295076",
+      "source": "xAI (Grok)",
+      "date": "2026-09-02",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "LatchBio evaluated Grok’s performance on biosecurity monitoring and adversarial biological tasks. They found that Grok 4.6 correctly detects and refuses dangerous queries, including maliciously obfuscated biological tasks, while also allowing beneficial scientific queries to be"
+    },
+    {
+      "url": "https://x.ai/news/biosafety-at-the-frontier",
+      "source": "xAI (Grok)",
+      "date": "2026-09-02",
+      "summary": "LatchBio evaluated Grok's performance on biosecurity monitoring and adversarial biological tasks. They found that Grok 4.6 detects and refuses dangerous queries more reliably than any other frontier…",
+      "title": "Sep 1, 2026Biosecurity at the frontier"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-07-14",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/claude-for-teachers",
+      "source": "Anthropic",
+      "date": "2026-07-14",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "title": "Jul 14, 2026ProductIntroducing Claude for Teachers"
+    },
+    {
+      "url": "https://www.anthropic.com/news/canadian-ai-research",
+      "source": "Anthropic",
+      "date": "2026-07-14",
+      "summary": "Anthropic is committing $10M to Canadian research institutions to fund the next generation of AI research.",
+      "title": "Jul 14, 2026AnnouncementsAnthropic commits $10 million to Canadian AI research"
+    },
+    {
+      "url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
+      "source": "OpenAI",
+      "date": "2026-07-14",
+      "summary": "Learn how enterprises can manage AI investments in the agentic era by measuring useful work per dollar, improving efficiency, and scaling high-value workflows.",
+      "title": "How to manage AI investments in the agentic era"
+    },
+    {
+      "url": "https://openai.com/academy/codex-for-work/how-data-science-teams-use-codex",
+      "source": "OpenAI",
+      "date": "2026-07-14",
+      "summary": "See how data science teams can use ChatGPT Work to build root-cause briefs, impact readouts, KPI memos, scoped analyses, and dashboard specs from real work inputs.",
+      "title": "How data science teams use ChatGPT Work"
+    },
+    {
+      "url": "https://openai.com/academy/codex-for-work/how-sales-teams-use-codex",
+      "source": "OpenAI",
+      "date": "2026-07-14",
+      "summary": "See how sales teams can use ChatGPT Work to create pipeline briefs, meeting prep packets, forecast reviews, account plans, and stalled-deal diagnoses from real work inputs.",
+      "title": "How sales teams use ChatGPT Work"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/google-images-25th-anniversary/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-14",
+      "summary": "Google Images logo surrounded by illustrations of people searching for different images",
+      "title": "Celebrating 25 years of visual search innovation"
+    },
+    {
+      "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-13",
+      "summary": "Google and AIM launched ATL Saathi, a Gemini-powered AI tool empowering Indian educators in robotics labs.",
+      "title": "Empowering India’s next generation of innovators with ATL Saathi"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/nemotron-open-models-ai-trust-control-customize/",
+      "source": "NVIDIA",
+      "date": "2026-07-14",
+      "summary": "Enterprises have plenty of powerful models to choose from. The real test is whether the AI an enterprise builds uniquely addresses the needs of the business: improving workflows, tapping into domain…",
+      "title": "Nemotron Labs: How Open Models Give Enterprises and Nations AI They Can Trust, Control and Customize"
+    }
+  ]
+}

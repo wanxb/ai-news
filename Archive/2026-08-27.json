@@ -1,0 +1,133 @@
+{
+  "date": "2026-08-27",
+  "items": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2092661573223657834",
+      "source": "Anthropic",
+      "date": "2026-08-27",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "For the first time, we’ve given external researchers a way to study AI’s impacts using real, privacy-preserved Claude usage data. To date, this work has only been possible within AI labs. We can’t tell the whole story alone, so we opened up our tools. https://t.co/suLJcARAu1"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2092691861773160673",
+      "source": "OpenAI",
+      "date": "2026-08-27",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We have conducted a thorough investigation into the Hugging Face incident. We are releasing a technical report and accompanying blog post that reconstruct the agents’ activity, explain why existing safeguards failed, and detail how we’re preventing recurrence."
+    },
+    {
+      "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
+      "source": "OpenAI",
+      "date": "2026-08-26",
+      "summary": "ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff.",
+      "title": "Bringing ChatGPT for Teachers to more U.S. school districts"
+    },
+    {
+      "url": "https://openai.com/index/learning-never-stops",
+      "source": "OpenAI",
+      "date": "2026-08-26",
+      "summary": "OpenAI’s new report explores how students and educators use ChatGPT to make learning more continuous, with support that extends beyond the classroom.",
+      "title": "Learning never stops: How AI makes learning continuous"
+    },
+    {
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
+      "source": "OpenAI",
+      "date": "2026-08-26",
+      "summary": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment.",
+      "title": "The Hugging Face incident and the road ahead"
+    },
+    {
+      "url": "https://openai.com/index/loveholidays",
+      "source": "OpenAI",
+      "date": "2026-08-26",
+      "summary": "Discover how loveholidays uses OpenAI Codex to make software development accessible across the business, helping teams turn ideas into products faster.",
+      "title": "How loveholidays is making everyone a builder with Codex"
+    },
+    {
+      "url": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-27",
+      "summary": "Now you can get more intelligent speech-to-text transcription with Gemini 3.5 Transcribe.",
+      "title": "Intelligent transcription with Gemini 3.5 Transcribe"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2092659221477077101",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-27",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "Gemini 3.5 Transcribe is our latest speech-to-text model for precise and intelligent transcriptions. 🧵 https://t.co/24IDhwBtl7"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2092660089509314735",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-27",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "Today we’re introducing Gemini 3.5 Transcribe, our latest transcription model built for incredibly precise, smart dictation across your favorite apps and devices. Remember when traditional speech-to-text meant shouting over background noise, constantly hitting backspace to fix https://t.co/WbFoDw0JwM"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2092661911120978024",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-27",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Gemini Live is moving beyond conversation to handle complex tasks on your behalf. With new features in Live like Daily Brief, Gemini Spark, Personal Intelligence, and @Gmail inbox management, you can talk through your day and delegate your to-dos without missing a beat. 🧵"
+    },
+    {
+      "url": "https://x.com/huggingface/status/2092727360584135026",
+      "source": "Hugging Face",
+      "date": "2026-08-27",
+      "summary": "",
+      "platform": "X",
+      "account": "@huggingface",
+      "title": "We use Inkling-Small to turn paper abstracts into quick, useful summaries. open weights × open science 🤝 https://t.co/UVbAkpri7l"
+    },
+    {
+      "url": "https://huggingface.co/blog/train-multi-vector-encoder",
+      "source": "Hugging Face",
+      "date": "2026-08-26",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2092662629785575913",
+      "source": "NVIDIA",
+      "date": "2026-08-27",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Congrats to @Alibaba_Qwen on releasing Qwen3.8-Flash-Next, an experimental open-weight model that previews the Qwen4 architecture. We’ve got Day 0 support to fine-tune with NVIDIA NeMo AutoModel and NeMo RL, plus recipes to run it with @sgl_project, @vllm_project and"
+    },
+    {
+      "url": "https://x.com/xai/status/2092644384730972669",
+      "source": "xAI (Grok)",
+      "date": "2026-08-27",
+      "summary": "",
+      "platform": "X",
+      "account": "@xai",
+      "title": "Use Grok Voice models in LiveKit to build useful voice agents with full support for ZDR"
+    },
+    {
+      "url": "https://x.ai/news/grok-4-6-microsoft-foundry",
+      "source": "xAI (Grok)",
+      "date": "2026-08-27",
+      "summary": "Grok 4.6 is now available via Microsoft Foundry.",
+      "title": "Aug 26, 2026Grok 4.6 on Microsoft Foundry"
+    },
+    {
+      "url": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash",
+      "source": "智谱 AI (GLM)",
+      "date": "2026-08-27",
+      "summary": "视觉驱动的 UI Coding：从参考素材到完整应用",
+      "title": "GLM-5.3-Flash"
+    }
+  ]
+}

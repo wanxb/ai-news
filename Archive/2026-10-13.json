@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-13",
+  "items": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/health/ai-health-research/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-10-13",
+      "summary": "A healthcare professional sits at a desk reviewing mammogram scans and medical diagrams on dual computer monitors.",
+      "title": "Applying technology to understand and treat disease"
+    },
+    {
+      "url": "https://x.ai/news/x-subscription",
+      "source": "xAI (Grok)",
+      "date": "2026-10-12",
+      "summary": "Grok, Grok Bot, Cursor, and X Premium, all on one plan.",
+      "title": "Product·Oct 12, 2026Introducing The X Subscription"
+    },
+    {
+      "url": "https://exp.volcengine.com/ark/gen_video?model=doubao-seedance-2-5-260628&copyrightMode=1",
+      "source": "字节跳动 (豆包)",
+      "date": "2026-10-13",
+      "summary": "火山引擎 AI 体验中心正式开放 Seedance 2.0 视频生成模型与 Seedream 5.0 视觉大模型在线体验！实现电影级声画同步视频、超高清 AI 绘图。立即加入，免费领取 50 万 Tokens 权益，抢先体验豆包大模型2.0。",
+      "title": "Seedance X 周星驰经典电影 IP"
+    }
+  ]
+}

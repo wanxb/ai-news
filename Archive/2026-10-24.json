@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-24",
+  "items": [
+    {
+      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+      "source": "OpenAI",
+      "date": "2026-10-24",
+      "summary": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
+      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)"
+    },
+    {
+      "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
+      "source": "OpenAI",
+      "date": "2026-10-23",
+      "summary": "OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.",
+      "title": "Securing our frontier model training environment"
+    },
+    {
+      "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
+      "source": "OpenAI",
+      "date": "2026-10-23",
+      "summary": "OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support a more resilient digital ecosystem.",
+      "title": "OpenAI and Poland’s NASK partner to advance AI safety and security"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/litpivot",
+      "source": "Hugging Face",
+      "date": "2026-10-24",
+      "summary": "A Blog post by Ai2 on Hugging Face",
+      "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape"
+    },
+    {
+      "url": "https://huggingface.co/blog/torch-neuronx-model-support",
+      "source": "Hugging Face",
+      "date": "2026-10-23",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Does Your Model Run on AWS Trainium? Look It Up"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/60-kimi-k3-1-pro",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-10-24",
+      "summary": "Kimi K3.1 Pro 正式上线，比 K3 便宜三分之一：每百万 token 输入 $2、输出 $10，上下文 1M。API ID、Highspeed 版、跑分和谁该换，一次看清。",
+      "title": "Kimi K3.1 Pro 发布：比 K3 更便宜，跑分如何、该不该换"
+    },
+    {
+      "url": "https://kimi-k2.org/zh/blog/59-kimi-k3-1-release",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-10-23",
+      "summary": "Kimi K3.1 目前还没有正式发布。这里梳理泄露信息、预告视频和 Kimi 自家文档实际透露了哪些内容，以及在它上线之前，你该怎么继续用 K3。",
+      "title": "Kimi K3.1 发布时间：正式上线前，我们目前知道什么"
+    }
+  ]
+}

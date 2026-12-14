@@ -1,0 +1,126 @@
+{
+  "date": "2026-08-12",
+  "items": [
+    {
+      "url": "https://x.com/OpenAI/status/2087231350134980830",
+      "source": "OpenAI",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "Now in preview: The ChatGPT desktop app for Linux. Use ChatGPT, ChatGPT Work, and Codex where you already work and build, with your projects and browser workflows on supported Linux systems. https://t.co/OtsPt5N5QC"
+    },
+    {
+      "url": "https://openai.com/index/testing-ads-in-chatgpt",
+      "source": "OpenAI",
+      "date": "2026-08-11",
+      "summary": "OpenAI begins testing ads in ChatGPT to support free access, with clear labeling, answer independence, strong privacy protections, and user control.",
+      "title": "Testing ads in ChatGPT"
+    },
+    {
+      "url": "https://openai.com/index/daybreak-models-are-now-available-on-aws",
+      "source": "OpenAI",
+      "date": "2026-08-11",
+      "summary": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
+      "title": "Daybreak models are now available on AWS"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-12",
+      "summary": "AMIE promotional video",
+      "title": "AMIE, our research medical AI system, demonstrates real-time clinical video consultation capabilities in a first-of-its-kind study."
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2087279317172777169",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "Tomorrow is the total solar eclipse 🌑☀️ Whether you’re in the path of totality across Greenland, Iceland, and Spain, or watching the partial phases online, we’ve got you covered. The interactive 3D visualizer built in @GoogleAIStudio lets you follow the Moon's shadow across the https://t.co/Ttu58vJYR8"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2087229532382347277",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "One billion monthly Gemini users and counting. This makes the Gemini app Google's fastest growing product ever, and we couldn’t have done it without this amazing community."
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2087268836424982954",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Last chance! Reminder that you can create up to 10 videos with Gemini Omni at no cost through 11:59pm PT tonight (8/11). Some inspiration from the community to get you started 👇"
+    },
+    {
+      "url": "https://x.com/MistralAI/status/2087305196841922782",
+      "source": "Mistral",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@MistralAI",
+      "title": "☁️Mistral is bringing together the inference infrastructure, open models, and long-term commitments Europe needs to control its AI future, and setting a roadmap for the world. 🧵: https://t.co/LeP53uBUES https://t.co/JjluVwJecj"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/altk-evolve-sldd",
+      "source": "Hugging Face",
+      "date": "2026-08-11",
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "title": "Thinking of ACE? We Can Do It with Fewer Tokens"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2087237881903616194",
+      "source": "NVIDIA",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Run Open Models Locally: Nemotron 3 Ultra on DGX Station | Nemotron Labs https://t.co/fOHrFGpOCl"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2087207501485969680",
+      "source": "NVIDIA",
+      "date": "2026-08-12",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Learn Robot Manipulation with LeRobot and ROS 2 | NVIDIA Jetson AI Lab https://t.co/RiaYWP39eg"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/local-ai-open-source-models-agents-nemotron/",
+      "source": "NVIDIA",
+      "date": "2026-08-11",
+      "summary": "The open source ecosystem is making it easier for AI enthusiasts and developers to build, customize and run increasingly capable agents locally.  Throughout August, NVIDIA is celebrating the partners…",
+      "title": "NVIDIA and Local AI Community Fuel Open Source Models and Intelligent Agents"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/",
+      "source": "NVIDIA",
+      "date": "2026-08-11",
+      "summary": "As AI shifts from chatbots to autonomous agents, open models are serving market demands for full control over where AI runs and how it’s deployed and evolves. Today, NVIDIA is expanding its Nemotron…",
+      "title": "NVIDIA Nemotron 3.5 Lightning and NeMo Switchyard Deliver Faster, Smarter, More Efficient Agentic AI"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2087162151995629926",
+      "source": "NVIDIA",
+      "date": "2026-08-11",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Introducing NVIDIA Nemotron 3.5 Lightning⚡ An open 30B MoE model with 3B active parameters, built for always-on agents to complete high-volume, specialized tasks faster. It delivers up to 4x the output speed of similar-sized models. https://t.co/ENWrZe76pU"
+    },
+    {
+      "url": "https://x.ai/news/introducing-grok-bot",
+      "source": "xAI (Grok)",
+      "date": "2026-08-12",
+      "summary": "Grok Bot is your team of always-on agents. They have their own computer, work inside tools and apps like you do, and keep working 24/7.",
+      "title": "Aug 11, 2026Early betaIntroducing Grok BotAug 11, 2026Early betaIntroducing Grok BotGrok Bot is your team of always-on agents. They have their own computer, work inside tools and apps like you do, and keep working 24/7.Read More"
+    }
+  ]
+}

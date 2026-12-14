@@ -1,0 +1,33 @@
+{
+  "date": "2026-09-25",
+  "items": [
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-25",
+      "summary": "Gemini 3.8 Live with Live Avatar brings near real-time visual presence to Gemini’s conversational AI.",
+      "title": "Introducing Gemini 3.8 Live with Live Avatar"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-09-24",
+      "summary": "A yellow, red, and blue gradient background with the words Project Suncatcher overlaid",
+      "title": "Behind Project Suncatcher, our moonshot to put AI in space"
+    },
+    {
+      "url": "https://huggingface.co/blog/LiquidAI/lfm2-5-vl-dspark",
+      "source": "Hugging Face",
+      "date": "2026-09-24",
+      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "title": "Accelerating vision-language models with LFM2.5-VL-DSpark"
+    },
+    {
+      "url": "https://status.deepseek.com/",
+      "source": "DeepSeek",
+      "date": "2026-09-25",
+      "summary": "Real-time status updates for DeepSeek",
+      "title": "API 服务状态"
+    }
+  ]
+}

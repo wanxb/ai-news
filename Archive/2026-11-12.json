@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-12",
+  "items": [
+    {
+      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
+      "source": "OpenAI",
+      "date": "2026-11-12",
+      "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
+      "title": "Gilbert + Tobin rethinks the business of law with AI"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-plus-for-veterans",
+      "source": "OpenAI",
+      "date": "2026-11-11",
+      "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
+      "title": "ChatGPT Plus for veterans and servicemembers"
+    },
+    {
+      "url": "https://openai.com/index/jiostar-vijay-seshadri",
+      "source": "OpenAI",
+      "date": "2026-11-11",
+      "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
+      "title": "JioStar’s chief architect on AI discovery at 500M-user scale"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-12",
+      "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-12",
+      "summary": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.",
+      "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together."
+    },
+    {
+      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-11",
+      "summary": "A portrait of Dr Nontobeko Ntombela, Senior Lecturer, Department of Curatorial, Public and Visual Cultures, Wits School of Arts, University of the Witwatersrand",
+      "title": "Experience the art and legacy of Dr. Esther Mahlangu"
+    },
+    {
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-11-11",
+      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease"
+    },
+    {
+      "url": "https://huggingface.co/blog/qvac/botpsy",
+      "source": "Hugging Face",
+      "date": "2026-11-11",
+      "summary": "A Blog post by QVAC on Hugging Face",
+      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model"
+    },
+    {
+      "url": "https://huggingface.co/blog/token-pooling",
+      "source": "Hugging Face",
+      "date": "2026-11-11",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models"
+    },
+    {
+      "url": "https://x.ai/news/grok-bot-1-0",
+      "source": "xAI (Grok)",
+      "date": "2026-11-02",
+      "summary": "Bots now work with your whole team, take on work without being asked, and get more done, faster.",
+      "title": "Nov 2, 2026Introducing Grok Bot 1.0Bots now work with your whole team, take on work without being asked, and get more done, faster.Read More"
+    }
+  ]
+}

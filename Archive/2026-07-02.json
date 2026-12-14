@@ -1,0 +1,33 @@
+{
+  "date": "2026-07-02",
+  "items": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-01",
+      "summary": "June Pixel Drop hero",
+      "title": "The latest AI news we announced in June 2026"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/education/nyc-ai-summit/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-07-01",
+      "summary": "Google, the New York Jobs CEO Council and Urban Assembly hosted an AI summit for 150 education and industry leaders.",
+      "title": "New York City educators and industry leaders gathered at Google’s offices to shape the future of AI in classrooms."
+    },
+    {
+      "url": "https://huggingface.co/blog/cerebras-gemma4-voice-ai",
+      "source": "Hugging Face",
+      "date": "2026-07-01",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "Hugging Face and Cerebras bring Gemma 4 to real-time voice AI"
+    },
+    {
+      "url": "https://x.ai/news/grok-voice-agent-builder",
+      "source": "xAI (Grok)",
+      "date": "2026-07-02",
+      "summary": "Create a personalized voice agent in under 2 minutes without a single line of code.",
+      "title": "Jul 1, 2026Introducing the Voice Agent BuilderJul 1, 2026Introducing the Voice Agent BuilderCreate a personalized voice agent in under 2 minutes without a single line of code.Read More"
+    }
+  ]
+}

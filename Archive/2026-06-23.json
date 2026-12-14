@@ -1,0 +1,68 @@
+{
+  "date": "2026-06-23",
+  "items": [
+    {
+      "url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+      "source": "Anthropic",
+      "date": "2026-06-17",
+      "summary": "Anthropic opens a Korea office, partners with local enterprises, startups and research institutions, and signs an MOU on AI safety with Korea's Ministry of Science and ICT.",
+      "title": "Anthropic opens Seoul office and announces partnerships across the Korean AI ecosystem"
+    },
+    {
+      "url": "https://www.anthropic.com/news/fable-mythos-access",
+      "source": "Anthropic",
+      "date": "2026-06-12",
+      "summary": "Anthropic issues a public response to a US government export-control directive suspending all access to Fable 5 and Mythos 5.",
+      "title": "Statement on the US government directive to suspend access to Fable 5 and Mythos 5"
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropic-public-record",
+      "source": "Anthropic",
+      "date": "2026-06-12",
+      "summary": "Survey of nearly 52,000 Americans: AI-driven job loss is the most common fear (64%), followed by cognitive dependency (56%) and misinformation (52%).",
+      "title": "Results from the first Anthropic Public Record"
+    },
+    {
+      "url": "https://openai.com/index/openai-to-acquire-ona/",
+      "source": "OpenAI",
+      "date": "2026-06-21",
+      "summary": "Brings Ona's secure cloud execution and orchestration into the Codex ecosystem, letting agents run long-horizon work inside an organization's own cloud; Codex now has 5M+ weekly users, up 400%.",
+      "title": "OpenAI to acquire Ona"
+    },
+    {
+      "url": "https://openai.com/index/openai-on-oracle-cloud/",
+      "source": "OpenAI",
+      "date": "2026-06-11",
+      "summary": "Enterprises can use existing Oracle cloud commitments to access OpenAI models and Codex, lowering the barrier to adoption.",
+      "title": "Access OpenAI models and Codex through your Oracle cloud commitment"
+    },
+    {
+      "url": "https://openai.com/index/built-to-benefit-everyone-our-plan/",
+      "source": "OpenAI",
+      "date": "2026-06-08",
+      "summary": "Sam Altman and Jakub Pachocki outline their vision for AI as a broadly beneficial technology, drawing an analogy to electricity reaching rural America in the 1920s.",
+      "title": "Built to benefit everyone: our plan"
+    },
+    {
+      "url": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-06-23",
+      "summary": "Google DeepMind discusses security and safeguards for AI agents as they move toward large-scale deployment.",
+      "title": "Securing the future of AI agents"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-06-23",
+      "summary": "Real-time voice translation built on Gemini 3.5, aiming for more fluid and natural cross-language conversation.",
+      "title": "Fluid, natural voice translation with Gemini 3.5 Live Translate"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-06-23",
+      "summary": "A diffusion-based Gemma model that delivers roughly 4x faster text generation while maintaining quality.",
+      "title": "DiffusionGemma: 4x faster text generation"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2026-08-29",
+  "items": [
+    {
+      "url": "https://x.com/AnthropicAI/status/2093386528668172373",
+      "source": "Anthropic",
+      "date": "2026-08-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@AnthropicAI",
+      "title": "New Fellows Research: Can Claude autonomously align other AIs? We gave Claude 48 hours and 1 GPU to improve the alignment of small models. It researched and proposed methods, then trained and tested the models on its own. It worked surprisingly well. https://t.co/nhlCMgQl46"
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2093515564786540695",
+      "source": "OpenAI",
+      "date": "2026-08-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@OpenAI",
+      "title": "We’re ending our partnership with Cursor following its acquisition by SpaceX. Under our proposal, Cursor’s direct access to our models would end on November 12. We know that the people most affected by this decision are the developers who rely on OpenAI models in Cursor. We care"
+    },
+    {
+      "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+      "source": "OpenAI",
+      "date": "2026-08-28",
+      "summary": "Our decision to wind down our contract providing OpenAI models to Cursor following its acquisition by SpaceX.",
+      "title": "Our decision on Cursor following its acquisition by SpaceX"
+    },
+    {
+      "url": "https://openai.com/index/supporting-next-generation-ai-startups-thailand",
+      "source": "OpenAI",
+      "date": "2026-08-28",
+      "summary": "OpenAI and Thailand’s MHESI launch an eight-week accelerator helping 10 health, wellness, and education startups turn AI prototypes into trusted products.",
+      "title": "Supporting Thailand’s next generation of AI startups"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2093427774161891580",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@GeminiApp",
+      "title": "Whether you're exploring our new and improved student resources, tackling multi-step tasks with Gemini 3.7 Flash, or delegating your to-dos with Gemini Live, check out everything new in this month's Gemini Drops. 🧵"
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2093338200580256172",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleDeepMind",
+      "title": "We’re rolling out Gemini Omni 1.1 Flash to make generative video highly controllable, faster to iterate on, and more polished for production-grade use. Here’s how you can try it in @FlowbyGoogle and more → https://t.co/BFHMropoby https://t.co/uCB46FHOs3"
+    },
+    {
+      "url": "https://x.com/GoogleAI/status/2093356767992279503",
+      "source": "Gemini / DeepMind",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@GoogleAI",
+      "title": "Here’s what launched this week: — Gemini 3.5 Transcribe, our most precise speech-to-text model yet, designed to deliver intelligent transcriptions — Gemini Omni 1.1 Flash, bringing expanded creative capabilities and controls for video generation and editing — @GeminiApp’s Live"
+    },
+    {
+      "url": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
+      "source": "Hugging Face",
+      "date": "2026-08-28",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "The Open ASR Leaderboard Adds Its First Global South Language"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2093444391797158049",
+      "source": "NVIDIA",
+      "date": "2026-08-29",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Already running an inference engine? So where does NVIDIA Dynamo fit in? In five minutes, we break down how Dynamo sits around engines like @sgl_project, @vllm_project and TensorRT-LLM to scale inference across GPUs and nodes. Full video in the comments 🔽 https://t.co/BA093Ab3gJ"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2093360947608113363",
+      "source": "NVIDIA",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "10 million downloads for NVIDIA Warp 🎉 Warp started with a simple idea: you shouldn’t have to leave Python to get real GPU performance for physics and simulation. Since then, developers have used it to accelerate work across physics simulation, computational engineering, https://t.co/mEvX5uK8wl"
+    },
+    {
+      "url": "https://x.com/NVIDIAAI/status/2093338311289139429",
+      "source": "NVIDIA",
+      "date": "2026-08-28",
+      "summary": "",
+      "platform": "X",
+      "account": "@NVIDIAAI",
+      "title": "Run Your Polars Code on Multiple GPUs | Live with cuDF Polars https://t.co/QiZpoYAZ7l"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-10",
+  "items": [
+    {
+      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+      "source": "OpenAI",
+      "date": "2026-11-10",
+      "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
+      "title": "ChatGPT Enterprise now available in AWS Marketplace"
+    },
+    {
+      "url": "https://openai.com/index/control-room",
+      "source": "OpenAI",
+      "date": "2026-11-09",
+      "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
+      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure"
+    },
+    {
+      "url": "https://openai.com/index/coderabbit-codex-daybreak",
+      "source": "OpenAI",
+      "date": "2026-11-09",
+      "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
+      "title": "CodeRabbit scales agentic software development and ships 20x more"
+    },
+    {
+      "url": "https://openai.com/index/kuken",
+      "source": "OpenAI",
+      "date": "2026-11-09",
+      "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
+      "title": "Kuken Industries searches 70 years of drawings in minutes"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
+      "source": "Hugging Face",
+      "date": "2026-11-09",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context"
+    },
+    {
+      "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+      "source": "Hugging Face",
+      "date": "2026-11-09",
+      "summary": "A Blog post by Amazon on Hugging Face",
+      "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+      "source": "NVIDIA",
+      "date": "2026-11-09",
+      "summary": "Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting…",
+      "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/korean-startup-investments-msit/",
+      "source": "NVIDIA",
+      "date": "2026-11-09",
+      "summary": "Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT-NVIDIA AI Startup Partnership Forum at COEX. Ryu Je-myung, vice minister of science and ICT, joined NVIDIA leaders to meet with over 20…",
+      "title": "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai/",
+      "source": "NVIDIA",
+      "date": "2026-11-09",
+      "summary": "As AI agents take on more work, they need capable open models and security that advances alongside them. Hyundai Motor Group is exploring NVIDIA NemoClaw blueprints and the NVIDIA OpenShell runtime,…",
+      "title": "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA"
+    }
+  ]
+}
