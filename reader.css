@@ -1,33 +1,6 @@
-/* Standalone pages use the colors of the published bbing.xyz home page. */
+/* Use the published personal site palette in both the standalone and embedded reader. */
 :root {
   color-scheme: light;
-  --paper: #f7f8f8;
-  --ink: #151918;
-  --muted: #626b68;
-  --line: #dce2df;
-  --accent: #087a70;
-  --accent-strong: #055e57;
-  --surface: #fff;
-  --feature: #e2f1ee;
-  --feature-line: #c6dcd7;
-  --feature-hover: #ddefeb;
-  --dark-paper: #111514;
-  --dark-ink: #edf2f0;
-  --dark-muted: #a7b0ad;
-  --dark-line: #2c3532;
-  --dark-accent: #62c9bc;
-  --dark-accent-strong: #8bdbd1;
-  --dark-surface: #171c1a;
-  --dark-feature: #183a35;
-  --dark-feature-line: #36524c;
-  --dark-feature-hover: #204640;
-  --face: Inter, ui-sans-serif, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-  --mono: "IBM Plex Mono", Consolas, ui-monospace, monospace;
-  font: 16px/1.5 var(--face);
-}
-
-/* The redesigned personal site uses a warmer canvas. Match it at the iframe edge. */
-:root[data-embedded] {
   --paper: #faf9f6;
   --ink: #242824;
   --muted: #5e665f;
@@ -48,6 +21,9 @@
   --dark-feature: #263c31;
   --dark-feature-line: #40564a;
   --dark-feature-hover: #2d4739;
+  --face: Inter, ui-sans-serif, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --mono: "IBM Plex Mono", Consolas, ui-monospace, monospace;
+  font: 16px/1.5 var(--face);
 }
 
 /* An explicit iframe theme overrides the operating system's preference. */
