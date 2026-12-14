@@ -1,45 +1,83 @@
-/* The canvas matches Bing Works in an iframe. The feature and chart provide the local contrast. */
+/* Standalone pages use the colors of the published bbing.xyz home page. */
 :root {
   color-scheme: light;
-  --paper: #faf9f6;
-  --ink: #1c2520;
-  --muted: #56645c;
-  --line: #dce0d7;
-  --accent: #285843;
-  --surface: #fffefb;
-  --feature: #e7ede5;
-  --feature-line: #ccd9cd;
-  --feature-hover: #dee9de;
+  --paper: #f7f8f8;
+  --ink: #151918;
+  --muted: #626b68;
+  --line: #dce2df;
+  --accent: #087a70;
+  --accent-strong: #055e57;
+  --surface: #fff;
+  --feature: #e2f1ee;
+  --feature-line: #c6dcd7;
+  --feature-hover: #ddefeb;
+  --dark-paper: #111514;
+  --dark-ink: #edf2f0;
+  --dark-muted: #a7b0ad;
+  --dark-line: #2c3532;
+  --dark-accent: #62c9bc;
+  --dark-accent-strong: #8bdbd1;
+  --dark-surface: #171c1a;
+  --dark-feature: #183a35;
+  --dark-feature-line: #36524c;
+  --dark-feature-hover: #204640;
   --face: Inter, ui-sans-serif, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   --mono: "IBM Plex Mono", Consolas, ui-monospace, monospace;
   font: 16px/1.5 var(--face);
 }
 
+/* The redesigned personal site uses a warmer canvas. Match it at the iframe edge. */
+:root[data-embedded] {
+  --paper: #faf9f6;
+  --ink: #242824;
+  --muted: #5e665f;
+  --line: #dedfd7;
+  --accent: #285843;
+  --accent-strong: #193f2e;
+  --surface: #fffefb;
+  --feature: #e9eee7;
+  --feature-line: #ccd9cd;
+  --feature-hover: #dee9de;
+  --dark-paper: #121815;
+  --dark-ink: #ecf1e9;
+  --dark-muted: #aab9af;
+  --dark-line: #34433c;
+  --dark-accent: #acd3b9;
+  --dark-accent-strong: #d5efde;
+  --dark-surface: #1a221e;
+  --dark-feature: #263c31;
+  --dark-feature-line: #40564a;
+  --dark-feature-hover: #2d4739;
+}
+
+/* An explicit iframe theme overrides the operating system's preference. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: #121815;
-  --ink: #ecf1e9;
-  --muted: #afbeb4;
-  --line: #394942;
-  --accent: #b7dfc5;
-  --surface: #1a241f;
-  --feature: #202f27;
-  --feature-line: #40564a;
-  --feature-hover: #273a2f;
+  --paper: var(--dark-paper);
+  --ink: var(--dark-ink);
+  --muted: var(--dark-muted);
+  --line: var(--dark-line);
+  --accent: var(--dark-accent);
+  --accent-strong: var(--dark-accent-strong);
+  --surface: var(--dark-surface);
+  --feature: var(--dark-feature);
+  --feature-line: var(--dark-feature-line);
+  --feature-hover: var(--dark-feature-hover);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --paper: #121815;
-    --ink: #ecf1e9;
-    --muted: #afbeb4;
-    --line: #394942;
-    --accent: #b7dfc5;
-    --surface: #1a241f;
-    --feature: #202f27;
-    --feature-line: #40564a;
-    --feature-hover: #273a2f;
+    --paper: var(--dark-paper);
+    --ink: var(--dark-ink);
+    --muted: var(--dark-muted);
+    --line: var(--dark-line);
+    --accent: var(--dark-accent);
+    --accent-strong: var(--dark-accent-strong);
+    --surface: var(--dark-surface);
+    --feature: var(--dark-feature);
+    --feature-line: var(--dark-feature-line);
+    --feature-hover: var(--dark-feature-hover);
   }
 }
 
@@ -173,7 +211,7 @@ button:not(:disabled), select, summary { cursor: pointer; }
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
-.feature-story .out-arrow { color: var(--accent); font-size: 16px; }
+.feature-story .out-arrow { color: var(--accent-strong); font-size: 16px; }
 .feature-story .story-description {
   /* This excerpt previews the linked article without pushing the other headlines away. */
   display: -webkit-box;
@@ -193,7 +231,8 @@ button:not(:disabled), select, summary { cursor: pointer; }
   font-weight: 570;
   overflow-wrap: anywhere;
 }
-.feature-story .story-meta { color: var(--accent); }
+/* Small labels on the tinted feature need the stronger accent for contrast. */
+.feature-story .story-meta { color: var(--accent-strong); }
 .story-meta time { font-family: var(--mono); font-variant-numeric: tabular-nums; }
 .story-description { margin-top: 6px; color: var(--muted); font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
 .story-list { list-style: none; padding: 0; margin: 0; }
@@ -267,7 +306,7 @@ button:not(:disabled), select, summary { cursor: pointer; }
 .range-control button[aria-pressed="true"] {
   border-color: var(--feature-line);
   background: var(--feature);
-  color: var(--accent);
+  color: var(--accent-strong);
 }
 .rank-columns {
   display: flex;
