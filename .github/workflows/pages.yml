@@ -1,0 +1,57 @@
+name: Publish AI News to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/pages.yml
+      - index.html
+      - favicon.*
+      - Archive/**
+  # The daily workflow commits with GITHUB_TOKEN, so its push cannot trigger another workflow.
+  workflow_run:
+    workflows: [Daily AI News]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          # Publish the committed archive after the trusted main-branch news workflow completes.
+          ref: main
+      - name: Stage the public timeline and archive
+        run: |
+          mkdir _site
+          cp index.html favicon.* _site/
+          cp -r Archive _site/Archive
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the generated site
+        id: deployment
+        uses: actions/deploy-pages@v5
