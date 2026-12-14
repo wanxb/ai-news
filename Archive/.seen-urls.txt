@@ -67,6 +67,11 @@ https://ark.volcengine.com/region:cn-beijing/promotion/model?modelName=doubao-se
 https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp
 https://bigmodel.cn
 https://bigmodel.cn/usercenter/proj-mgmt/apikeys
+https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga
+https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga
+https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot
+https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot
+https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk
 https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026
 https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers
 https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration
@@ -244,6 +249,10 @@ https://blogs.nvidia.com/blog/vera-rubin-nvl72-efficiency-ai-agents
 https://blogs.nvidia.com/blog/vision-ai-agent-skills-omniverse-metropolis
 https://careers.microsoft.com
 https://choice.microsoft.com
+https://claude.com/changelog/code-review-follows-review-md
+https://claude.com/changelog/github-org-link-limits
+https://claude.com/changelog/local-folders-in-cloud-sessions
+https://claude.com/changelog/lock-effort-level
 https://code.minimax.io
 https://commandline.microsoft.com
 https://console.volcengine.com/ark/region:cn-beijing/managed-agents/quickstart?quickstartSessionProjectName=default
@@ -303,6 +312,7 @@ https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-a
 https://deepseek-harness.github.io/deepseek-harness/guide/quickstart
 https://design.minimax.io
 https://developer.microsoft.com/en-us
+https://developers.openai.com/codex/changelog/#github-release-477503919
 https://discord.gg/Tc7c45Zzu5
 https://docs.bigmodel.cn/cn/api/introduction
 https://docs.bigmodel.cn/cn/best-practice/latency-optimization

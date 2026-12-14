@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-13",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-12",
+      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra…"
+    },
+    {
+      "title": "Local code reviews in Claude Code now follow REVIEW.md",
+      "url": "https://claude.com/changelog/code-review-follows-review-md",
+      "source": "Claude Code",
+      "date": "2026-12-11",
+      "summary": "Local code reviews in Claude Code now follow the review instructions your team keeps in the root REVIEW.md on your repository's default branch."
+    },
+    {
+      "title": "Admins can now lock effort level in Claude Code",
+      "url": "https://claude.com/changelog/lock-effort-level",
+      "source": "Claude Code",
+      "date": "2026-12-11",
+      "summary": "Admins can now lock the effort level for everyone in their organization in Claude Code through managed settings."
+    },
+    {
+      "title": "Owners can now limit linked GitHub accounts in Claude Code on the web",
+      "url": "https://claude.com/changelog/github-org-link-limits",
+      "source": "Claude Code",
+      "date": "2026-12-11",
+      "summary": "In Claude Code on the web, Team and Enterprise Owners can now choose which GitHub organizations and personal accounts can be linked to their Claude organization."
+    },
+    {
+      "title": "Local tools are now available in Claude Code cloud sessions",
+      "url": "https://claude.com/changelog/local-folders-in-cloud-sessions",
+      "source": "Claude Code",
+      "date": "2026-12-11",
+      "summary": "Claude Code cloud sessions can now run commands on your computer, in research preview on Pro, Max, and Ultra plans."
+    },
+    {
+      "title": "Codex CLI Release: 0.177.0",
+      "url": "https://developers.openai.com/codex/changelog/#github-release-477503919",
+      "source": "Codex",
+      "date": "2026-12-11",
+      "summary": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center…"
+    },
+    {
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-11",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling…"
+    },
+    {
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-11",
+      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub…"
+    },
+    {
+      "title": "Image generation in GitHub Copilot is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-11",
+      "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation in GitHub Copilot is generally available…"
+    }
+  ]
+}
