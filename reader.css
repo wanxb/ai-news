@@ -409,6 +409,14 @@ button:not(:disabled), select, summary { cursor: pointer; }
   .layout[data-view="overview"] { grid-template-columns: minmax(0, 1fr); }
 }
 
+@media (min-width: 720px) {
+  /* The host caps the reader at 796px. Preserve room for the ranking controls in the narrower embed. */
+  [data-embedded] .layout[data-view="overview"] {
+    grid-template-columns: minmax(0, 1.42fr) minmax(290px, 1fr);
+    column-gap: clamp(18px, 3vw, 36px);
+  }
+}
+
 @media (max-width: 649px) {
   .masthead { padding-top: 5px; }
   .views { order: 1; width: 100%; }
