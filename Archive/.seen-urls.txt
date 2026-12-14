@@ -1002,6 +1002,7 @@ https://techcommunity.microsoft.com
 https://twitter.com/deepseek_ai
 https://unlocked.microsoft.com
 https://visualstudio.microsoft.com
+https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation

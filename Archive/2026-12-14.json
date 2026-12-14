@@ -2,6 +2,13 @@
   "date": "2026-12-14",
   "items": [
     {
+      "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
+      "url": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
+      "source": "vLLM",
+      "date": "2026-12-14",
+      "summary": "We evaluated DeepSeek-V4.1-Flash decode with vLLM Ascend on a 64-NPU Atlas 950 SuperPoD configuration. The 128K/1K benchmark covers six batch sizes."
+    },
+    {
       "title": "Decision models in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
       "source": "GitHub Copilot",
