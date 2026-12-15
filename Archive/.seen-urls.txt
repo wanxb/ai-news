@@ -36,6 +36,7 @@ https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot
 https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot#demo
 https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot/#demo
 https://api-docs.deepseek.com/zh-cn/guides/chat_prefix_completion
+https://api-docs.deepseek.com/zh-cn/guides/computer_use
 https://api-docs.deepseek.com/zh-cn/guides/files_api
 https://api-docs.deepseek.com/zh-cn/guides/fim_completion
 https://api-docs.deepseek.com/zh-cn/guides/json_mode
@@ -52,6 +53,7 @@ https://api-docs.deepseek.com/zh-cn/news/news0802
 https://api-docs.deepseek.com/zh-cn/news/news1226
 https://api-docs.deepseek.com/zh-cn/news/news250120
 https://api-docs.deepseek.com/zh-cn/news/news260813
+https://api-docs.deepseek.com/zh-cn/news/news261214
 https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/claude_code
 https://api-docs.deepseek.com/zh-cn/quick_start/pricing
 https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit
@@ -72,6 +74,9 @@ https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga
 https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot
 https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot
 https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk
+https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option
+https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview
+https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud
 https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026
 https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers
 https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration
@@ -111,9 +116,11 @@ https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-j
 https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026
 https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features
 https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people
+https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026
 https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026
 https://blog.google/innovation-and-ai/technology/ai/ai-for-every-language
 https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact
+https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026
 https://blog.google/innovation-and-ai/technology/ai/dialogues-christina-koch
 https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson
 https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench
@@ -215,6 +222,7 @@ https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security
 https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models
 https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research
 https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26
+https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better
 https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics
 https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc
 https://blogs.nvidia.com/blog/jensen-huang-dreamforce
@@ -395,6 +403,7 @@ https://huggingface.co/blog/LiquidAI/lfm3
 https://huggingface.co/blog/LiquidAI/open-d1
 https://huggingface.co/blog/LiquidAI/qad
 https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
 https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation
 https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source
 https://huggingface.co/blog/MultiverseComputingCAI/pruning-llms-like-a-physicist-block-removal-as-an
@@ -474,6 +483,7 @@ https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1
 https://huggingface.co/blog/ibm-research/ibm-releases-sota-granite-time-series
 https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt
 https://huggingface.co/blog/ibm-research/palette-deck-building
+https://huggingface.co/blog/ibm-research/rad-tfm
 https://huggingface.co/blog/ibm-research/real-time-intelligence
 https://huggingface.co/blog/ibm-research/scarfbench
 https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse
@@ -520,6 +530,7 @@ https://huggingface.co/blog/open-asr-leaderboard-liva
 https://huggingface.co/blog/open-tts-leaderboard
 https://huggingface.co/blog/openrouter
 https://huggingface.co/blog/phonon-15-languages
+https://huggingface.co/blog/phonon-small
 https://huggingface.co/blog/phonon-tts
 https://huggingface.co/blog/qvac/botpsy
 https://huggingface.co/blog/qvac/transcribepsy2
@@ -752,6 +763,7 @@ https://openai.com/index/disrupting-ai-enabled-false-front-operations
 https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation
 https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia
 https://openai.com/index/empowering-cyber-defenders
+https://openai.com/index/enterprise-ai-in-2027
 https://openai.com/index/eu-text-provenance
 https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads
 https://openai.com/index/expanding-ai-access-california-government
@@ -837,6 +849,7 @@ https://openai.com/index/introducing-the-agents-api
 https://openai.com/index/introducing-the-rosalind-academic-plan
 https://openai.com/index/investing-in-san-francisco-housing
 https://openai.com/index/invideo-builds-with-gpt-6-astra
+https://openai.com/index/is-insurance-the-answer
 https://openai.com/index/itau-generative-ai
 https://openai.com/index/jalapeno-first-results
 https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer
@@ -860,6 +873,7 @@ https://openai.com/index/managing-ai-investments-in-agentic-era
 https://openai.com/index/managing-frontier-ai-risk
 https://openai.com/index/mazda-openai-automotive-design-astra
 https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science
+https://openai.com/index/meet-skydive
 https://openai.com/index/merge-builds-with-openai
 https://openai.com/index/millennium-expands-openai-access
 https://openai.com/index/model-misalignment-reporting-framework
@@ -868,6 +882,7 @@ https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthc
 https://openai.com/index/navier-stokes-solution
 https://openai.com/index/new-chatgpt-ads-format-and-measurement
 https://openai.com/index/new-policy-ideas-for-the-intelligence-age
+https://openai.com/index/norad-tracks-santa-2026
 https://openai.com/index/ntt-data
 https://openai.com/index/nvidia/chatgpt-work
 https://openai.com/index/offering-zero-data-retention-for-frontier-models
