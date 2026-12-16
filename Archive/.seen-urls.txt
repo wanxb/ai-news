@@ -66,6 +66,7 @@ https://ark.volcengine.com/region:cn-beijing/apiKey
 https://ark.volcengine.com/region:cn-beijing/experience/gen_chat?model=doubao-seed-evolving-latest-version
 https://ark.volcengine.com/region:cn-beijing/overview
 https://ark.volcengine.com/region:cn-beijing/promotion/model?modelName=doubao-seed-evolving
+https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure
 https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp
 https://bigmodel.cn
 https://bigmodel.cn/usercenter/proj-mgmt/apikeys
@@ -77,6 +78,7 @@ https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-c
 https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option
 https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview
 https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud
+https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat
 https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026
 https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers
 https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration
@@ -91,8 +93,10 @@ https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-o
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship
+https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2-cyclones
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-extreme-weather-cyclone-predictions
+https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview
 https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop
 https://blog.google/innovation-and-ai/models-and-research/google-research/amie-clinical-study
 https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations
@@ -109,6 +113,7 @@ https://blog.google/innovation-and-ai/models-and-research/google-research/policy
 https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype
 https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response
 https://blog.google/innovation-and-ai/models-and-research/google-research/wildfire-tracking-ai
+https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa
 https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit
 https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing
 https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices
@@ -261,6 +266,7 @@ https://claude.com/changelog/code-review-follows-review-md
 https://claude.com/changelog/github-org-link-limits
 https://claude.com/changelog/local-folders-in-cloud-sessions
 https://claude.com/changelog/lock-effort-level
+https://claude.com/changelog/mcp-event-subscriptions-in-claude-code
 https://code.minimax.io
 https://commandline.microsoft.com
 https://console.volcengine.com/ark/region:cn-beijing/managed-agents/quickstart?quickstartSessionProjectName=default
@@ -285,6 +291,7 @@ https://deepmind.google/blog/gemini-4-argon-for-robotics
 https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence
 https://deepmind.google/blog/gemini-4-carbon-is-now-available
 https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model
+https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model
 https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control
 https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips
 https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence
@@ -292,6 +299,7 @@ https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-u
 https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation
 https://deepmind.google/blog/genie-4-is-now-available
 https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership
+https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research
 https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe
 https://deepmind.google/blog/introducing-agentic-video-in-gemini
 https://deepmind.google/blog/introducing-alphaproof-code
@@ -305,6 +313,7 @@ https://deepmind.google/blog/introducing-gemini-4-hydrogen
 https://deepmind.google/blog/introducing-gemini-4-neon
 https://deepmind.google/blog/introducing-synthid-bio
 https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model
+https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production
 https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images
 https://deepmind.google/blog/on-device-ai-scam-detection-mddi
 https://deepmind.google/blog/our-approach-to-bioresilience
@@ -321,6 +330,7 @@ https://deepseek-harness.github.io/deepseek-harness/guide/quickstart
 https://design.minimax.io
 https://developer.microsoft.com/en-us
 https://developers.openai.com/codex/changelog/#github-release-477503919
+https://developers.openai.com/codex/changelog/#github-release-483942721
 https://discord.gg/Tc7c45Zzu5
 https://docs.bigmodel.cn/cn/api/introduction
 https://docs.bigmodel.cn/cn/best-practice/latency-optimization
@@ -451,6 +461,7 @@ https://huggingface.co/blog/cerebras-gemma4-voice-ai
 https://huggingface.co/blog/color-speech
 https://huggingface.co/blog/cwe-bench
 https://huggingface.co/blog/decision
+https://huggingface.co/blog/diffusersjs
 https://huggingface.co/blog/eee-community-evals
 https://huggingface.co/blog/evaleval-aisi
 https://huggingface.co/blog/evaleval-eu-ai-office
@@ -518,6 +529,7 @@ https://huggingface.co/blog/nvidia/nemotron-halloween
 https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026
 https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan
 https://huggingface.co/blog/nvidia/nemotron-transcribe-granary
+https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
 https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
 https://huggingface.co/blog/nvidia/open-data-for-agents
 https://huggingface.co/blog/nvidia/scale-diffusers-finetuning-nemo-automodel
@@ -658,6 +670,7 @@ https://openai.com/business/customer-stories/ifood
 https://openai.com/business/customer-stories/intentful-dots
 https://openai.com/business/customer-stories/intuit
 https://openai.com/business/customer-stories/leave-a-nest
+https://openai.com/business/customer-stories/meesho-code-review-codex
 https://openai.com/business/customer-stories/mozilla-firefox-security
 https://openai.com/business/customer-stories/netomi-2026
 https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
@@ -762,6 +775,7 @@ https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign
 https://openai.com/index/disrupting-ai-enabled-false-front-operations
 https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation
 https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia
+https://openai.com/index/dynamic-weird-machine-programming
 https://openai.com/index/empowering-cyber-defenders
 https://openai.com/index/enterprise-ai-in-2027
 https://openai.com/index/eu-text-provenance
@@ -979,6 +993,7 @@ https://openai.com/index/the-eternal-complement
 https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic
 https://openai.com/index/the-full-stack-behind-abundant-intelligence
 https://openai.com/index/the-future-of-the-firm
+https://openai.com/index/the-judgement-bubble
 https://openai.com/index/the-kings-trust-and-openai
 https://openai.com/index/the-silent-consensus
 https://openai.com/index/the-work-now-within-reach
@@ -1018,6 +1033,8 @@ https://twitter.com/deepseek_ai
 https://unlocked.microsoft.com
 https://visualstudio.microsoft.com
 https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash
+https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce
+https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation
@@ -1044,6 +1061,7 @@ https://www.anthropic.com/news/claude-sonnet-5
 https://www.anthropic.com/news/claude-text-watermark
 https://www.anthropic.com/news/cognizant-anthropic
 https://www.anthropic.com/news/cyber-verification-program
+https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
 https://www.anthropic.com/news/distillation-defenses
 https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
 https://www.anthropic.com/news/donation-public-first-action
@@ -1069,6 +1087,7 @@ https://www.anthropic.com/news/model-hardware-standard-research-preview
 https://www.anthropic.com/news/open-call-guest-investigators-life-sciences
 https://www.anthropic.com/news/partnerships
 https://www.anthropic.com/news/policy
+https://www.anthropic.com/news/policy-principles-embedded-evaluators
 https://www.anthropic.com/news/position-open-weights-models
 https://www.anthropic.com/news/product
 https://www.anthropic.com/news/public-benefit-fund
