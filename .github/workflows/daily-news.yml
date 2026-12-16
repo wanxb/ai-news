@@ -5,7 +5,8 @@ env:
 
 on:
   schedule:
-    - cron: '0 23 * * *' # 07:00 Beijing time, after the last complete archive hour
+    - cron: '23 23 * * *' # 07:23 Beijing time. Avoid the top-of-hour scheduling peak.
+    - cron: '23 2 * * *' # 10:23 Beijing time. Retry rankings if GH Archive was late.
   workflow_dispatch:
     inputs:
       date:
@@ -50,6 +51,8 @@ jobs:
         run: python -m unittest discover -s scripts/tests -v
 
       - name: Fetch news and generate report
+        # The backup schedule only refreshes rankings, so it cannot regenerate the daily edition.
+        if: github.event.schedule != '23 2 * * *'
         env:
           REPORT_DATE: ${{ inputs.date }}
           DRY_RUN: ${{ inputs.dry_run }}
@@ -72,6 +75,7 @@ jobs:
           restore-keys: ai-news-stars-v1-
 
       - name: Refresh GitHub ranking
+        id: ranking
         if: inputs.dry_run != true
         continue-on-error: true
         timeout-minutes: 30
@@ -79,6 +83,11 @@ jobs:
           AI_NEWS_GITHUB_TOKEN: ${{ secrets.AI_NEWS_RANKING_TOKEN || github.token }}
         # A missed hour or rate limit leaves the last complete ranking in place.
         run: python -u scripts/github_ranking.py --cache "${{ runner.temp }}/ai-news-gharchive-v1"
+
+      - name: Report ranking refresh failure
+        if: steps.ranking.outcome == 'failure'
+        # A ranking error is visible in the run summary while completed news can still publish.
+        run: echo '::warning::GitHub ranking refresh failed. The previous complete ranking is still served.'
 
       - name: Commit generated content
         id: content
