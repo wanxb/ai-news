@@ -79,6 +79,8 @@ https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-availab
 https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview
 https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud
 https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat
+https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga
+https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview
 https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026
 https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers
 https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration
@@ -90,6 +92,7 @@ https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/am
 https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense
 https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research
 https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship
@@ -106,6 +109,7 @@ https://blog.google/innovation-and-ai/models-and-research/google-research/blue-s
 https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights
 https://blog.google/innovation-and-ai/models-and-research/google-research/crisis-resilience-white-paper
 https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites
+https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience
 https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts
 https://blog.google/innovation-and-ai/models-and-research/google-research/google-science-ai-flu-forecasts
 https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space
@@ -267,6 +271,7 @@ https://claude.com/changelog/github-org-link-limits
 https://claude.com/changelog/local-folders-in-cloud-sessions
 https://claude.com/changelog/lock-effort-level
 https://claude.com/changelog/mcp-event-subscriptions-in-claude-code
+https://claude.com/changelog/voice-conversations-in-claude-code
 https://code.minimax.io
 https://commandline.microsoft.com
 https://console.volcengine.com/ark/region:cn-beijing/managed-agents/quickstart?quickstartSessionProjectName=default
@@ -274,6 +279,7 @@ https://copilot.com/?fromcode=cmmuaql67jy
 https://deepmind.google/blog/accelerating-antimicrobial-discovery
 https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission
 https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio
+https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium
 https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory
 https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity
 https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell
@@ -311,6 +317,7 @@ https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar
 https://deepmind.google/blog/introducing-gemini-4-argon
 https://deepmind.google/blog/introducing-gemini-4-hydrogen
 https://deepmind.google/blog/introducing-gemini-4-neon
+https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1
 https://deepmind.google/blog/introducing-synthid-bio
 https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model
 https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production
@@ -477,6 +484,7 @@ https://huggingface.co/blog/hf-s3ream
 https://huggingface.co/blog/hf-torchneuron
 https://huggingface.co/blog/hf-torchtpu
 https://huggingface.co/blog/hub-gcp-marketplace
+https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
 https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
 https://huggingface.co/blog/ibm-granite/granite-4-2
 https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
@@ -561,6 +569,7 @@ https://huggingface.co/blog/thinkingmachines-inkling
 https://huggingface.co/blog/tiiuae/falcon-emirati
 https://huggingface.co/blog/token-pooling
 https://huggingface.co/blog/tokenizers-v1
+https://huggingface.co/blog/tokenizers-v1-release
 https://huggingface.co/blog/torch-attention-profile
 https://huggingface.co/blog/torch-neuronx-model-support
 https://huggingface.co/blog/train-multi-vector-encoder
@@ -661,7 +670,9 @@ https://openai.com/academy/codex-for-work/how-sales-teams-use-codex
 https://openai.com/academy/getting-started
 https://openai.com/ads/customers/flipsnack
 https://openai.com/business/customer-stories/amplitude
+https://openai.com/business/customer-stories/brex-daybreak-security-reviews
 https://openai.com/business/customer-stories/clay-plugins-openai
+https://openai.com/business/customer-stories/deutsche-telekom-iaw
 https://openai.com/business/customer-stories/gondola
 https://openai.com/business/customer-stories/hebbia
 https://openai.com/business/customer-stories/holiday-extras-dots
@@ -1035,6 +1046,7 @@ https://visualstudio.microsoft.com
 https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash
 https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce
 https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x
+https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation
@@ -1083,6 +1095,7 @@ https://www.anthropic.com/news/ipo-close
 https://www.anthropic.com/news/joint-statement-cryptography
 https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 https://www.anthropic.com/news/life-sciences-verification-program
+https://www.anthropic.com/news/model-hardware-standard-arm
 https://www.anthropic.com/news/model-hardware-standard-research-preview
 https://www.anthropic.com/news/open-call-guest-investigators-life-sciences
 https://www.anthropic.com/news/partnerships
@@ -1166,6 +1179,7 @@ https://www.minimax.io/about
 https://www.minimax.io/audio
 https://www.minimax.io/blog
 https://www.minimax.io/blog/m4
+https://www.minimax.io/blog/m4-rl-mopd
 https://www.minimax.io/blog/minimax-h3
 https://www.minimax.io/blog/minimax-h3-image
 https://www.minimax.io/blog/minimax-m31f

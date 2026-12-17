@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-17",
+      "summary": "Gemini Titanium logo on a metallic blue background"
+    },
+    {
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-17",
+      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details."
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-17",
+      "summary": "Google launches Gemini Live 1 and Gemini Live Duplex 1 to power real-time, full-duplex audio and video conversations. Get the details."
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-17",
+      "summary": "Google introduces Gemini Titanium, a frontier cybersecurity model for vulnerability discovery, patching, and red teaming. See what's new."
+    },
+    {
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-17",
+      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities…"
+    },
+    {
+      "title": "MCP Apps in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-17",
+      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog ."
+    },
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic",
+      "date": "2026-12-16",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "date": "2026-12-16",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "date": "2026-12-16",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "date": "2026-12-16",
+      "summary": "A Blog post by Hugging Face on Hugging Face"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "date": "2026-12-16",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science."
+    },
+    {
+      "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale",
+      "url": "https://www.minimax.io/blog/m4-rl-mopd",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-12-16",
+      "summary": "In our previous post on Forge, we covered the systems side of M4’s post-training: rollout scheduling, co-located training and inference, and fault tolerance across tens of thousands of chips."
+    },
+    {
+      "title": "Voice conversations in Claude Code",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "source": "Claude Code",
+      "date": "2026-12-16",
+      "summary": "You can now have a voice conversation with Claude in Claude Code on web and desktop, in beta on Pro, Max, Ultra, and Team plans."
+    },
+    {
+      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
+      "url": "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving",
+      "source": "vLLM",
+      "date": "2026-12-16",
+      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok."
+    }
+  ]
+}
