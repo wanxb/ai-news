@@ -66,6 +66,7 @@ https://ark.volcengine.com/region:cn-beijing/apiKey
 https://ark.volcengine.com/region:cn-beijing/experience/gen_chat?model=doubao-seed-evolving-latest-version
 https://ark.volcengine.com/region:cn-beijing/overview
 https://ark.volcengine.com/region:cn-beijing/promotion/model?modelName=doubao-seed-evolving
+https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale
 https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure
 https://azure.microsoft.com/en-us?ocid=cmm4r4ppnhp
 https://bigmodel.cn
@@ -81,6 +82,7 @@ https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-cop
 https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat
 https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga
 https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview
+https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles
 https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026
 https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers
 https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration
@@ -112,6 +114,8 @@ https://blog.google/innovation-and-ai/models-and-research/google-research/firesa
 https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience
 https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts
 https://blog.google/innovation-and-ai/models-and-research/google-research/google-science-ai-flu-forecasts
+https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video
+https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction
 https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space
 https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research
 https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype
@@ -125,6 +129,7 @@ https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-j
 https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026
 https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features
 https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people
+https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026
 https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026
 https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026
 https://blog.google/innovation-and-ai/technology/ai/ai-for-every-language
@@ -158,6 +163,7 @@ https://blog.google/innovation-and-ai/technology/developers-tools/introducing-ge
 https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027
 https://blog.google/innovation-and-ai/technology/google-ai-updates-august-2026
 https://blog.google/innovation-and-ai/technology/health/ai-health-research
+https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed
 https://blog.google/innovation-and-ai/technology/research/flood-prediction-ai
 https://blog.google/innovation-and-ai/technology/research/google-beam-expansion
 https://blog.google/innovation-and-ai/technology/research/google-beam-uso-docuseries-service-members
@@ -182,6 +188,7 @@ https://blog.google/products-and-platforms/products/search/connected-apps
 https://blog.google/products-and-platforms/products/search/dinner-party-hosting-tips
 https://blog.google/products-and-platforms/products/search/football-features-google-search
 https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade
+https://blog.google/products-and-platforms/products/search/google-finance-ios-app
 https://blog.google/products-and-platforms/products/search/google-images-25th-anniversary
 https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps
 https://blog.google/products-and-platforms/products/search/home-decor-tips
@@ -338,6 +345,7 @@ https://design.minimax.io
 https://developer.microsoft.com/en-us
 https://developers.openai.com/codex/changelog/#github-release-477503919
 https://developers.openai.com/codex/changelog/#github-release-483942721
+https://developers.openai.com/codex/changelog/#github-release-487135826
 https://discord.gg/Tc7c45Zzu5
 https://docs.bigmodel.cn/cn/api/introduction
 https://docs.bigmodel.cn/cn/best-practice/latency-optimization
@@ -439,6 +447,7 @@ https://huggingface.co/blog/allenai/hiro-acev2
 https://huggingface.co/blog/allenai/impactful-scheduling
 https://huggingface.co/blog/allenai/litpivot
 https://huggingface.co/blog/allenai/molmo3
+https://huggingface.co/blog/allenai/molmo3-vllm
 https://huggingface.co/blog/allenai/molmoweb2
 https://huggingface.co/blog/allenai/novelty-bench
 https://huggingface.co/blog/allenai/olmicro
@@ -491,6 +500,7 @@ https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-langua
 https://huggingface.co/blog/ibm-granite/granite-speech-5
 https://huggingface.co/blog/ibm-granite/granite-switch-4-1
 https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1
+https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite
 https://huggingface.co/blog/ibm-research/altk-evolve-bc
 https://huggingface.co/blog/ibm-research/altk-evolve-consistency
@@ -510,6 +520,7 @@ https://huggingface.co/blog/icml-2026-open-reproductions
 https://huggingface.co/blog/inkling-2-mini-inference-hillclimb
 https://huggingface.co/blog/inkling2mini
 https://huggingface.co/blog/lerobot-release-v060
+https://huggingface.co/blog/mapping-evaluation-ecosystem
 https://huggingface.co/blog/meta-muse-spark-open
 https://huggingface.co/blog/microsoft/foundry-managed-compute
 https://huggingface.co/blog/microsoft/thinkingbox
@@ -533,6 +544,7 @@ https://huggingface.co/blog/nvidia/kumo-tabular
 https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents
 https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance
 https://huggingface.co/blog/nvidia/nemotron-3-embed-wins-rteb
+https://huggingface.co/blog/nvidia/nemotron-decide-handoff
 https://huggingface.co/blog/nvidia/nemotron-halloween
 https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026
 https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan
@@ -563,6 +575,7 @@ https://huggingface.co/blog/revamped-kernels
 https://huggingface.co/blog/rumble-2-flash
 https://huggingface.co/blog/security-incident-july-2026
 https://huggingface.co/blog/skypilot-hf-storage
+https://huggingface.co/blog/smolswarm
 https://huggingface.co/blog/ssh-post-quantum
 https://huggingface.co/blog/state-of-open-models-summer-2026
 https://huggingface.co/blog/thinkingmachines-inkling
@@ -644,6 +657,7 @@ https://mistral.ai/news/build-with-studio
 https://mistral.ai/news/content-authenticity
 https://mistral.ai/news/glm-5-4
 https://mistral.ai/news/keyrings-textorca-watermark
+https://mistral.ai/news/mistral-5
 https://mistral.ai/news/mistral-crash-dynamics
 https://mistral.ai/news/mistral-large-4
 https://mistral.ai/news/mistral-large-4-oss
@@ -684,6 +698,7 @@ https://openai.com/business/customer-stories/leave-a-nest
 https://openai.com/business/customer-stories/meesho-code-review-codex
 https://openai.com/business/customer-stories/mozilla-firefox-security
 https://openai.com/business/customer-stories/netomi-2026
+https://openai.com/business/customer-stories/perfectted
 https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 https://openai.com/business/customer-stories/pillsbury
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
@@ -804,6 +819,7 @@ https://openai.com/index/franklin-templeton
 https://openai.com/index/fyxer
 https://openai.com/index/genebench-pro/case-studies
 https://openai.com/index/gilbert-tobin-sam-nickless
+https://openai.com/index/global-post-election-report
 https://openai.com/index/government-national-security-partnerships
 https://openai.com/index/gpt-5-6
 https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency
