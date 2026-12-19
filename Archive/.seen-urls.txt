@@ -83,6 +83,7 @@ https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-t
 https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga
 https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview
 https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles
+https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot
 https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026
 https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers
 https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration
@@ -128,6 +129,7 @@ https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-de
 https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/
 https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026
 https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features
+https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review
 https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people
 https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026
 https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026
@@ -548,6 +550,7 @@ https://huggingface.co/blog/nvidia/nemotron-decide-handoff
 https://huggingface.co/blog/nvidia/nemotron-halloween
 https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026
 https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan
+https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
 https://huggingface.co/blog/nvidia/nemotron-transcribe-granary
 https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
 https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
@@ -568,6 +571,7 @@ https://huggingface.co/blog/qvac/botpsy
 https://huggingface.co/blog/qvac/transcribepsy2
 https://huggingface.co/blog/qvac/visionpsy2-blog
 https://huggingface.co/blog/qwen4
+https://huggingface.co/blog/qwen4-harness-adapters
 https://huggingface.co/blog/real-world-voiceeq
 https://huggingface.co/blog/recall-eval
 https://huggingface.co/blog/reflection-beam
@@ -683,6 +687,7 @@ https://openai.com/academy/codex-for-work/how-data-science-teams-use-codex
 https://openai.com/academy/codex-for-work/how-sales-teams-use-codex
 https://openai.com/academy/getting-started
 https://openai.com/ads/customers/flipsnack
+https://openai.com/business/customer-stories/abundance-wealth-counselors
 https://openai.com/business/customer-stories/amplitude
 https://openai.com/business/customer-stories/brex-daybreak-security-reviews
 https://openai.com/business/customer-stories/clay-plugins-openai
@@ -701,6 +706,7 @@ https://openai.com/business/customer-stories/netomi-2026
 https://openai.com/business/customer-stories/perfectted
 https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 https://openai.com/business/customer-stories/pillsbury
+https://openai.com/business/customer-stories/qodo
 https://openai.com/business/customer-stories/richpanel-ai-customer-support
 https://openai.com/business/customer-stories/shield
 https://openai.com/business/customer-stories/sierra-internal-ai-codex
@@ -814,6 +820,7 @@ https://openai.com/index/expanding-openai-academy-with-new-learning-paths
 https://openai.com/index/expanding-our-presence-in-brazil
 https://openai.com/index/fair-use-benefits-everyone
 https://openai.com/index/fanatics-streamline-fan-experience
+https://openai.com/index/faster-inference-with-etched
 https://openai.com/index/forward-deployed-engineering-means
 https://openai.com/index/franklin-templeton
 https://openai.com/index/fyxer
@@ -853,6 +860,7 @@ https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast
 https://openai.com/index/how-the-world-is-putting-chatgpt-to-work
 https://openai.com/index/how-to-connect-ai-usage-to-business-value
 https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores
+https://openai.com/index/how-we-built-intelligent-ui
 https://openai.com/index/how-we-detect-frontier-model-misalignment
 https://openai.com/index/how-we-measure-alignment
 https://openai.com/index/how-we-will-do-better-for-australia
@@ -860,6 +868,7 @@ https://openai.com/index/hp-frontier-partnership/
 https://openai.com/index/hsp-gruppe
 https://openai.com/index/hugging-face-incident-and-the-road-ahead
 https://openai.com/index/hugging-face-model-evaluation-security-incident
+https://openai.com/index/human-oversight-of-ai-research
 https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt
 https://openai.com/index/inside-the-codex-sandbox
 https://openai.com/index/introducing-admin-plugin
@@ -879,6 +888,7 @@ https://openai.com/index/introducing-gpt-6-3-astra
 https://openai.com/index/introducing-gpt-6-cyber
 https://openai.com/index/introducing-gpt-6-sol-and-luna
 https://openai.com/index/introducing-gpt-live
+https://openai.com/index/introducing-gpt-live-1-2
 https://openai.com/index/introducing-gpt-live-1-in-the-api
 https://openai.com/index/introducing-images-2-6
 https://openai.com/index/introducing-medchembench
@@ -912,6 +922,7 @@ https://openai.com/index/low-resource-programming-languages
 https://openai.com/index/lvmh-media-division-partnership
 https://openai.com/index/managing-ai-investments-in-agentic-era
 https://openai.com/index/managing-frontier-ai-risk
+https://openai.com/index/market-beyond-your-means
 https://openai.com/index/mazda-openai-automotive-design-astra
 https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science
 https://openai.com/index/meet-skydive
@@ -1063,6 +1074,7 @@ https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash
 https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce
 https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x
 https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving
+https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation
@@ -1097,6 +1109,7 @@ https://www.anthropic.com/news/dxc-anthropic-alliance
 https://www.anthropic.com/news/economic-futures-research-fund-agenda
 https://www.anthropic.com/news/enterprise-frontier-safeguards
 https://www.anthropic.com/news/expanding-partnership-gsa
+https://www.anthropic.com/news/expanding-safeguards-ai-research
 https://www.anthropic.com/news/expanding-support-for-scientists
 https://www.anthropic.com/news/fable-mythos-access
 https://www.anthropic.com/news/fable-safeguards-jailbreak-framework
