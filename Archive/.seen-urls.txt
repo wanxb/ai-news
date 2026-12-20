@@ -280,6 +280,7 @@ https://claude.com/changelog/github-org-link-limits
 https://claude.com/changelog/local-folders-in-cloud-sessions
 https://claude.com/changelog/lock-effort-level
 https://claude.com/changelog/mcp-event-subscriptions-in-claude-code
+https://claude.com/changelog/proxy-for-self-hosted-claude-code
 https://claude.com/changelog/voice-conversations-in-claude-code
 https://code.minimax.io
 https://commandline.microsoft.com
@@ -1075,6 +1076,7 @@ https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce
 https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x
 https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving
 https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb
+https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation

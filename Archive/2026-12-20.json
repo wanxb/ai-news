@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "The self-hosted Agent Proxy for Claude Code is now available in beta",
+      "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+      "source": "Claude Code",
+      "date": "2026-12-19",
+      "summary": "The self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials."
+    },
+    {
+      "title": "Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs",
+      "url": "https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41",
+      "source": "vLLM",
+      "date": "2026-12-18",
+      "summary": "We map Tensor Core (8 GPUs, 7 SM archs) and SFU (8 SM archs) bitwise parity, evaluate GB200 ↔ H200 and H20-3e ↔ H200 on 552B DeepSeek-V4.1-Flash, and test 6.33× lossless delta payload compression."
+    }
+  ]
+}
