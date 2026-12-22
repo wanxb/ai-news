@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-22",
+      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects."
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "date": "2026-12-22",
+      "summary": "A Blog post by Liquid AI on Hugging Face"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "date": "2026-12-22",
+      "summary": "A Blog post by NVIDIA on Hugging Face"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "source": "月之暗面 (Kimi)",
+      "date": "2026-12-22",
+      "summary": "Meet Kimi K3.2 Flash, a smaller model for everyday work with a 1M context window and native support for image and video inputs."
+    },
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-22",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot…"
+    },
+    {
+      "title": "Updating Claude’s constitutionWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": "Anthropic",
+      "date": "2026-12-21",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "date": "2026-12-21",
+      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days."
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+    },
+    {
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-21",
+      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub…"
+    },
+    {
+      "title": "Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter",
+      "url": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5",
+      "source": "vLLM",
+      "date": "2026-12-21",
+      "summary": "vLLM supports Meta's Muse Glimmer 1.5 from day 0, locally on DGX Spark and RTX 5090 and at scale on NVIDIA and AMD GPUs. With NVFP4 and DFlash2, one GB300 serves 9,919 output tokens/s at 128…"
+    },
+    {
+      "title": "Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware",
+      "url": "https://vllm.ai/blog/2026-12-21-vllm-sr-recipes",
+      "source": "vLLM",
+      "date": "2026-12-21",
+      "summary": "Introducing recipes.vllm-sr.ai: ready-to-run routing recipes for AI agents. Pick a scenario, run one command, and every turn of Claude Code, Codex or five more harnesses reaches the right model, on…"
+    }
+  ]
+}

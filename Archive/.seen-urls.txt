@@ -84,6 +84,8 @@ https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stab
 https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview
 https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles
 https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot
+https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot
+https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot
 https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026
 https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers
 https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration
@@ -140,6 +142,7 @@ https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december
 https://blog.google/innovation-and-ai/technology/ai/dialogues-christina-koch
 https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson
 https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench
+https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026
@@ -428,6 +431,7 @@ https://huggingface.co/blog/LiquidAI/lfm2-5-vl-dspark
 https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b
 https://huggingface.co/blog/LiquidAI/lfm25-dspark
 https://huggingface.co/blog/LiquidAI/lfm3
+https://huggingface.co/blog/LiquidAI/lfm3-dflash2
 https://huggingface.co/blog/LiquidAI/open-d1
 https://huggingface.co/blog/LiquidAI/qad
 https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
@@ -541,6 +545,7 @@ https://huggingface.co/blog/nvidia/cosmos-h-dreams
 https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation
 https://huggingface.co/blog/nvidia/cosmos3-h-dreams
 https://huggingface.co/blog/nvidia/cosmos3edge
+https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 https://huggingface.co/blog/nvidia/how-to-use-nvidia-warp-and-mjwarp
 https://huggingface.co/blog/nvidia/kumo-relational
 https://huggingface.co/blog/nvidia/kumo-tabular
@@ -695,6 +700,7 @@ https://openai.com/business/customer-stories/clay-plugins-openai
 https://openai.com/business/customer-stories/deutsche-telekom-iaw
 https://openai.com/business/customer-stories/gondola
 https://openai.com/business/customer-stories/hebbia
+https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
 https://openai.com/business/customer-stories/holiday-extras-dots
 https://openai.com/business/customer-stories/holidays-extras-codex
 https://openai.com/business/customer-stories/ifood
@@ -838,6 +844,7 @@ https://openai.com/index/gpt-6-1-sol-coderabbit-code-security
 https://openai.com/index/gpt-6-astra-next-generation-work
 https://openai.com/index/gpt-6-for-everyone
 https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+https://openai.com/index/gpt-ada-physics
 https://openai.com/index/grab-openai-ai-skills-southeast-asia
 https://openai.com/index/greptile-code-review-codex-astra
 https://openai.com/index/grid-protectors-program
@@ -885,6 +892,7 @@ https://openai.com/index/introducing-genebench-pro
 https://openai.com/index/introducing-gpt-6-1-sol
 https://openai.com/index/introducing-gpt-6-1-terra
 https://openai.com/index/introducing-gpt-6-2-astra-sol
+https://openai.com/index/introducing-gpt-6-2-cyber
 https://openai.com/index/introducing-gpt-6-3-astra
 https://openai.com/index/introducing-gpt-6-cyber
 https://openai.com/index/introducing-gpt-6-sol-and-luna
@@ -935,6 +943,7 @@ https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthc
 https://openai.com/index/navier-stokes-solution
 https://openai.com/index/new-chatgpt-ads-format-and-measurement
 https://openai.com/index/new-policy-ideas-for-the-intelligence-age
+https://openai.com/index/next-generation-game-development
 https://openai.com/index/norad-tracks-santa-2026
 https://openai.com/index/ntt-data
 https://openai.com/index/nvidia/chatgpt-work
@@ -1049,6 +1058,7 @@ https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials
 https://openai.com/index/v7
 https://openai.com/index/violence-interventions-in-chatgpt
 https://openai.com/index/virgin-atlantic/chatgpt-work
+https://openai.com/index/voyager
 https://openai.com/index/vulnerability-response-with-ai
 https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training
 https://openai.com/index/why-teens-deserve-access-safe-ai
@@ -1077,6 +1087,8 @@ https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x
 https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving
 https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb
 https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41
+https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5
+https://vllm.ai/blog/2026-12-21-vllm-sr-recipes
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation
@@ -1130,6 +1142,7 @@ https://www.anthropic.com/news/model-hardware-standard-arm
 https://www.anthropic.com/news/model-hardware-standard-research-preview
 https://www.anthropic.com/news/open-call-guest-investigators-life-sciences
 https://www.anthropic.com/news/partnerships
+https://www.anthropic.com/news/piloting-a-speed-limit
 https://www.anthropic.com/news/policy
 https://www.anthropic.com/news/policy-principles-embedded-evaluators
 https://www.anthropic.com/news/position-open-weights-models
@@ -1147,9 +1160,11 @@ https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem
 https://www.anthropic.com/news/singapore-office-opening
 https://www.anthropic.com/news/tcs-anthropic-partnership
 https://www.anthropic.com/news/tino-cuellar
+https://www.anthropic.com/news/updating-claudes-constitution
 https://www.anthropic.com/news/ust-claude
 https://www.anthropic.com/news/wellbeing-research-grants
 https://www.bigmodel.cn/pricing
+https://www.kimi.com/en/blog/kimi-k3-2-flash
 https://www.microsoft.com/about
 https://www.microsoft.com/edge
 https://www.microsoft.com/education/how-to-buy
