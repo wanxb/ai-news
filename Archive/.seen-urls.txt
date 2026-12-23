@@ -299,6 +299,7 @@ https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the
 https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease
 https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome
 https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types
+https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents
 https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion
 https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research
 https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely
@@ -352,6 +353,7 @@ https://developer.microsoft.com/en-us
 https://developers.openai.com/codex/changelog/#github-release-477503919
 https://developers.openai.com/codex/changelog/#github-release-483942721
 https://developers.openai.com/codex/changelog/#github-release-487135826
+https://developers.openai.com/codex/changelog/#github-release-493867928
 https://discord.gg/Tc7c45Zzu5
 https://docs.bigmodel.cn/cn/api/introduction
 https://docs.bigmodel.cn/cn/best-practice/latency-optimization
@@ -669,6 +671,7 @@ https://mistral.ai/news/glm-5-4
 https://mistral.ai/news/keyrings-textorca-watermark
 https://mistral.ai/news/mistral-5
 https://mistral.ai/news/mistral-crash-dynamics
+https://mistral.ai/news/mistral-discovery
 https://mistral.ai/news/mistral-large-4
 https://mistral.ai/news/mistral-large-4-oss
 https://mistral.ai/news/mistral-multimodal-embed
@@ -777,6 +780,7 @@ https://openai.com/index/chatgpt-ads-expands-across-europe
 https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources
 https://openai.com/index/chatgpt-enterprise-aws-marketplace
 https://openai.com/index/chatgpt-expanding-world-of-work
+https://openai.com/index/chatgpt-financial-services-updates
 https://openai.com/index/chatgpt-for-academic-researchers
 https://openai.com/index/chatgpt-for-teens
 https://openai.com/index/chatgpt-for-your-most-ambitious-work
@@ -957,10 +961,12 @@ https://openai.com/index/openai-joins-ports-pike-project
 https://openai.com/index/openai-models-google-cloud
 https://openai.com/index/openai-nask-ai-safety-security-partnership
 https://openai.com/index/openai-on-oracle-cloud/
+https://openai.com/index/openai-safety-cases-update
 https://openai.com/index/openai-servicenow-partnership-expansion
 https://openai.com/index/openai-to-acquire-ona/
 https://openai.com/index/openai-to-acquire-orchestra-bio
 https://openai.com/index/openai-to-acquire-pierre
+https://openai.com/index/opening-an-openai-office-in-canada
 https://openai.com/index/oracle
 https://openai.com/index/oracle-apps-in-chatgpt
 https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex
@@ -1089,6 +1095,7 @@ https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb
 https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41
 https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5
 https://vllm.ai/blog/2026-12-21-vllm-sr-recipes
+https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation
@@ -1224,6 +1231,7 @@ https://www.microsoft.com/trademarks
 https://www.minimax.io/about
 https://www.minimax.io/audio
 https://www.minimax.io/blog
+https://www.minimax.io/blog/eda-chip-design
 https://www.minimax.io/blog/m4
 https://www.minimax.io/blog/m4-rl-mopd
 https://www.minimax.io/blog/minimax-h3

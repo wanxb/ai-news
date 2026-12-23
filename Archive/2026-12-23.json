@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "date": "2026-12-23",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "title": "Codex CLI Release: 0.180.0",
+      "url": "https://developers.openai.com/codex/changelog/#github-release-493867928",
+      "source": "Codex",
+      "date": "2026-12-23",
+      "summary": "New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( #68370 , #68374 , #68378 ) Control service tier,…"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "date": "2026-12-22",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "date": "2026-12-22",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-22",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "source": "Mistral",
+      "date": "2026-12-22",
+      "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
+    },
+    {
+      "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
+      "url": "https://www.minimax.io/blog/eda-chip-design",
+      "source": "MiniMax (海螺AI)",
+      "date": "2026-12-22",
+      "summary": "Since the beginning of the year, agents have been making steady inroads into specialized industrial applications. Chip design is among the most technically complex and knowledge-intensive engineering…"
+    },
+    {
+      "title": "Exploiting Activation Sparsity in Amazon Ergo",
+      "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+      "source": "vLLM",
+      "date": "2026-12-22",
+      "summary": "Ergo’s ReLU² activations let specialized vLLM kernels skip unused expert weights, speeding up memory-bound decode by up to 16% on Hopper and Blackwell GPUs."
+    }
+  ]
+}
