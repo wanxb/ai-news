@@ -278,6 +278,7 @@ https://blogs.nvidia.com/blog/vera-rubin-nvl72-efficiency-ai-agents
 https://blogs.nvidia.com/blog/vision-ai-agent-skills-omniverse-metropolis
 https://careers.microsoft.com
 https://choice.microsoft.com
+https://claude.com/changelog/claude-code-advisor-turns-off-by-default
 https://claude.com/changelog/code-review-follows-review-md
 https://claude.com/changelog/github-org-link-limits
 https://claude.com/changelog/local-folders-in-cloud-sessions
@@ -747,6 +748,7 @@ https://openai.com/index/airbnb-gpt-6-astra
 https://openai.com/index/albertsons-reimagining-retail
 https://openai.com/index/amp-beyond-coding
 https://openai.com/index/an-alien-mind
+https://openai.com/index/animating-worlds
 https://openai.com/index/apple-is-getting-this-wrong
 https://openai.com/index/asana
 https://openai.com/index/asana-browser-agent
@@ -1033,6 +1035,7 @@ https://openai.com/index/sullivan-cromwell
 https://openai.com/index/supporting-independent-journalism-in-ukraine
 https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms
 https://openai.com/index/supporting-next-generation-ai-startups-thailand
+https://openai.com/index/surprising-agent-behavior-in-eim1
 https://openai.com/index/teaching-students-to-think-and-learn-through-questions
 https://openai.com/index/ted-taylor-restaurant
 https://openai.com/index/teen-development-research-grants
@@ -1096,6 +1099,7 @@ https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41
 https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5
 https://vllm.ai/blog/2026-12-21-vllm-sr-recipes
 https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity
+https://vllm.ai/blog/2026-12-23-glm54-day0
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "date": "2026-12-23",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "date": "2026-12-23",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+    },
+    {
+      "title": "The experimental advisor in Claude Code turns off in January",
+      "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+      "source": "Claude Code",
+      "date": "2026-12-23",
+      "summary": "Starting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic's own API and apps, and for now you can turn it back on with an environment variable."
+    },
+    {
+      "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+      "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+      "source": "vLLM",
+      "date": "2026-12-23",
+      "summary": "vLLM supports GLM-5.4 on day 0: a 754B looped MoE that runs its middle 28 layers twice. 465 tok/s per user for one agentic session and 65.6K tok/s per GPU at high concurrency on GB300, plus AMD,…"
+    }
+  ]
+}
