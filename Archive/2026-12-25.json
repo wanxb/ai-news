@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "source": "GitHub Copilot",
+      "date": "2026-12-25",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets…"
+    }
+  ]
+}

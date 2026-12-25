@@ -86,6 +86,7 @@ https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to
 https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot
 https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot
 https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot
+https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains
 https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026
 https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers
 https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration
