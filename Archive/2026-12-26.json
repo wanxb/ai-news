@@ -1,0 +1,964 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "title": "Research",
+      "url": "/research/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Get in touch",
+      "url": "/contact",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Try Vibe",
+      "url": "https://chat.mistral.ai/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Why Sovereign AI",
+      "url": "/sovereign-ai/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Products",
+      "url": "/products/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Method",
+      "url": "/our-method/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Sovereign AI in practice",
+      "url": "/use-cases/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Inference",
+      "url": "/cloud/inference/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Compute",
+      "url": "/cloud/compute/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Energy & utilities",
+      "url": "/industry/energy/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Manufacturing",
+      "url": "/industry/manufacturing/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Financial services",
+      "url": "/industry/financial-services/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Public sector",
+      "url": "/industry/public-sector/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Cybersecurity",
+      "url": "/industry/cybersecurity/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "All customers",
+      "url": "/customers/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "About us",
+      "url": "/about/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Careers",
+      "url": "/careers/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Studio",
+      "url": "https://console.mistral.ai/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Pricing",
+      "url": "/pricing/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "/news/mistral-discovery/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMistral 5. Nano and FlashDecember 17, 2026By Mistral",
+      "url": "/news/mistral-5/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing Mistral Crash Dynamics.A physics foundation model from our Forged models family, built for one of engineering's hardest problems.December 3, 2026By Mistral",
+      "url": "/news/mistral-crash-dynamics/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchKeyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decodingDecember 2, 2026By Mistral",
+      "url": "/news/keyrings-textorca-watermark/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "EngineeringContent authenticity and detection tools for generative AI transparencyDecember 2, 2026By Mistral",
+      "url": "/news/content-authenticity/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "EngineeringGLM-5.4 is now available on Mistral Cloud, on day zero.Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window.December 2, 2026By Mistral",
+      "url": "/news/glm-5-4/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchVoxtral Transcribe 3: Under the hood.Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.December 1, 2026By Mistral",
+      "url": "/news/voxtral-transcribe-3-tech-deep-dive/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing Mistral Multimodal EmbedMistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.November 30, 2026By Mistral",
+      "url": "/news/mistral-multimodal-embed/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductLe Chonk brings the brains. Studio puts it to work.Build and deploy enterprise agents, workflows and apps faster, with control over your models, data and infrastructure.November 5, 2026By Mistral",
+      "url": "/news/build-with-studio/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchLe Chonk: Built for Coders, Trusted by Defenders.We release the weights of Le Chonk, advancing the frontier of open models in agentic coding and cybersecurity.October 29, 2026By Mistral",
+      "url": "/news/mistral-large-4-oss/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyMistral Advances AI for Engineering with NVIDIAMistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powered by NVIDIA accelerated computing.October 21, 2026By Mistral",
+      "url": "/news/mistral-nvidia-ai-for-industrial-engineering/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchVoxtral 3Build agents that can listen, reason, speak, and act, with Voxtral 3.October 20, 2026By Mistral",
+      "url": "/news/voxtral-3/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing TimestralState-of-the-art probabilistic forecasts with just 209M parameters, outperforming larger models on CPU.October 15, 2026By Mistral",
+      "url": "/news/timestral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing Mistral Large 4October 6, 2026By Mistral",
+      "url": "/news/mistral-large-4/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyHallo, Deutschland!Mistral Opens German Hub in Munich to Advance Industrial AI in Europe’s Largest EconomySeptember 28, 2026By Mistral",
+      "url": "/news/hallo-deutschland/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyMistral and Mozilla are bringing open, private and multilingual AI to your web browserMozilla and Mistral are partnering to bring open, private and multilingual AI to Firefox Smart Window.September 16, 2026By Mistral and Mozilla",
+      "url": "/news/mistral-x-mozilla/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyCloudera and Mistral Partner to Bring Specialized, Sovereign Intelligence to Enterprise DataSeptember 10, 2026By Mistral",
+      "url": "/news/mistral-x-cloudera/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "SolutionsModernizing complex legacy code with AI agents.Lessons from 40,000 lines of Fortran.September 9, 2026By Carlo Antonio Patti & Rasul Alakbarli",
+      "url": "/news/legacy-code-modernization/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyMistral raises €3B to make sovereign, open-weight AI the technology frontierMistral today announced that it has raised €3 billion in a Series D funding round at a post-money valuation of more than €21 billion.September 8, 2026By Mistral",
+      "url": "/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyMistral x HUMAINAugust 24, 2026By Mistral",
+      "url": "/news/mistral-x-humain/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductAgentic Search. More accurate and efficient results from your AI systems.The retrieval layer that helps AI systems navigate, read, and verify information inside and across even the most complex documents.August 20, 2026By Mistral",
+      "url": "/news/agentic-search/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyIn-region inference, open models, and new European infrastructure for sovereign AI.Mistral is bringing together the inference infrastructure, open models, and long-term commitments Europe needs to control its AI future, and setting a roadmap for the world.August 11, 2026By Mistral",
+      "url": "/news/regional-inference-open-models-new-compute/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "SolutionsIntroducing Shieldstral.August 4, 2026By Mistral",
+      "url": "/news/shieldstral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductYour Prompts and Skills need a system of record.Studio gives AI prompts & skills a system of record—versioned, owned, and traceable.July 9, 2026By Mistral",
+      "url": "/news/manage-prompts-and-skills-in-studio/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing Robostral NavigateRobostral Navigate, our first model built for embodied navigation.July 8, 2026By Mistral",
+      "url": "/news/robostral-navigate/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchLeanstral 1.5: Proof Abundance for AllJuly 2, 2026By Leanstral Team at Mistral",
+      "url": "/news/leanstral-1-5/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "EngineeringBringing more control over your connectorsJune 24, 2026By Mistral",
+      "url": "/news/more-control-over-connectors/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing Mistral OCR 4State of the art document intelligence model.June 23, 2026By Mistral",
+      "url": "/news/ocr-4/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyAI Now Summit 2026Innovations for global enterprises solving the world’s hardest problems.May 28, 2026By Mistral",
+      "url": "/news/ai-now-summit-2026/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductVibe gets to work.The unified agent for long-horizon productivity and coding, launching with Work and Code modes. Plus, a new Vibe VS Code extension.May 28, 2026By Mistral",
+      "url": "/news/vibe-agent/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductIntroducing Search ToolkitProduction search pipelines, anywhere.May 28, 2026By Mistral",
+      "url": "/news/search-toolkit/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "SolutionsIntroducing physics AI at Mistral: the foundation for engineering acceleration.A new class of AI models that predict the behavior of physical systems, powering the engineers and hardware products of tomorrow.May 27, 2026By Mistral",
+      "url": "/news/introducing-physics-ai-at-mistral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchPhysics AI research that’s shaping the industry.Published breakthroughs pushing the state of the art.May 27, 2026By Mistral",
+      "url": "/news/physics-ai-research/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyEmmi joins Mistral to accelerate the AI-native industryMay 23, 2026By Mistral",
+      "url": "/news/accelerate-ai-native-industry/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductRemote agents in Vibe. Powered by Mistral Medium 3.5.Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.May 22, 2026By Mistral",
+      "url": "/news/vibe-remote-agents-mistral-medium-3-5/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductConnect the dots: Build with built-in and custom MCPs in StudioConnect enterprise data to your AI applications with reusable connectors, direct tool calling, and human-in-the-loop approval controls.May 22, 2026By Mistral",
+      "url": "/news/connectors/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductWorkflows for work that runs the businessWorkflows is now in public preview.April 27, 2026By Mistral",
+      "url": "/news/workflows/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchSpeaking of VoxtralVoxtral TTS: A frontier, open-weights text-to-speech model that’s fast, instantly adaptable, and produces lifelike speech for voice agents.March 23, 2026By Mistral",
+      "url": "/news/voxtral-tts/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductIntroducing ForgeToday, we’re introducing Forge, a system for enterprises to build frontier-grade AI models grounded in their proprietary knowledge.March 17, 2026By Mistral",
+      "url": "/news/forge/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing Mistral Small 4March 16, 2026By Mistral",
+      "url": "/news/mistral-small-4/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyMistral partners with NVIDIA to accelerate open frontier modelsMarch 16, 2026By Mistral",
+      "url": "/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchLeanstral: Open-Source foundation for trustworthy vibe-codingMarch 16, 2026By Mistral",
+      "url": "/news/leanstral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "SolutionsRails testing on autopilot: Building an agent that writes what developers won'tMarch 11, 2026By Maxime Langelier & Mathis Grosmaitre - Applied AI - Proto team",
+      "url": "/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchVoxtral transcribes at the speed of sound.February 4, 2026By Mistral",
+      "url": "/news/voxtral-transcribe-2/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductTerminally online Mistral Vibe.January 27, 2026By Mistral",
+      "url": "/news/mistral-vibe-2-0/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "EngineeringHeaps do lie: debugging a memory leak in vLLM.January 21, 2026By Mathis Felardos",
+      "url": "/news/debugging-memory-leak-in-vllm/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing Mistral OCR 3December 17, 2025By Mistral",
+      "url": "/news/mistral-ocr-3/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing: Devstral 2 and Mistral Vibe CLI.December 9, 2025By Mistral",
+      "url": "/news/devstral-2-vibe-cli/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchIntroducing Mistral 3December 2, 2025By Mistral",
+      "url": "/news/mistral-3/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyMistral - KI für DeutschlandNovember 19, 2025By Mistral",
+      "url": "/news/ki-fur-deutschland/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductIntroducing Mistral Studio.October 24, 2025By Mistral",
+      "url": "/news/ai-studio/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyMistral raises 1.7B€ to accelerate technological progress with AISeptember 9, 2025By Mistral",
+      "url": "/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductMake Memory work for you.September 2, 2025By Mistral",
+      "url": "/news/memory/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductLe Chat. Custom MCP connectors. Memories.September 2, 2025By Mistral",
+      "url": "/news/le-chat-mcp-connectors-memories/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "SolutionsUnlocking the potential of vision language models on satellite imagery through fine-tuningAugust 1, 2025By Mistral",
+      "url": "/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchAnnouncing Codestral 25.08 and the Complete Mistral Coding Stack for EnterpriseJuly 30, 2025By Mistral",
+      "url": "/news/codestral-25-08/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyOur contribution to a global environmental standard for AIJuly 22, 2025By Mistral",
+      "url": "/news/our-contribution-to-a-global-environmental-standard-for-ai/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductLe Chat dives deep.July 17, 2025By Mistral",
+      "url": "/news/le-chat-dives-deep/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchVoxtralJuly 15, 2025By Mistral",
+      "url": "/news/voxtral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchUpgrading agentic coding capabilities with the new Devstral modelsJuly 10, 2025By Mistral",
+      "url": "/news/devstral-2507/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "SolutionsAnnouncing AI for CitizensJuly 3, 2025By Mistral",
+      "url": "/news/ai-for-citizens/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyMistral ComputeJune 11, 2025By Mistral",
+      "url": "/news/mistral-compute/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMagistralJune 10, 2025By Mistral",
+      "url": "/news/magistral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductIntroducing Mistral CodeJune 4, 2025By Mistral",
+      "url": "/news/mistral-code/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchCodestral EmbedMay 28, 2025By Mistral",
+      "url": "/news/codestral-embed/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductBuild AI agents with the Mistral Agents APIMay 27, 2025By Mistral",
+      "url": "/news/agents-api/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchDevstralMay 21, 2025By Mistral",
+      "url": "/news/devstral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductIntroducing Le Chat EnterpriseMay 7, 2025By Mistral",
+      "url": "/news/le-chat-enterprise/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMedium is the new large.May 7, 2025By Mistral",
+      "url": "/news/mistral-medium-3/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "SolutionsEvaluating RAG with LLM as a JudgeApril 9, 2025By Mistral Team",
+      "url": "/news/llm-as-rag-judge/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMistral Small 3.1March 17, 2025By Mistral",
+      "url": "/news/mistral-small-3-1/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMistral OCRMarch 6, 2025By Mistral Team",
+      "url": "/news/mistral-ocr/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "SolutionsEmpowering product development with an agentic workflowMarch 4, 2025By Mistral team",
+      "url": "/news/agentic-workflows-from-meetings-to-dev-tickets/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMistral SabaFebruary 17, 2025By Mistral Team",
+      "url": "/news/mistral-saba/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductThe all new le Chat: Your AI assistant for life and workFebruary 6, 2025By Mistral Team",
+      "url": "/news/all-new-le-chat/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMistral Small 3January 30, 2025By Mistral Team",
+      "url": "/news/mistral-small-3/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductPurr-fectly informedJanuary 16, 2025By Mistral team",
+      "url": "/news/mistral-afp/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchCodestral 25.01January 13, 2025By Mistral team",
+      "url": "/news/codestral-2501/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductMistral has entered the chatNovember 18, 2024By Mistral team",
+      "url": "/news/mistral-chat/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchPixtral LargeNovember 18, 2024By Mistral team",
+      "url": "/news/pixtral-large/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductMistral Batch APINovember 7, 2024By Mistral team",
+      "url": "/news/batch-api/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMistral Moderation APINovember 7, 2024By Mistral team",
+      "url": "/news/mistral-moderation/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchUn Ministral, des MinistrauxOctober 16, 2024By Mistral team",
+      "url": "/news/ministraux/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductAI in abundanceSeptember 17, 2024By Mistral team",
+      "url": "/news/september-24-release/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchAnnouncing Pixtral 12BSeptember 17, 2024By Mistral team",
+      "url": "/news/pixtral-12b/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchBuild, tweak, repeatAugust 7, 2024By Mistral team",
+      "url": "/news/build-tweak-repeat/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Research[Deprecated] Large EnoughJuly 24, 2024By Mistral team",
+      "url": "/news/mistral-large-2407/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMistral NeMoJuly 18, 2024By Mistral team",
+      "url": "/news/mistral-nemo/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMathΣtralJuly 16, 2024By Mistral team",
+      "url": "/news/mathstral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchCodestral MambaJuly 16, 2024By Mistral team",
+      "url": "/news/codestral-mamba/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMy Tailor is MistralJune 5, 2024By Mistral team",
+      "url": "/news/customization/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyMistral Fine-tuning HackathonJune 5, 2024By Mistral team",
+      "url": "/news/2024-ft-hackathon/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchCodestralMay 29, 2024By Mistral team",
+      "url": "/news/codestral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchThe Mistral Non-Production LicenseMay 29, 2024By Mistral team",
+      "url": "/news/mistral-ai-non-production-license-mnpl/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchCheaper, Better, Faster, StrongerApril 17, 2024By Mistral team",
+      "url": "/news/mixtral-8x22b/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Research[Deprecated] Au LargeFebruary 26, 2024By Mistral team",
+      "url": "/news/mistral-large/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductLe ChatFebruary 26, 2024By Mistral team",
+      "url": "/news/le-chat-mistral/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMixtral of expertsDecember 11, 2023By Mistral team",
+      "url": "/news/mixtral-of-experts/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ProductLa PlateformeDecember 11, 2023By Mistral team",
+      "url": "/news/la-plateforme/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "ResearchMistral 7BSeptember 27, 2023By Mistral team",
+      "url": "/news/announcing-mistral-7b/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "CompanyBringing open AI models to the frontierSeptember 27, 2023By Mistral team",
+      "url": "/news/about-mistral-ai/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Partners",
+      "url": "/partners/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Brand",
+      "url": "/brand/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Coding",
+      "url": "/solutions/coding/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Document intelligence",
+      "url": "/solutions/document-ai/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Speech",
+      "url": "/solutions/speech/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Terms of Service",
+      "url": "https://legal.mistral.ai/terms",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": "Welcome to the Mistral AI Legal Center, your resource for understanding our compliance with the EU AI Act and accessing model documentation."
+    },
+    {
+      "title": "Privacy Policy",
+      "url": "https://legal.mistral.ai/terms/privacy-policy?language=en-US",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": "Welcome to the Mistral AI Legal Center, your resource for understanding our compliance with the EU AI Act and accessing model documentation."
+    },
+    {
+      "title": "Data processing agreement",
+      "url": "https://legal.mistral.ai/terms/data-processing-addendum",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": "Welcome to the Mistral AI Legal Center, your resource for understanding our compliance with the EU AI Act and accessing model documentation."
+    },
+    {
+      "title": "Trust Center",
+      "url": "https://trust.mistral.ai/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": "Welcome to Mistral Trust Center. Our commitment to data privacy and security is embedded in every part of our business. Use this Trust Center to learn about our security posture and request access to…"
+    },
+    {
+      "title": "Legal notice",
+      "url": "/legal/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Get Mistral Vibe",
+      "url": "/products/vibe/",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Download for macOS",
+      "url": "https://chat.mistral.ai/download/vibe-desktop/mac?from=website",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Download for Windows",
+      "url": "https://chat.mistral.ai/download/vibe-desktop/windows?from=website",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Download for Linux",
+      "url": "https://chat.mistral.ai/download/vibe-desktop/linux-appimage?from=website",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "Download for Android",
+      "url": "https://play.google.com/store/apps/details?id=ai.mistral.chat&hl=en",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": "Your AI agent for long-horizon tasks, fluent in your knowledge and tools."
+    },
+    {
+      "title": "Linux (Debian, Ubuntu)",
+      "url": "https://chat.mistral.ai/download/vibe-desktop/linux-deb?from=website",
+      "source": "Mistral",
+      "date": "2026-12-26",
+      "summary": ""
+    },
+    {
+      "title": "网页搜索指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/search/#image-search",
+      "source": "DeepSeek",
+      "date": "2026-12-26",
+      "summary": ""
+    }
+  ]
+}
