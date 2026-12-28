@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-27",
+      "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes"
+    }
+  ]
+}
