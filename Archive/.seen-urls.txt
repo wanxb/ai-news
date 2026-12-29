@@ -325,6 +325,7 @@ https://blog.google/products-and-platforms/products/search/google-images-25th-an
 https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps
 https://blog.google/products-and-platforms/products/search/home-decor-tips
 https://blog.google/products-and-platforms/products/search/nano-banana-3-search
+https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027
 https://blog.google/products-and-platforms/products/search/running-race-training-tips
 https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live
 https://blog.google/products-and-platforms/products/search/search-services-history-controls
@@ -1239,6 +1240,9 @@ https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5
 https://vllm.ai/blog/2026-12-21-vllm-sr-recipes
 https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity
 https://vllm.ai/blog/2026-12-23-glm54-day0
+https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin
+https://vllm.ai/blog/2026-12-29-magi2-day0
+https://vllm.ai/blog/2026-12-29-vime-v0-4-0
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation

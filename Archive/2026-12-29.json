@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-29",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+    },
+    {
+      "title": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "source": "vLLM",
+      "date": "2026-12-29",
+      "summary": "Serving MAGI-2 on vLLM-Omni. We measured how expert precision, sparse attention and weight prefetching affect memory use and generation time."
+    },
+    {
+      "title": "vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms",
+      "url": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+      "source": "vLLM",
+      "date": "2026-12-29",
+      "summary": "Faster rollouts, sparse weight sync, and Ascend support in vime v0.4.0."
+    },
+    {
+      "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+      "source": "vLLM",
+      "date": "2026-12-28",
+      "summary": "Two years after vLLM's hardware plugin RFC, here is how vLLM Ascend evolved across multi-process hooks, CustomOp and PluggableLayer dispatch, customized KV cache, ACLGraph, and cross-repo CI."
+    }
+  ]
+}
