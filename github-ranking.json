@@ -1,24 +1,48 @@
 {
   "version": 1,
-  "through": "2026-12-28",
+  "through": "2026-12-29",
   "timezone": "Asia/Shanghai",
   "candidatesPerPeriod": 150,
   "periods": {
     "day": {
-      "start": "2026-12-28",
-      "end": "2026-12-28",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
       "rows": [
         {
           "name": "stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "language": "TypeScript",
-          "stars": 23
+          "stars": 34
         },
         {
-          "name": "gary23w/f-ck_data_brokers",
-          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "name": "0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
           "language": "Python",
-          "stars": 14
+          "stars": 26
+        },
+        {
+          "name": "dkaraush/tinyasr",
+          "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+          "language": "HTML",
+          "stars": 19
+        },
+        {
+          "name": "morluto/rea",
+          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+          "language": "TypeScript",
+          "stars": 15
+        },
+        {
+          "name": "Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "language": "Python",
+          "stars": 15
+        },
+        {
+          "name": "BaaRai/ARTEX",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "language": "Go",
+          "stars": 13
         },
         {
           "name": "BitterSecurity/Decepticon",
@@ -27,27 +51,15 @@
           "stars": 13
         },
         {
-          "name": "Leonxlnx/cinetic",
-          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "language": "TypeScript",
-          "stars": 13
-        },
-        {
-          "name": "thesysdev/openui",
-          "description": "The Open Standard for Generative UI",
-          "language": "TypeScript",
-          "stars": 13
-        },
-        {
-          "name": "BaaRai/ARTEX",
-          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-          "language": "Go",
-          "stars": 11
-        },
-        {
           "name": "ccch1mneyyy/dsh-Go",
           "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
           "language": "Dart",
+          "stars": 13
+        },
+        {
+          "name": "fournarin/claymation",
+          "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+          "language": "JavaScript",
           "stars": 11
         },
         {
@@ -57,21 +69,15 @@
           "stars": 11
         },
         {
-          "name": "0x0funky/agent-sprite-forge",
-          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-          "language": "Python",
+          "name": "andrew-babo/gflow4ai",
+          "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+          "language": "TypeScript",
           "stars": 10
         },
         {
-          "name": "opendatalab/MinerU",
-          "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-          "language": "Python",
-          "stars": 10
-        },
-        {
-          "name": "NVIDIA/warp",
-          "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-          "language": "Python",
+          "name": "context-dot-dev/blood-browser",
+          "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+          "language": "JavaScript",
           "stars": 9
         },
         {
@@ -87,52 +93,46 @@
           "stars": 9
         },
         {
-          "name": "wrong-nebula/sculta",
-          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "language": "Rust",
-          "stars": 9
-        },
-        {
-          "name": "LiteLoaderCC/LiteloaderCC",
-          "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-          "language": "JavaScript",
-          "stars": 8
-        },
-        {
-          "name": "morluto/rea",
-          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-          "language": "TypeScript",
-          "stars": 8
-        },
-        {
-          "name": "Panniantong/Agent-Reach",
-          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "name": "debpalash/VoiceStudio",
+          "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
           "language": "Python",
           "stars": 8
         },
         {
-          "name": "AgentlyLabs/OpenFactory",
-          "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-          "language": "JavaScript",
-          "stars": 7
-        },
-        {
-          "name": "AlbionDevTeam/albion-security-disclosure",
-          "description": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
-          "language": null,
-          "stars": 7
-        },
-        {
-          "name": "anhao/ai-pose-gallery-zh",
-          "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+          "name": "every-app/openhawk",
+          "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
           "language": "TypeScript",
-          "stars": 7
+          "stars": 8
+        },
+        {
+          "name": "kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "stars": 8
+        },
+        {
+          "name": "Leonxlnx/taste-skill",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "language": "JavaScript",
+          "stars": 8
+        },
+        {
+          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "language": "Python",
+          "stars": 8
+        },
+        {
+          "name": "opendatalab/MinerU",
+          "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "language": "Python",
+          "stars": 8
         }
       ]
     },
     "week": {
-      "start": "2026-12-22",
-      "end": "2026-12-28",
+      "start": "2026-12-23",
+      "end": "2026-12-29",
       "rows": [
         {
           "name": "stablyai/orca",
@@ -144,55 +144,55 @@
           "name": "ccch1mneyyy/dsh-Go",
           "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
           "language": "Dart",
-          "stars": 109
-        },
-        {
-          "name": "Leonxlnx/cinetic",
-          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "language": "TypeScript",
-          "stars": 77
-        },
-        {
-          "name": "walidboulanouar/freefall",
-          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "language": "Python",
-          "stars": 68
+          "stars": 112
         },
         {
           "name": "BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
           "language": "Go",
-          "stars": 66
-        },
-        {
-          "name": "yetone/alma",
-          "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-          "language": "Go",
-          "stars": 59
+          "stars": 64
         },
         {
           "name": "morluto/rea",
           "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
           "language": "TypeScript",
-          "stars": 56
+          "stars": 64
+        },
+        {
+          "name": "yetone/alma",
+          "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "language": "Go",
+          "stars": 61
         },
         {
           "name": "kalil0321/reverse-api-engineer",
           "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
           "language": "Python",
-          "stars": 54
+          "stars": 60
+        },
+        {
+          "name": "Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "language": "TypeScript",
+          "stars": 59
+        },
+        {
+          "name": "BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
+          "stars": 53
+        },
+        {
+          "name": "walidboulanouar/freefall",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "language": "Python",
+          "stars": 53
         },
         {
           "name": "nextlevelbuilder/ui-ux-pro-max-skill",
           "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "language": "Python",
-          "stars": 51
-        },
-        {
-          "name": "the-shop/mitnc",
-          "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
-          "language": null,
-          "stars": 50
+          "stars": 52
         },
         {
           "name": "pingdotgg/t3code",
@@ -201,184 +201,184 @@
           "stars": 48
         },
         {
-          "name": "PopostAI/popost",
-          "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-          "language": "TypeScript",
-          "stars": 46
-        },
-        {
-          "name": "BitterSecurity/Decepticon",
-          "description": "Autonomous Hacking Agent for Red Team",
-          "language": "Python",
-          "stars": 45
-        },
-        {
-          "name": "wrong-nebula/sculta",
-          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-          "language": "Rust",
-          "stars": 45
-        },
-        {
           "name": "Thysrael/Horizon",
           "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
           "language": "Python",
-          "stars": 39
+          "stars": 48
+        },
+        {
+          "name": "0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "language": "Python",
+          "stars": 47
+        },
+        {
+          "name": "PopostAI/popost",
+          "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+          "language": "TypeScript",
+          "stars": 44
         },
         {
           "name": "thesysdev/openui",
           "description": "The Open Standard for Generative UI",
           "language": "TypeScript",
-          "stars": 38
-        },
-        {
-          "name": "deepseek-ai/deepseek-harness",
-          "description": "DeepSeek Harness: Everything is a Plugin.",
-          "language": "TypeScript",
-          "stars": 35
-        },
-        {
-          "name": "ACE-Music/ACE-Music-V1-Flash",
-          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-          "language": "JavaScript",
-          "stars": 34
-        },
-        {
-          "name": "Niko1221/Strata",
-          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-          "language": "C++",
-          "stars": 34
-        },
-        {
-          "name": "VoltAgent/awesome-design-md",
-          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-          "language": null,
-          "stars": 31
-        }
-      ]
-    },
-    "month": {
-      "start": "2026-11-29",
-      "end": "2026-12-28",
-      "rows": [
-        {
-          "name": "stablyai/orca",
-          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "language": "TypeScript",
-          "stars": 722
-        },
-        {
-          "name": "ccch1mneyyy/dsh-Go",
-          "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-          "language": "Dart",
-          "stars": 489
-        },
-        {
-          "name": "walidboulanouar/freefall",
-          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "language": "Python",
-          "stars": 423
+          "stars": 42
         },
         {
           "name": "wrong-nebula/sculta",
           "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
           "language": "Rust",
-          "stars": 374
+          "stars": 42
         },
         {
-          "name": "BaaRai/ARTEX",
-          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-          "language": "Go",
-          "stars": 340
-        },
-        {
-          "name": "morluto/rea",
-          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-          "language": "TypeScript",
-          "stars": 298
-        },
-        {
-          "name": "pingdotgg/t3code",
-          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-          "language": "TypeScript",
-          "stars": 286
-        },
-        {
-          "name": "the-shop/mitnc",
-          "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
-          "language": null,
-          "stars": 268
+          "name": "Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "language": "Python",
+          "stars": 41
         },
         {
           "name": "Niko1221/Strata",
           "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
           "language": "C++",
-          "stars": 226
+          "stars": 37
         },
         {
-          "name": "heygen-com/hyperframes",
-          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-          "language": "TypeScript",
-          "stars": 218
-        },
-        {
-          "name": "DietrichGebert/ponytail",
-          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "language": "JavaScript",
-          "stars": 203
-        },
-        {
-          "name": "obra/superpowers",
-          "description": "An agentic skills framework & software development methodology that works.",
-          "language": "Shell",
-          "stars": 187
+          "name": "thisnick/agent-wechat",
+          "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+          "language": "Rust",
+          "stars": 36
         },
         {
           "name": "VoltAgent/awesome-design-md",
           "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
           "language": null,
+          "stars": 34
+        }
+      ]
+    },
+    "month": {
+      "start": "2026-11-30",
+      "end": "2026-12-29",
+      "rows": [
+        {
+          "name": "stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 730
+        },
+        {
+          "name": "ccch1mneyyy/dsh-Go",
+          "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+          "language": "Dart",
+          "stars": 494
+        },
+        {
+          "name": "walidboulanouar/freefall",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "language": "Python",
+          "stars": 428
+        },
+        {
+          "name": "wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "language": "Rust",
+          "stars": 381
+        },
+        {
+          "name": "BaaRai/ARTEX",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "language": "Go",
+          "stars": 337
+        },
+        {
+          "name": "morluto/rea",
+          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+          "language": "TypeScript",
+          "stars": 296
+        },
+        {
+          "name": "pingdotgg/t3code",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "stars": 290
+        },
+        {
+          "name": "the-shop/mitnc",
+          "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+          "language": null,
+          "stars": 271
+        },
+        {
+          "name": "Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "language": "C++",
+          "stars": 228
+        },
+        {
+          "name": "heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "stars": 213
+        },
+        {
+          "name": "DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "language": "JavaScript",
+          "stars": 199
+        },
+        {
+          "name": "VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "language": null,
+          "stars": 187
+        },
+        {
+          "name": "BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "language": "Python",
           "stars": 182
+        },
+        {
+          "name": "obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "stars": 177
         },
         {
           "name": "nextlevelbuilder/ui-ux-pro-max-skill",
           "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "language": "Python",
+          "stars": 174
+        },
+        {
+          "name": "affaan-m/ECC",
+          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "language": "JavaScript",
           "stars": 172
         },
         {
           "name": "magnitudedev/magnitude",
           "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
           "language": "Rust",
-          "stars": 171
-        },
-        {
-          "name": "affaan-m/ECC",
-          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "language": "JavaScript",
-          "stars": 170
+          "stars": 172
         },
         {
           "name": "Ebony-Vinyl/dsh-our-free-model",
           "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
           "language": "JavaScript",
-          "stars": 170
-        },
-        {
-          "name": "BitterSecurity/Decepticon",
-          "description": "Autonomous Hacking Agent for Red Team",
-          "language": "Python",
-          "stars": 169
-        },
-        {
-          "name": "debpalash/VoiceStudio",
-          "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-          "language": "Python",
-          "stars": 149
+          "stars": 155
         },
         {
           "name": "Leonxlnx/cinetic",
           "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "language": "TypeScript",
-          "stars": 149
+          "stars": 152
+        },
+        {
+          "name": "debpalash/VoiceStudio",
+          "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+          "language": "Python",
+          "stars": 150
         }
       ]
     }

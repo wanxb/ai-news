@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "title": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+      "source": "vLLM",
+      "date": "2026-12-30",
+      "summary": "The Cloud TPU backend for vLLM-Omni serves FLUX, Qwen-Image, Wan, and LTX-2 on TPU v7x with Pallas attention, sequence and CFG parallelism, and opt-in compilation for FLUX, Qwen-Image, and Wan."
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-29",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Gemini / DeepMind",
+      "date": "2026-12-29",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
+    },
+    {
+      "title": "SeedWorld 世界模型发布",
+      "url": "https://seed.bytedance.com/zh/blog/seedworld-世界模型发布",
+      "source": "字节跳动 Seed",
+      "date": "2026-12-29",
+      "summary": "领先的世界模拟能力，可精准控制空间、运动与事件"
+    },
+    {
+      "title": "Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni",
+      "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+      "source": "vLLM",
+      "date": "2026-12-29",
+      "summary": "Follow a tool call across three input units in MiniCPM-o 5.5, from partial arguments to client execution and a spoken reply in one vLLM-Omni Realtime session."
+    }
+  ]
+}

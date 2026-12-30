@@ -270,11 +270,13 @@ https://blog.google/innovation-and-ai/technology/ai/dialogues-christina-koch
 https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson
 https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench
 https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026
+https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026
 https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026
+https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026
 https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week
 https://blog.google/innovation-and-ai/technology/ai/google-un-data-commons-platform
 https://blog.google/innovation-and-ai/technology/ai/love-rendered-film
@@ -1220,6 +1222,7 @@ https://platform.minimax.io/docs/guides/models-intro
 https://platform.minimax.io/docs/guides/music-generation
 https://platform.minimax.io/docs/pricing/overview
 https://play.google.com/store/apps/details?id=ai.mistral.chat&hl=en
+https://seed.bytedance.com/zh/blog/seedworld-世界模型发布
 https://status.deepseek.com
 https://status.minimax.io
 https://support.microsoft.com/contactus
@@ -1242,7 +1245,9 @@ https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity
 https://vllm.ai/blog/2026-12-23-glm54-day0
 https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin
 https://vllm.ai/blog/2026-12-29-magi2-day0
+https://vllm.ai/blog/2026-12-29-minicpm-o-5-5
 https://vllm.ai/blog/2026-12-29-vime-v0-4-0
+https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu
 https://www.anthropic.com/news/2026-us-midterms
 https://www.anthropic.com/news/2026-usage-policy-update
 https://www.anthropic.com/news/accenture-embedded-evaluation
