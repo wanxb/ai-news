@@ -1222,6 +1222,7 @@ https://platform.minimax.io/docs/guides/models-intro
 https://platform.minimax.io/docs/guides/music-generation
 https://platform.minimax.io/docs/pricing/overview
 https://play.google.com/store/apps/details?id=ai.mistral.chat&hl=en
+https://qwen.ai/blog?id=qwen-image-3.5
 https://seed.bytedance.com/zh/blog/seedworld-世界模型发布
 https://status.deepseek.com
 https://status.minimax.io
